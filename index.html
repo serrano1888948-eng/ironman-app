@@ -343,6 +343,15 @@
   @media (min-width: 1100px) {
     .lib-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
   }
+  .sess-lines { margin-top: 10px; display:flex; flex-direction:column; gap:6px; }
+  .sess-line { font-size: 13px; color: var(--text); line-height: 1.45; padding-left: 10px; border-left: 2px solid var(--border); }
+  .sess-line b { color: var(--orange); font-family:'Space Mono',monospace; font-weight:700; font-size:12px; }
+  .sess-box { margin-top: 10px; font-size: 12px; color: var(--text); line-height: 1.45; background: var(--black); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+  .sess-box.warn { border-color: rgba(255,140,66,0.3); }
+  .sess-lbl { display:block; font-family:'Space Mono',monospace; font-size:8px; letter-spacing:0.12em; text-transform:uppercase; color: var(--accent); margin-bottom: 3px; }
+  .sess-box.warn .sess-lbl { color: var(--orange); }
+  .day-turno { font-family:'Space Mono',monospace; font-size:9px; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em; margin-right:8px; }
+  @media (min-width: 768px) { .sess-line { font-size: 14px; } .sess-box { font-size: 13px; } }
 </style>
 </head>
 <body>
@@ -473,16 +482,25 @@
     return Math.floor((date - start) / (7 * 864e5)) + 1;
   }
 
-  function sessHTML(s, dateIso, big) {
+  function fmtLine(t) {
+    const f = getFtp();
+    return esc(t).replace(/\[(\d+)(?:-(\d+))?\]/g, (m, a, b) => {
+      const lo = Math.round(f * a / 100);
+      if (!b) return `<b>${a}% · ${lo} W</b>`;
+      const hi = Math.round(f * b / 100);
+      return `<b>${a}–${b}% · ${lo}–${hi} W</b>`;
+    });
+  }
+
+  function sessHTML(s, dateIso) {
     const done = isDone(dateIso, s.mod);
-    const b = s.bike ? bikeInfo(s.bike) : null;
-    const w = b ? wattsText(b) : '';
-    const det = b ? [b.est, s.detalhe].filter(Boolean).join(' · ') : s.detalhe;
+    const lines = (s.linhas || []).map(l => `<div class="sess-line">${fmtLine(l)}</div>`).join('');
     return `<div class="sess ${esc(s.mod)}">
-      <div class="sess-top"><span class="sess-meta">${esc(s.turno)} · ${esc(s.mod)}</span>${done ? '<span class="sess-done">✅</span>' : ''}</div>
-      <div class="sess-name">${esc(s.treino)}</div>
-      ${w ? `<div class="sess-watts">${w}</div>` : ''}
-      ${det ? `<div class="sess-det">${esc(det)}</div>` : ''}
+      <div class="sess-top"><span class="sess-meta">${esc(s.turno)} · ${esc(s.mod)}</span>${done ? '<span class="sess-done">✅ feito</span>' : ''}</div>
+      <div class="sess-name">${esc(s.titulo || s.treino)}</div>
+      ${lines ? `<div class="sess-lines">${lines}</div>` : ''}
+      ${s.objetivo ? `<div class="sess-box"><span class="sess-lbl">Objetivo</span>${esc(s.objetivo)}</div>` : ''}
+      ${s.atencao ? `<div class="sess-box warn"><span class="sess-lbl">Atenção</span>${esc(s.atencao)}</div>` : ''}
     </div>`;
   }
 
@@ -497,7 +515,7 @@
     const list = PLAN.days[ti] || [];
     const note = PLAN.notes[ti];
     let html = note ? `<div class="note">${esc(note)}</div>` : '';
-    html += list.length ? list.map(s => sessHTML(s, ti, true)).join('') : `<div class="rest">Sem treino hoje. Descanso.</div>`;
+    html += list.length ? list.map(s => sessHTML(s, ti)).join('') : `<div class="rest">Sem treino hoje. Descanso.</div>`;
     document.getElementById('today-list').innerHTML = html;
   }
 
@@ -524,10 +542,7 @@
       html += `<div class="day-block ${isToday ? 'today' : ''}"><div class="day-head"><span>${DOW[d.getDay()]} · ${d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}</span><span>${isToday ? 'hoje' : ''}</span></div>`;
       if (!items.length) html += `<div class="day-item"><div class="dot"></div><div class="day-item-det">Descanso</div></div>`;
       items.forEach(s => {
-        const b = s.bike ? bikeInfo(s.bike) : null;
-        const w = b ? wattsText(b) : '';
-        const det = [w, s.detalhe].filter(Boolean).join(' · ');
-        html += `<div class="day-item"><div class="dot ${esc(s.mod)}"></div><div style="flex:1"><div class="day-item-name">${esc(s.turno)} · ${esc(s.treino)} ${isDone(di, s.mod) ? '✅' : ''}</div>${det ? `<div class="day-item-det">${esc(det)}</div>` : ''}</div></div>`;
+        html += `<div class="day-item"><div class="dot ${esc(s.mod)}"></div><div style="flex:1"><div class="day-item-name"><span class="day-turno">${esc(s.turno)}</span>${esc(s.titulo || s.treino)} ${isDone(di, s.mod) ? '✅' : ''}</div></div></div>`;
       });
       if (PLAN.notes[di]) html += `<div class="day-item"><div class="dot"></div><div class="day-item-det" style="color:var(--accent)">${esc(PLAN.notes[di])}</div></div>`;
       html += `</div>`;
