@@ -73,8 +73,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume (professor)",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Com o professor · Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -105,8 +105,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica (professor)",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Com o professor · Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -121,8 +121,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar com o professor (opcional), antes do pedal",
-    "detalhe": "1,5–2 km; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, com o professor, antes do pedal · 1,5–2 km; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -171,8 +171,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume (professor)",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Com o professor · Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -203,8 +203,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica (professor)",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Com o professor · Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -219,8 +219,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar com o professor (opcional), antes do pedal",
-    "detalhe": "1,5–2 km; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, com o professor, antes do pedal · 1,5–2 km; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -269,8 +269,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume (professor)",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Com o professor · Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -301,8 +301,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica (professor)",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Com o professor · Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -317,8 +317,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar com o professor (opcional), antes do pedal",
-    "detalhe": "1,5–2 km; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, com o professor, antes do pedal · 1,5–2 km; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -435,8 +435,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume (professor)",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Com o professor · Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -467,8 +467,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica (professor)",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Com o professor · Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -483,8 +483,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar com o professor (opcional), antes do pedal",
-    "detalhe": "1,5–2 km; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, com o professor, antes do pedal · 1,5–2 km; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -533,8 +533,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -565,8 +565,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -581,8 +581,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar (opcional), antes do pedal",
-    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -631,8 +631,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -663,8 +663,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -722,8 +722,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -754,8 +754,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -770,8 +770,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar (opcional), antes do pedal",
-    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -820,8 +820,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -852,8 +852,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -868,8 +868,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar (opcional), antes do pedal",
-    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -918,8 +918,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -950,8 +950,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -966,8 +966,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar (opcional), antes do pedal",
-    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -1016,8 +1016,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -1048,8 +1048,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -1107,8 +1107,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -1139,8 +1139,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -1155,8 +1155,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar (opcional), antes do pedal",
-    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -1205,8 +1205,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -1237,8 +1237,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -1253,8 +1253,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar (opcional), antes do pedal",
-    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -1303,8 +1303,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -1335,8 +1335,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -1351,8 +1351,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar (opcional), antes do pedal",
-    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -1401,8 +1401,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -1433,8 +1433,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -1492,8 +1492,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -1524,8 +1524,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -1540,8 +1540,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar (opcional), antes do pedal",
-    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -1590,8 +1590,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -1622,8 +1622,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -1638,8 +1638,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar (opcional), antes do pedal",
-    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -1688,8 +1688,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -1720,8 +1720,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -1779,8 +1779,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -1811,8 +1811,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -1870,8 +1870,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -1902,8 +1902,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -1961,8 +1961,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -1993,8 +1993,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -2009,8 +2009,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar (opcional), antes do pedal",
-    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -2059,8 +2059,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -2091,8 +2091,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -2150,8 +2150,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -2182,8 +2182,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -2241,8 +2241,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
     "bike": null
    },
    {
@@ -2273,8 +2273,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -2289,8 +2289,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar (opcional), antes do pedal",
-    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
     "bike": null
    },
    {
@@ -2339,8 +2339,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1–1,5 km solto",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Solto: 1–1,5 km",
     "bike": null
    },
    {
@@ -2371,8 +2371,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
-    "detalhe": "Educativos, cadência, respiração bilateral",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
     "bike": null
    },
    {
@@ -2423,8 +2423,8 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · volume",
-    "detalhe": "1–1,5 km solto",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Solto: 1–1,5 km",
     "bike": null
    },
    {
@@ -2455,7 +2455,7 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Mar · técnica",
+    "treino": "Natação · Mar aberto",
     "detalhe": "Solta, 20–30 min",
     "bike": null
    }
@@ -2795,7 +2795,7 @@
   ],
   [
    "Qua",
-   "Mar · volume",
+   "Natação · Mar aberto",
    "Upper A"
   ],
   [
@@ -2805,12 +2805,12 @@
   ],
   [
    "Sex",
-   "Mar · técnica",
+   "Natação · Mar aberto",
    "Upper B"
   ],
   [
    "Sáb",
-   "Mar (opcional) → pedal longo",
+   "Natação · Mar aberto (opcional) → pedal longo",
    "—"
   ],
   [
