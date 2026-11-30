@@ -306,6 +306,43 @@
   .grid-std td.d { font-family:'Space Mono',monospace; font-size:10px; color:var(--muted); text-transform:uppercase; width:44px; }
   .grid-std tr.now td { background:var(--accent-dim); color:var(--white); font-weight:600; }
   .grid-std tr.now td.d { color:var(--accent); }
+
+  /* ===== iPad / telas largas ===== */
+  .cols { display:block; }
+  @media (min-width: 768px) {
+    body { font-size: 15px; }
+    .screen { max-width: 1180px; margin: 0 auto; padding-bottom: 96px; }
+    header, .hero { padding: 36px 28px 18px; }
+    h1, .hero-date { font-size: 26px; }
+    .countdown-num { font-size: 30px; }
+    .cols { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; align-items:start; }
+    .section-title { padding: 20px 28px 10px; font-size: 11px; }
+    .sess, .note, .rest, .grid-std, .day-block, .zones, .rules, .ftp-box { margin-left: 28px; margin-right: 28px; }
+    .cols .col:first-child .sess, .cols .col:first-child .note, .cols .col:first-child .rest, .cols .col:first-child .grid-std { margin-right: 10px; }
+    .cols .col:last-child .day-block { margin-left: 10px; }
+    .cols .col:last-child .section-title { padding-left: 18px; }
+    .sess { padding: 16px 18px; }
+    .sess-name { font-size: 17px; }
+    .sess-det { font-size: 13px; }
+    .sess-watts { font-size: 20px; }
+    .grid-std td { font-size: 13px; padding: 10px 12px; }
+    .day-item-name { font-size: 14px; }
+    .day-item-det { font-size: 12px; }
+    .lib-grid { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; margin: 0 28px; }
+    .lib-grid .lib-card { margin: 0; }
+    .zones { max-width: 560px; }
+    .panel, .tabs { padding-left: 28px; padding-right: 28px; }
+    .ex-name { font-size: 15px; }
+    .ex-dose { font-size: 14px; }
+    .roadmap-wrap { padding: 24px 28px 96px; max-width: 760px; }
+    #strava-content { max-width: 760px; margin: 0 auto; padding: 24px 28px 96px !important; }
+    .bottom-nav { justify-content: center; }
+    .nav-btn { flex: 0 1 150px; font-size: 10px; padding: 12px 4px 10px; }
+    .nav-btn .icon { font-size: 22px; }
+  }
+  @media (min-width: 1100px) {
+    .lib-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  }
 </style>
 </head>
 <body>
@@ -322,14 +359,20 @@
       <div class="countdown"><div class="countdown-num" id="cd-num">—</div><div class="countdown-lbl">dias p/ meia</div></div>
     </div>
   </div>
+  <div class="cols">
+  <div class="col">
   <div class="section-title">Hoje</div>
   <div id="today-list"></div>
   <div class="section-title">Semana padrão</div>
   <div class="grid-std" id="grid-std"></div>
+  </div>
+  <div class="col">
   <div class="section-title"><span id="wk-title">Semana</span>
     <span class="wk-nav"><button class="wk-btn" onclick="moveWeek(-1)">‹</button><button class="wk-btn" onclick="moveWeek(0)">●</button><button class="wk-btn" onclick="moveWeek(1)">›</button></span>
   </div>
   <div id="week-list"></div>
+  </div>
+  </div>
   <div class="plan-ver" id="plan-ver"></div>
 </div>
 
@@ -344,7 +387,7 @@
   <div class="section-title">Zonas de potência</div>
   <div class="zones" id="bike-zones"></div>
   <div class="section-title">Biblioteca</div>
-  <div id="bike-lib"></div>
+  <div id="bike-lib" class="lib-grid"></div>
 </div>
 
 <!-- MUSCULAÇÃO -->
