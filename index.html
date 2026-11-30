@@ -352,6 +352,11 @@
   .sess-box.warn .sess-lbl { color: var(--orange); }
   .day-turno { font-family:'Space Mono',monospace; font-size:9px; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em; margin-right:8px; }
   @media (min-width: 768px) { .sess-line { font-size: 14px; } .sess-box { font-size: 13px; } }
+  .day-block { cursor:pointer; transition: border-color .15s; }
+  .day-block.sel { box-shadow:0 0 0 1.5px var(--orange); }
+  .day-block.sel .day-head { color: var(--orange); }
+  #sel-title { text-transform: none; }
+  #sel-head #sel-title::first-letter { text-transform: uppercase; }
 </style>
 </head>
 <body>
@@ -370,7 +375,7 @@
   </div>
   <div class="cols">
   <div class="col">
-  <div class="section-title">Hoje</div>
+  <div class="section-title" id="sel-head"><span id="sel-title">Hoje</span><button class="wk-btn" id="back-today" style="display:none" onclick="selectDay(null)">voltar para hoje</button></div>
   <div id="today-list"></div>
   <div class="section-title">Semana padrão</div>
   <div class="grid-std" id="grid-std"></div>
@@ -439,6 +444,7 @@
   let PLAN = null;
   let weekOffset = 0;
   let doneByDate = {};
+  let selectedDate = null;
 
   function showScreen(id, btn) {
     document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
@@ -512,10 +518,15 @@
     document.getElementById('hero-sub').textContent = (wn >= 1 && wn <= PLAN.weeks) ? `Semana ${wn} de ${PLAN.weeks} · ${phase}` : (wn < 1 ? 'Plano começa em 30/11' : 'Plano encerrado');
     const dias = Math.ceil((parseIso(PLAN.race.date) - parseIso(ti)) / 864e5);
     document.getElementById('cd-num').textContent = dias >= 0 ? dias : '—';
-    const list = PLAN.days[ti] || [];
-    const note = PLAN.notes[ti];
+    const sel = selectedDate || ti;
+    const isToday = sel === ti;
+    const sd = parseIso(sel);
+    document.getElementById('sel-title').textContent = isToday ? 'Hoje' : sd.toLocaleDateString('pt-BR', { weekday:'long', day:'2-digit', month:'2-digit' });
+    document.getElementById('back-today').style.display = isToday ? 'none' : '';
+    const list = PLAN.days[sel] || [];
+    const note = PLAN.notes[sel];
     let html = note ? `<div class="note">${esc(note)}</div>` : '';
-    html += list.length ? list.map(s => sessHTML(s, ti)).join('') : `<div class="rest">Sem treino hoje. Descanso.</div>`;
+    html += list.length ? list.map(s => sessHTML(s, sel)).join('') : `<div class="rest">${isToday ? 'Sem treino hoje.' : 'Sem treino neste dia.'} Descanso.</div>`;
     document.getElementById('today-list').innerHTML = html;
   }
 
@@ -539,7 +550,8 @@
       const d = new Date(ws.getTime() + i * 864e5); const di = iso(d);
       const items = PLAN.days[di] || [];
       const isToday = di === iso(today);
-      html += `<div class="day-block ${isToday ? 'today' : ''}"><div class="day-head"><span>${DOW[d.getDay()]} · ${d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}</span><span>${isToday ? 'hoje' : ''}</span></div>`;
+      const isSel = selectedDate === di;
+      html += `<div class="day-block ${isToday ? 'today' : ''} ${isSel ? 'sel' : ''}" onclick="selectDay('${di}')"><div class="day-head"><span>${DOW[d.getDay()]} · ${d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}</span><span>${isToday ? 'hoje' : ''}</span></div>`;
       if (!items.length) html += `<div class="day-item"><div class="dot"></div><div class="day-item-det">Descanso</div></div>`;
       items.forEach(s => {
         html += `<div class="day-item"><div class="dot ${esc(s.mod)}"></div><div style="flex:1"><div class="day-item-name"><span class="day-turno">${esc(s.turno)}</span>${esc(s.titulo || s.treino)} ${isDone(di, s.mod) ? '✅' : ''}</div></div></div>`;
@@ -549,6 +561,12 @@
     }
     document.getElementById('week-list').innerHTML = html;
   }
+  window.selectDay = function(di) {
+    const today = iso(new Date());
+    selectedDate = (di === null || di === today) ? null : di;
+    renderToday(); renderWeek();
+    if (window.innerWidth < 768 || di === null) document.getElementById('sel-head').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
   window.moveWeek = function(n) { weekOffset = n === 0 ? 0 : weekOffset + n; renderWeek(); };
 
   function renderBike() {
