@@ -1196,9 +1196,9 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "LS-SS-2x20",
+    "treino": "Pacing #3",
     "detalhe": "",
-    "bike": "LS-SS-2x20"
+    "bike": "Pacing #3"
    }
   ],
   "2027-02-24": [
@@ -1294,9 +1294,9 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "LS-SS-3x15",
+    "treino": "Tempo with Target rpm #2",
     "detalhe": "",
-    "bike": "LS-SS-3x15"
+    "bike": "Tempo with Target rpm #2"
    }
   ],
   "2027-03-03": [
@@ -1392,9 +1392,9 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "LS-SS-2x20",
+    "treino": "Sub Threshold #4",
     "detalhe": "",
-    "bike": "LS-SS-2x20"
+    "bike": "Sub Threshold #4"
    }
   ],
   "2027-03-10": [
@@ -1581,9 +1581,9 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "LS-SS-3x15",
+    "treino": "Sweetspot #4",
     "detalhe": "",
-    "bike": "LS-SS-3x15"
+    "bike": "Sweetspot #4"
    }
   ],
   "2027-03-24": [
@@ -1679,9 +1679,9 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "LS-SS-2x20",
+    "treino": "Low Cadence Steps #2",
     "detalhe": "",
-    "bike": "LS-SS-2x20"
+    "bike": "Low Cadence Steps #2"
    }
   ],
   "2027-03-31": [
@@ -1770,9 +1770,9 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "LS-SS-3x15",
+    "treino": "Tempo with Target rpm #2",
     "detalhe": "",
-    "bike": "LS-SS-3x15"
+    "bike": "Tempo with Target rpm #2"
    }
   ],
   "2027-04-07": [
@@ -1861,9 +1861,9 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "LS-SS-2x15",
+    "treino": "30min Sub-Threshold",
     "detalhe": "",
-    "bike": "LS-SS-2x15"
+    "bike": "30min Sub-Threshold"
    }
   ],
   "2027-04-14": [
@@ -2050,9 +2050,9 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "LS-SS-2x20",
+    "treino": "Sub Threshold #4",
     "detalhe": "",
-    "bike": "LS-SS-2x20"
+    "bike": "Sub Threshold #4"
    }
   ],
   "2027-04-28": [
@@ -2141,9 +2141,9 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "LS-SS-2x15",
+    "treino": "Sub Threshold #3",
     "detalhe": "",
-    "bike": "LS-SS-2x15"
+    "bike": "Sub Threshold #3"
    }
   ],
   "2027-05-05": [
@@ -2580,31 +2580,49 @@
    "uso": "Tem tiros acima do limiar: só até fevereiro."
   },
   {
-   "name": "LS-SS-2x15",
-   "onde": "CRIAR",
-   "dur": "50'",
-   "est": "10' aquecimento → 2×15' a 88–93% (5' a 55%) → 5' desaquecimento.",
+   "name": "Sub Threshold #3",
+   "onde": "MyWhoosh",
+   "dur": "55'",
+   "est": "3×6' a 88–94% (3' a 65%) + 5×30\" a 89% + 3' a 81%.",
    "lo": 0.88,
-   "hi": 0.93,
-   "uso": "Sweet spot limpo para março a maio."
+   "hi": 0.94,
+   "uso": "Sweet spot curto e limpo."
   },
   {
-   "name": "LS-SS-2x20",
-   "onde": "CRIAR",
-   "dur": "60'",
-   "est": "10' aquecimento → 2×20' a 88–93% (5' a 55%) → 5' desaquecimento.",
-   "lo": 0.88,
-   "hi": 0.93,
-   "uso": "O clássico para subir o FTP; simula o esforço do olímpico."
+   "name": "Pacing #3",
+   "onde": "MyWhoosh",
+   "dur": "62'",
+   "est": "Alterna blocos de 6' a 88% e 6' a 75%; fecha com 1' a 88%.",
+   "lo": 0.75,
+   "hi": 0.88,
+   "uso": "Ritmo constante longo, sem tiros."
   },
   {
-   "name": "LS-SS-3x15",
-   "onde": "CRIAR",
+   "name": "Tempo with Target rpm #2",
+   "onde": "MyWhoosh",
+   "dur": "66'",
+   "est": "~8×5' a 76–89% (5' a 50%), com meta de cadência.",
+   "lo": 0.76,
+   "hi": 0.89,
+   "uso": "Volume em tempo/sweet spot com controle de cadência."
+  },
+  {
+   "name": "Sweetspot #4",
+   "onde": "MyWhoosh",
    "dur": "70'",
-   "est": "10' aquecimento → 3×15' a 88–93% (5' a 55%) → 5' desaquecimento.",
-   "lo": 0.88,
-   "hi": 0.93,
-   "uso": "O mais pesado do plano. Só com perna boa."
+   "est": "5×4,5' a 87% (1,5' a 55%) + rampa em degraus de 3' de 60% a 90%.",
+   "lo": 0.87,
+   "hi": 0.9,
+   "uso": "Sweet spot longo e limpo."
+  },
+  {
+   "name": "Low Cadence Steps #2",
+   "onde": "MyWhoosh",
+   "dur": "65'",
+   "est": "Esforços de 5, 7, 2, 7 e 5' a 87% (3' a 55%), cadência baixa.",
+   "lo": 0.87,
+   "hi": 0.87,
+   "uso": "Força específica na bike: perna empurrando com cadência baixa."
   },
   {
    "name": "Ramp Test",
