@@ -128,9 +128,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "pare aos 60'",
-    "bike": "90 Minute Endurance"
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
    }
   ],
   "2026-12-06": [
@@ -226,9 +226,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "pare aos 75'",
-    "bike": "90 Minute Endurance"
+    "treino": "Endurance #8",
+    "detalhe": "",
+    "bike": "Endurance #8"
    }
   ],
   "2026-12-13": [
@@ -324,9 +324,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "pare aos 60'",
-    "bike": "90 Minute Endurance"
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
    }
   ],
   "2026-12-20": [
@@ -679,9 +679,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "pare aos 75'",
-    "bike": "90 Minute Endurance"
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
    }
   ],
   "2027-01-17": [
@@ -974,7 +974,7 @@
     "turno": "Manhã",
     "mod": "Bike",
     "treino": "90 Minute Endurance",
-    "detalhe": "continue em Z2 até 1h45 · ao descer, 10' de corrida leve",
+    "detalhe": "ao descer, 10' de corrida leve",
     "bike": "90 Minute Endurance"
    }
   ],
@@ -1064,9 +1064,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "pare aos 75'",
-    "bike": "90 Minute Endurance"
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
    }
   ],
   "2027-02-14": [
@@ -1163,7 +1163,7 @@
     "turno": "Manhã",
     "mod": "Bike",
     "treino": "90 Minute Endurance",
-    "detalhe": "continue em Z2 até 1h45",
+    "detalhe": "",
     "bike": "90 Minute Endurance"
    }
   ],
@@ -1261,7 +1261,7 @@
     "turno": "Manhã",
     "mod": "Bike",
     "treino": "90 Minute Endurance",
-    "detalhe": "continue em Z2 até 1h45 · ao descer, 10' de corrida leve",
+    "detalhe": "ao descer, 10' de corrida leve",
     "bike": "90 Minute Endurance"
    }
   ],
@@ -1359,7 +1359,7 @@
     "turno": "Manhã",
     "mod": "Bike",
     "treino": "90 Minute Endurance",
-    "detalhe": "continue em Z2 até 1h45",
+    "detalhe": "",
     "bike": "90 Minute Endurance"
    }
   ],
@@ -1449,9 +1449,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "pare aos 75' · ao descer, 10' de corrida leve",
-    "bike": "90 Minute Endurance"
+    "treino": "Endurance #7",
+    "detalhe": "ao descer, 10' de corrida leve",
+    "bike": "Endurance #7"
    }
   ],
   "2027-03-14": [
@@ -1736,9 +1736,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "pare aos 75'",
-    "bike": "90 Minute Endurance"
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
    }
   ],
   "2027-04-04": [
@@ -1827,9 +1827,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "pare aos 75'",
-    "bike": "90 Minute Endurance"
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
    }
   ],
   "2027-04-11": [
@@ -1918,9 +1918,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "pare aos 60'",
-    "bike": "90 Minute Endurance"
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
    }
   ],
   "2027-04-18": [
@@ -2016,9 +2016,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "continue em Z2 até 2h00",
-    "bike": "90 Minute Endurance"
+    "treino": "Climbing - Free ride.",
+    "detalhe": "",
+    "bike": "Climbing - Free ride."
    }
   ],
   "2027-04-25": [
@@ -2107,9 +2107,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "pare aos 60'",
-    "bike": "90 Minute Endurance"
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
    }
   ],
   "2027-05-02": [
@@ -2198,9 +2198,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "pare aos 60'",
-    "bike": "90 Minute Endurance"
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
    }
   ],
   "2027-05-09": [
@@ -2387,9 +2387,9 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "pare aos 60'",
-    "bike": "90 Minute Endurance"
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
    }
   ],
   "2027-05-23": [
@@ -2414,9 +2414,9 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "Zone 2 Steady State",
+    "treino": "Cadence Changers #1",
     "detalhe": "",
-    "bike": "Zone 2 Steady State"
+    "bike": "Cadence Changers #1"
    }
   ],
   "2027-05-26": [
@@ -2472,12 +2472,12 @@
  },
  "bike": [
   {
-   "name": "Zone 2 Steady State",
+   "name": "Cadence Changers #1",
    "onde": "MyWhoosh",
-   "dur": "40'",
-   "est": "Quase todo a ~50% do FTP. Pare aos 40'.",
+   "dur": "42'",
+   "est": "Esforços de 1' a 70% com 3' a 50%, cadência 90–120.",
    "lo": 0.5,
-   "hi": 0.6,
+   "hi": 0.7,
    "uso": "Soltar a perna na semana da prova."
   },
   {
@@ -2499,13 +2499,31 @@
    "uso": "Z2 de uma hora: quinta à noite."
   },
   {
+   "name": "Endurance #8",
+   "onde": "MyWhoosh",
+   "dur": "84'",
+   "est": "Blocos de 65–80%, sem nada acima de 80%.",
+   "lo": 0.65,
+   "hi": 0.8,
+   "uso": "Pedal de sábado médio. 60 g de carboidrato por hora; ventilador forte."
+  },
+  {
    "name": "90 Minute Endurance",
    "onde": "MyWhoosh",
    "dur": "90'",
-   "est": "Blocos estáveis a 60–75%, sem picos. Mais curto: pare no tempo do calendário. Mais longo: continue em percurso livre no mesmo watts.",
+   "est": "Blocos estáveis a 60–75%, sem picos.",
    "lo": 0.6,
    "hi": 0.75,
    "uso": "Pedal longo de sábado. 60 g de carboidrato e 750 ml por hora; ventilador forte."
+  },
+  {
+   "name": "Climbing - Free ride.",
+   "onde": "MyWhoosh",
+   "dur": "2h",
+   "est": "Percurso livre de 2h, sem metas: segure os watts de Z2 você mesmo.",
+   "lo": 0.6,
+   "hi": 0.72,
+   "uso": "O pedal mais longo do plano (semana de alívio da corrida)."
   },
   {
    "name": "Sweetspot Training",
