@@ -2782,6 +2782,43 @@
    ]
   ]
  },
+ "padrao": [
+  [
+   "Seg",
+   "Legs",
+   "—"
+  ],
+  [
+   "Ter",
+   "Corrida leve",
+   "Sweet spot (rolo)"
+  ],
+  [
+   "Qua",
+   "Mar · volume",
+   "Upper A"
+  ],
+  [
+   "Qui",
+   "Corrida de qualidade",
+   "Z2 (rolo)"
+  ],
+  [
+   "Sex",
+   "Mar · técnica",
+   "Upper B"
+  ],
+  [
+   "Sáb",
+   "Mar (opcional) → pedal longo",
+   "—"
+  ],
+  [
+   "Dom",
+   "Longão",
+   "—"
+  ]
+ ],
  "regras": [
   "Corridas do Runna: leve na terça, qualidade na quinta, longão no domingo.",
   "Bike na terça (sweet spot), quinta (Z2) e sábado (longo), nunca em dias seguidos.",

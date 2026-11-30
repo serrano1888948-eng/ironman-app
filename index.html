@@ -298,6 +298,14 @@
   .rules { margin:0 16px 16px; }
   .rule { font-size:12px; color:var(--text); padding:6px 0; border-bottom:1px solid rgba(39,39,39,0.6); line-height:1.45; }
   .plan-ver { text-align:center; font-family:'Space Mono',monospace; font-size:9px; color:var(--muted); padding:10px 0 20px; }
+  .grid-std { margin:0 16px 8px; background:var(--card); border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+  .grid-std table { width:100%; border-collapse:collapse; }
+  .grid-std th { font-family:'Space Mono',monospace; font-size:9px; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); text-align:left; padding:8px 10px; border-bottom:1px solid var(--border); font-weight:400; }
+  .grid-std td { font-size:12px; color:var(--text); padding:8px 10px; border-bottom:1px solid rgba(39,39,39,0.6); vertical-align:top; }
+  .grid-std tr:last-child td { border-bottom:none; }
+  .grid-std td.d { font-family:'Space Mono',monospace; font-size:10px; color:var(--muted); text-transform:uppercase; width:44px; }
+  .grid-std tr.now td { background:var(--accent-dim); color:var(--white); font-weight:600; }
+  .grid-std tr.now td.d { color:var(--accent); }
 </style>
 </head>
 <body>
@@ -316,6 +324,8 @@
   </div>
   <div class="section-title">Hoje</div>
   <div id="today-list"></div>
+  <div class="section-title">Semana padrão</div>
+  <div class="grid-std" id="grid-std"></div>
   <div class="section-title"><span id="wk-title">Semana</span>
     <span class="wk-nav"><button class="wk-btn" onclick="moveWeek(-1)">‹</button><button class="wk-btn" onclick="moveWeek(0)">●</button><button class="wk-btn" onclick="moveWeek(1)">›</button></span>
   </div>
@@ -448,6 +458,14 @@
     document.getElementById('today-list').innerHTML = html;
   }
 
+  function renderGrid() {
+    if (!PLAN.padrao) return;
+    const hoje = DOW[new Date().getDay()];
+    document.getElementById('grid-std').innerHTML = `<table><thead><tr><th></th><th>Manhã</th><th>Noite</th></tr></thead><tbody>${
+      PLAN.padrao.map(([d, m, n]) => `<tr class="${d === hoje ? 'now' : ''}"><td class="d">${esc(d)}</td><td>${esc(m)}</td><td>${esc(n)}</td></tr>`).join('')
+    }</tbody></table>`;
+  }
+
   function renderWeek() {
     const today = new Date();
     const wn = weekNum(today) + weekOffset;
@@ -516,7 +534,7 @@
   const STRAVA_MOD = { Run:'Corrida', TrailRun:'Corrida', VirtualRun:'Corrida', Swim:'Natação', Ride:'Bike', VirtualRide:'Bike', WeightTraining:'Musculação', Workout:'Musculação' };
   function isDone(dateIso, mod) { return (doneByDate[dateIso] || []).includes(mod); }
 
-  function renderAll() { renderToday(); renderWeek(); renderBike(); }
+  function renderAll() { renderToday(); renderGrid(); renderWeek(); renderBike(); }
 
   async function loadPlan() {
     try {
