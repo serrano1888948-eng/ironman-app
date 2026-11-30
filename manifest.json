@@ -1,7 +1,7 @@
 {
-  "name": "Triatleta & Bodybuilder",
+  "name": "Projeto LS · Road to Iron Man",
   "short_name": "IronMan",
-  "description": "Programa de treino Projeto Iron Man",
+  "description": "Plano de treino do Projeto LS",
   "start_url": "/ironman-app/",
   "display": "standalone",
   "background_color": "#0a0a0a",

@@ -1,0 +1,2840 @@
+{
+ "version": "2026-11-30",
+ "start": "2026-11-30",
+ "weeks": 26,
+ "ftp": 208,
+ "race": {
+  "name": "Meia da Maratona do Rio",
+  "date": "2027-05-30",
+  "goal": "sub 1h50 (~5:12/km)"
+ },
+ "phases": {
+  "1": "Base",
+  "2": "Base",
+  "3": "Base",
+  "4": "Alívio · viagem",
+  "5": "Base",
+  "6": "Construção + olímpico",
+  "7": "Construção + olímpico",
+  "8": "Construção + olímpico · alívio",
+  "9": "Construção + olímpico",
+  "10": "Construção + olímpico",
+  "11": "Construção + olímpico",
+  "12": "Construção + olímpico · alívio",
+  "13": "Construção + olímpico",
+  "14": "Construção + olímpico",
+  "15": "Construção + olímpico",
+  "16": "Construção + olímpico · alívio",
+  "17": "Construção + olímpico",
+  "18": "Foco na meia",
+  "19": "Foco na meia",
+  "20": "Foco na meia",
+  "21": "Foco na meia · alívio",
+  "22": "Foco na meia",
+  "23": "Foco na meia",
+  "24": "Foco na meia",
+  "25": "Polimento da meia",
+  "26": "Polimento da meia"
+ },
+ "notes": {
+  "2026-12-21": "Em Jacareí/SJC até 27/12: sem rolo e sem mar.",
+  "2027-02-16": "Reteste de FTP.",
+  "2027-04-20": "Reteste de FTP.",
+  "2027-05-29": "Véspera da meia: descanso, jantar com carboidrato.",
+  "2027-05-30": "PROVA."
+ },
+ "days": {
+  "2026-11-30": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "LEVE: −1 série, RIR 3 · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-01": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 12 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Sweetspot #1",
+    "detalhe": "",
+    "bike": "Sweetspot #1"
+   }
+  ],
+  "2026-12-02": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume (professor)",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-03": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 11 km · 300 m variáveis (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Endurance #7",
+    "detalhe": "no limite baixo: 120–140 W",
+    "bike": "Endurance #7"
+   }
+  ],
+  "2026-12-04": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica (professor)",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-05": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar com o professor (opcional), antes do pedal",
+    "detalhe": "1,5–2 km; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "pare aos 60'",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2026-12-06": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo progressivo 17 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2026-12-07": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-08": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 11 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "30min Sub-Threshold",
+    "detalhe": "",
+    "bike": "30min Sub-Threshold"
+   }
+  ],
+  "2026-12-09": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume (professor)",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-10": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 11,8 km · 400 m repetições (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2026-12-11": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica (professor)",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-12": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar com o professor (opcional), antes do pedal",
+    "detalhe": "1,5–2 km; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "pare aos 75'",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2026-12-13": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo 17 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2026-12-14": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-15": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 12 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Sweetspot 12 minute",
+    "detalhe": "",
+    "bike": "Sweetspot 12 minute"
+   }
+  ],
+  "2026-12-16": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume (professor)",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-17": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 12 km · 3-2-1 treino de ritmo (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2026-12-18": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica (professor)",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-19": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar com o professor (opcional), antes do pedal",
+    "detalhe": "1,5–2 km; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "pare aos 60'",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2026-12-20": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo em bloco 17 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2026-12-21": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "ALÍVIO: −1 série · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-22": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 9 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Rua Z2",
+    "detalhe": "",
+    "bike": "Rua Z2"
+   }
+  ],
+  "2026-12-23": [
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-24": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 8 km · 400 m variáveis (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   }
+  ],
+  "2026-12-25": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "Rua com morros",
+    "detalhe": "",
+    "bike": "Rua com morros"
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-27": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo 10 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
+    "bike": null
+   }
+  ],
+  "2026-12-28": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-29": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 12 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Sweetspot 12 minute",
+    "detalhe": "",
+    "bike": "Sweetspot 12 minute"
+   }
+  ],
+  "2026-12-30": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume (professor)",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2026-12-31": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 11,2 km · 8-4-2 repetições rápidas (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-01-01": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica (professor)",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-02": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar com o professor (opcional), antes do pedal",
+    "detalhe": "1,5–2 km; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo progressivo 17 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-01-04": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-05": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 14 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Sweetspot #1",
+    "detalhe": "",
+    "bike": "Sweetspot #1"
+   }
+  ],
+  "2027-01-06": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-07": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 12 km · corrida progressiva (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-01-08": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-09": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar (opcional), antes do pedal",
+    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-01-10": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo 17 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-01-11": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-12": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 12 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Sub Threshold #4",
+    "detalhe": "",
+    "bike": "Sub Threshold #4"
+   }
+  ],
+  "2027-01-13": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-14": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 12 km · 200 m forte/leve (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
+   }
+  ],
+  "2027-01-15": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-16": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "pare aos 75'",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-01-17": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo em bloco 17 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-01-18": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "ALÍVIO: −1 série · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-19": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 9 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Sweetspot Training",
+    "detalhe": "",
+    "bike": "Sweetspot Training"
+   }
+  ],
+  "2027-01-20": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-21": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 8,2 km · 200 m repetições (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-01-22": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-23": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar (opcional), antes do pedal",
+    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-01-24": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo 10 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
+    "bike": null
+   }
+  ],
+  "2027-01-25": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-26": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 15 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Sub Threshold #4",
+    "detalhe": "",
+    "bike": "Sub Threshold #4"
+   }
+  ],
+  "2027-01-27": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-28": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 12 km · 1 km forte/leve (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
+   }
+  ],
+  "2027-01-29": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-01-30": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar (opcional), antes do pedal",
+    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-01-31": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo progressivo 17 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-02-01": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-02-02": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 15 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Sweet Spot 15",
+    "detalhe": "",
+    "bike": "Sweet Spot 15"
+   }
+  ],
+  "2027-02-03": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-02-04": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 13 km · 2 km treino de ritmo (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-02-05": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-02-06": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar (opcional), antes do pedal",
+    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "continue em Z2 até 1h45 · ao descer, 10' de corrida leve",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-02-07": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo 17 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-02-08": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-02-09": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 13 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Sub Threshold #4",
+    "detalhe": "",
+    "bike": "Sub Threshold #4"
+   }
+  ],
+  "2027-02-10": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-02-11": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 12,2 km · 400 m para 200 m (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
+   }
+  ],
+  "2027-02-12": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-02-13": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "pare aos 75'",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-02-14": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo em bloco 17 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-02-15": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "ALÍVIO: −1 série · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-02-16": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 9 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Ramp Test",
+    "detalhe": "atualize o FTP na aba Ajustes",
+    "bike": "Ramp Test"
+   }
+  ],
+  "2027-02-17": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-02-18": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 9 km · 5 km contrarrelógio (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-02-19": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-02-20": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar (opcional), antes do pedal",
+    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "continue em Z2 até 1h45",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-02-21": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo 10 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
+    "bike": null
+   }
+  ],
+  "2027-02-22": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-02-23": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 15 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "LS-SS-2x20",
+    "detalhe": "",
+    "bike": "LS-SS-2x20"
+   }
+  ],
+  "2027-02-24": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-02-25": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 13 km · metade constante, metade ritmo (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
+   }
+  ],
+  "2027-02-26": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-02-27": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar (opcional), antes do pedal",
+    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "continue em Z2 até 1h45 · ao descer, 10' de corrida leve",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-02-28": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo progressivo 17 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-03-01": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-02": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 14 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "LS-SS-3x15",
+    "detalhe": "",
+    "bike": "LS-SS-3x15"
+   }
+  ],
+  "2027-03-03": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-04": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 13 km · intervalos em pirâmide (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-03-05": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-06": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar (opcional), antes do pedal",
+    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "continue em Z2 até 1h45",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-03-07": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo 18 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-03-08": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-09": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 15 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "LS-SS-2x20",
+    "detalhe": "",
+    "bike": "LS-SS-2x20"
+   }
+  ],
+  "2027-03-10": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-11": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 13 km · 300 m variáveis (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
+   }
+  ],
+  "2027-03-12": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-13": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "pare aos 75' · ao descer, 10' de corrida leve",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-03-14": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo em bloco 19 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-03-15": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "ALÍVIO: −1 série · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-16": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 10 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Sweetspot Training",
+    "detalhe": "",
+    "bike": "Sweetspot Training"
+   }
+  ],
+  "2027-03-17": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-18": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 9 km · 1 km forte/leve (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-03-19": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-20": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar (opcional), antes do pedal",
+    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-03-21": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo 11 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
+    "bike": null
+   }
+  ],
+  "2027-03-22": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-23": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 15 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "LS-SS-3x15",
+    "detalhe": "",
+    "bike": "LS-SS-3x15"
+   }
+  ],
+  "2027-03-24": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-25": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 13 km · 1 km repetições (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
+   }
+  ],
+  "2027-03-26": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-27": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar (opcional), antes do pedal",
+    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-03-28": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo progressivo 20 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-03-29": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-03-30": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 17 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "LS-SS-2x20",
+    "detalhe": "",
+    "bike": "LS-SS-2x20"
+   }
+  ],
+  "2027-03-31": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-01": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 13 km · 4-3-2-1 treino de ritmo (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-04-02": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-03": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "pare aos 75'",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-04-04": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo de meia maratona 21,1 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-04-05": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-06": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 15 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "LS-SS-3x15",
+    "detalhe": "",
+    "bike": "LS-SS-3x15"
+   }
+  ],
+  "2027-04-07": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-08": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 12,9 km · 400 m variáveis (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
+   }
+  ],
+  "2027-04-09": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-10": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "pare aos 75'",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-04-11": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo 22 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-04-12": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-13": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 13 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "LS-SS-2x15",
+    "detalhe": "",
+    "bike": "LS-SS-2x15"
+   }
+  ],
+  "2027-04-14": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-15": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 12,8 km · km + 200 m (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-04-16": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-17": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "pare aos 60'",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-04-18": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo em ritmo de prova 23 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-04-19": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "ALÍVIO: −1 série · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-20": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 10 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Ramp Test",
+    "detalhe": "atualize o FTP na aba Ajustes",
+    "bike": "Ramp Test"
+   }
+  ],
+  "2027-04-21": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-22": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 9,1 km · 5 milhas contrarrelógio (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-04-23": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-24": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar (opcional), antes do pedal",
+    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "continue em Z2 até 2h00",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-04-25": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo 13 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
+    "bike": null
+   }
+  ],
+  "2027-04-26": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-27": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 15 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "LS-SS-2x20",
+    "detalhe": "",
+    "bike": "LS-SS-2x20"
+   }
+  ],
+  "2027-04-28": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-04-29": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 13 km · 2 km treino de ritmo (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-04-30": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-05-01": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "pare aos 60'",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-05-02": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo em bloco 24 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-05-03": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-05-04": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 13 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "LS-SS-2x15",
+    "detalhe": "",
+    "bike": "LS-SS-2x15"
+   }
+  ],
+  "2027-05-05": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-05-06": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 11,8 km · 400 m repetições (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7"
+   }
+  ],
+  "2027-05-07": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-05-08": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "pare aos 60'",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-05-09": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo em ritmo de prova 22 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-05-10": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-05-11": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 13 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Sub Threshold #4",
+    "detalhe": "",
+    "bike": "Sub Threshold #4"
+   }
+  ],
+  "2027-05-12": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1,5–2,5 km contínuos",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-05-13": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 10 km · 6 km treino de ritmo (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-05-14": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-05-15": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar (opcional), antes do pedal",
+    "detalhe": "30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-05-16": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo progressivo 17 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "bike": null
+   }
+  ],
+  "2027-05-17": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "POLIMENTO: metade das séries · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-05-18": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 12 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Sweetspot Training",
+    "detalhe": "",
+    "bike": "Sweetspot Training"
+   }
+  ],
+  "2027-05-19": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1–1,5 km solto",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "POLIMENTO: metade das séries · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-05-20": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 9 km · 1 km em ritmos alternados (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-05-21": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Educativos, cadência, respiração bilateral",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "POLIMENTO: metade das séries · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-05-22": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "90 Minute Endurance",
+    "detalhe": "pare aos 60'",
+    "bike": "90 Minute Endurance"
+   }
+  ],
+  "2027-05-23": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo 13 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
+    "bike": null
+   }
+  ],
+  "2027-05-24": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "POLIMENTO: metade das séries · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null
+   }
+  ],
+  "2027-05-25": [
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Zone 2 Steady State",
+    "detalhe": "",
+    "bike": "Zone 2 Steady State"
+   }
+  ],
+  "2027-05-26": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · volume",
+    "detalhe": "1–1,5 km solto",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "POLIMENTO: metade das séries · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null
+   }
+  ],
+  "2027-05-27": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 8 km · km em ritmo de prova (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2"
+   }
+  ],
+  "2027-05-28": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Mar · técnica",
+    "detalhe": "Solta, 20–30 min",
+    "bike": null
+   }
+  ],
+  "2027-05-30": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "MEIA DA MARATONA DO RIO · 21,1 km",
+    "detalhe": "Meta sub 1h50 · primeiros 5 km a ~5:15 · gel aos 40 e 80 min",
+    "bike": null
+   }
+  ]
+ },
+ "bike": [
+  {
+   "name": "Zone 2 Steady State",
+   "onde": "MyWhoosh",
+   "dur": "40'",
+   "est": "Quase todo a ~50% do FTP. Pare aos 40'.",
+   "lo": 0.5,
+   "hi": 0.6,
+   "uso": "Soltar a perna na semana da prova."
+  },
+  {
+   "name": "Base Miles #2",
+   "onde": "MyWhoosh",
+   "dur": "45'",
+   "est": "Blocos de 62–71%, sem picos, cadência 85–95.",
+   "lo": 0.62,
+   "hi": 0.71,
+   "uso": "Z2 curto: quinta à noite nas semanas leves."
+  },
+  {
+   "name": "Endurance #7",
+   "onde": "MyWhoosh",
+   "dur": "58'",
+   "est": "Estável a 63–73%, sem picos.",
+   "lo": 0.63,
+   "hi": 0.73,
+   "uso": "Z2 de uma hora: quinta à noite."
+  },
+  {
+   "name": "90 Minute Endurance",
+   "onde": "MyWhoosh",
+   "dur": "90'",
+   "est": "Blocos estáveis a 60–75%, sem picos. Mais curto: pare no tempo do calendário. Mais longo: continue em percurso livre no mesmo watts.",
+   "lo": 0.6,
+   "hi": 0.75,
+   "uso": "Pedal longo de sábado. 60 g de carboidrato e 750 ml por hora; ventilador forte."
+  },
+  {
+   "name": "Sweetspot Training",
+   "onde": "MyWhoosh",
+   "dur": "41'",
+   "est": "3×5' a 86% (5' a 50%).",
+   "lo": 0.86,
+   "hi": 0.86,
+   "uso": "Semanas de alívio e polimento: mantém o estímulo sem cansar."
+  },
+  {
+   "name": "Sweetspot #1",
+   "onde": "MyWhoosh",
+   "dur": "50'",
+   "est": "3×8' a 86% (5' a 50%).",
+   "lo": 0.86,
+   "hi": 0.86,
+   "uso": "Primeiro bloco de força contínua."
+  },
+  {
+   "name": "30min Sub-Threshold",
+   "onde": "MyWhoosh",
+   "dur": "58'",
+   "est": "3×10' a 84–96% (3' a 65%) + 5×30\" a 89%.",
+   "lo": 0.84,
+   "hi": 0.96,
+   "uso": "Progressão do Sweetspot #1."
+  },
+  {
+   "name": "Sweetspot 12 minute",
+   "onde": "MyWhoosh",
+   "dur": "63'",
+   "est": "2×12' a 88% + 4×1' a 98% + 4' a 95%.",
+   "lo": 0.88,
+   "hi": 0.98,
+   "uso": "Tem tiros no fim: só até fevereiro."
+  },
+  {
+   "name": "Sub Threshold #4",
+   "onde": "MyWhoosh",
+   "dur": "58'",
+   "est": "3×10' a 88–94% (3' a 65%) + 5×30\" a 89%.",
+   "lo": 0.88,
+   "hi": 0.94,
+   "uso": "Sweet spot clássico; o mais usado do plano."
+  },
+  {
+   "name": "Sweet Spot 15",
+   "onde": "MyWhoosh",
+   "dur": "62'",
+   "est": "2×15' a 88% + 5' a 98% + 3×1' a 121%.",
+   "lo": 0.88,
+   "hi": 1.21,
+   "uso": "Tem tiros acima do limiar: só até fevereiro."
+  },
+  {
+   "name": "LS-SS-2x15",
+   "onde": "CRIAR",
+   "dur": "50'",
+   "est": "10' aquecimento → 2×15' a 88–93% (5' a 55%) → 5' desaquecimento.",
+   "lo": 0.88,
+   "hi": 0.93,
+   "uso": "Sweet spot limpo para março a maio."
+  },
+  {
+   "name": "LS-SS-2x20",
+   "onde": "CRIAR",
+   "dur": "60'",
+   "est": "10' aquecimento → 2×20' a 88–93% (5' a 55%) → 5' desaquecimento.",
+   "lo": 0.88,
+   "hi": 0.93,
+   "uso": "O clássico para subir o FTP; simula o esforço do olímpico."
+  },
+  {
+   "name": "LS-SS-3x15",
+   "onde": "CRIAR",
+   "dur": "70'",
+   "est": "10' aquecimento → 3×15' a 88–93% (5' a 55%) → 5' desaquecimento.",
+   "lo": 0.88,
+   "hi": 0.93,
+   "uso": "O mais pesado do plano. Só com perna boa."
+  },
+  {
+   "name": "Ramp Test",
+   "onde": "MyWhoosh (Testing)",
+   "dur": "~30'",
+   "est": "Teste de FTP. Sem treino forte na véspera; depois só 10' de giro leve.",
+   "lo": null,
+   "hi": null,
+   "uso": "Atualize o FTP na aba Ajustes."
+  },
+  {
+   "name": "Rua Z2",
+   "onde": "Rua",
+   "dur": "60'",
+   "est": "Terreno plano, sem medidor de potência.",
+   "lo": null,
+   "hi": null,
+   "uso": "Pilotagem: marcha, curva, comer e beber pedalando. FC 105–125."
+  },
+  {
+   "name": "Rua com morros",
+   "onde": "Rua",
+   "dur": "75–90'",
+   "est": "Jacareí → Santa Branca ida e volta. Subidas sentado, marcha leve.",
+   "lo": null,
+   "hi": null,
+   "uso": "FC até 140; descer devagar; treinar soltar o pedal antes da 1ª subida."
+  }
+ ],
+ "musc": [
+  {
+   "nome": "Legs",
+   "quando": "Segunda de manhã",
+   "ex": [
+    [
+     "Back Squat",
+     3,
+     "5–6",
+     "RIR 2–3"
+    ],
+    [
+     "RDL com Barra",
+     3,
+     "6–8",
+     "RIR 2–3"
+    ],
+    [
+     "Leg Press",
+     3,
+     "10–12",
+     "RIR 2"
+    ],
+    [
+     "Mesa Flexora",
+     3,
+     "10–12",
+     "RIR 2"
+    ],
+    [
+     "Cadeira Extensora",
+     2,
+     "12–15",
+     "RIR 1–2"
+    ]
+   ]
+  },
+  {
+   "nome": "Upper A",
+   "quando": "Quarta à noite",
+   "ex": [
+    [
+     "Supino Inclinado Halteres",
+     4,
+     "6–8",
+     "RIR 1–2"
+    ],
+    [
+     "Barra Fixa Pegada Neutra",
+     4,
+     "máx",
+     "RIR 1–2"
+    ],
+    [
+     "Remada Curvada Barra",
+     4,
+     "6–8",
+     "RIR 1–2"
+    ],
+    [
+     "Desenvolvimento Halteres",
+     3,
+     "8–10",
+     "RIR 1–2"
+    ],
+    [
+     "Elevação Lateral Cabo",
+     3,
+     "12–15",
+     "última à falha"
+    ]
+   ]
+  },
+  {
+   "nome": "Upper B",
+   "quando": "Sexta à noite",
+   "ex": [
+    [
+     "Supino Inclinado Halteres",
+     4,
+     "8–10",
+     "RIR 1–2"
+    ],
+    [
+     "Puxada Aberta",
+     4,
+     "8–10",
+     "RIR 1–2"
+    ],
+    [
+     "Crucifixo Cabo",
+     3,
+     "12–15",
+     "última à falha"
+    ],
+    [
+     "Remada Curvada Barra",
+     3,
+     "10–12",
+     "RIR 1–2"
+    ],
+    [
+     "Elevação Lateral Cabo",
+     3,
+     "12–15",
+     "última à falha"
+    ]
+   ]
+  }
+ ],
+ "zonas": {
+  "corrida": [
+   [
+    "Z1",
+    "< 120"
+   ],
+   [
+    "Z2",
+    "120–150"
+   ],
+   [
+    "Z3",
+    "151–170"
+   ],
+   [
+    "Z4",
+    "171–183"
+   ],
+   [
+    "Z5",
+    "184–200"
+   ]
+  ],
+  "bike": [
+   [
+    "Z1",
+    0,
+    0.55
+   ],
+   [
+    "Z2",
+    0.56,
+    0.75
+   ],
+   [
+    "Z3",
+    0.76,
+    0.87
+   ],
+   [
+    "Sweet spot",
+    0.88,
+    0.93
+   ],
+   [
+    "Z4",
+    0.94,
+    1.05
+   ],
+   [
+    "Z5",
+    1.06,
+    1.2
+   ]
+  ]
+ },
+ "regras": [
+  "Corridas do Runna: leve na terça, qualidade na quinta, longão no domingo.",
+  "Bike na terça (sweet spot), quinta (Z2) e sábado (longo), nunca em dias seguidos.",
+  "Corrida e natação nunca no mesmo dia. Mar cancelado não precisa ser compensado.",
+  "Longão: primeiro bloco em conversa (FC até 145), sair às 6h, gel a cada 40 min.",
+  "Na bike, treine por watts. Na rua sem medidor: Z2 = FC 105–125.",
+  "Treinos do MyWhoosh com tiros acima do limiar: só até fevereiro.",
+  "Musculação por sensação: sobrou mais do que o RIR pedido, sobe a carga na próxima.",
+  "Perna pesada no sábado: a bike sai, nunca o longão."
+ ],
+ "marcos": [
+  {
+   "data": "Dezembro 2026",
+   "titulo": "Rei e Rainha do Mar",
+   "tipo": "m1",
+   "desc": "Prova no mar com o professor."
+  },
+  {
+   "data": "Dez 2026 → Mar 2027",
+   "titulo": "Base + construção",
+   "tipo": "fase2",
+   "desc": "Plano de meia do Runna, bike com sweet spot (FTP 208 → meta 230–245 W), mar 2–3x por semana.",
+   "atual": true
+  },
+  {
+   "data": "Março 2027 · data a definir",
+   "titulo": "Triathlon Olímpico",
+   "tipo": "m1",
+   "desc": "1,5 km natação · 40 km bike · 10 km corrida."
+  },
+  {
+   "data": "Abr → Mai 2027",
+   "titulo": "Foco na meia",
+   "tipo": "fase2",
+   "desc": "Longões de 20–24 km com ritmo de prova; bike só sweet spot limpo."
+  },
+  {
+   "data": "30 de maio de 2027",
+   "titulo": "Meia da Maratona do Rio",
+   "tipo": "m2",
+   "desc": "21,1 km · meta sub 1h50."
+  },
+  {
+   "data": "2º semestre 2027",
+   "titulo": "Sprints e olímpicos",
+   "tipo": "fase3",
+   "desc": "Ano de conhecer o esporte. Bebê previsto para agosto."
+  },
+  {
+   "data": "2028",
+   "titulo": "IRONMAN 70.3",
+   "tipo": "m2",
+   "desc": "1,9 km natação · 90 km bike · 21,1 km corrida."
+  }
+ ]
+}

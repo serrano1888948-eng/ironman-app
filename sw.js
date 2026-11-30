@@ -1,47 +1,23 @@
-const CACHE = 'ironman-v2';
-const FILES = [
-  '/ironman-app/',
-  '/ironman-app/index.html',
-  '/ironman-app/manifest.json',
-  '/ironman-app/icon.svg'
-];
-
-// URLs que NUNCA devem ser cacheadas (Firebase + APIs externas)
-const BYPASS = [
-  'firebaseio.com',
-  'googleapis.com',
-  'gstatic.com',
-  'firebaseapp.com',
-  'google.com'
-];
+const CACHE = 'ironman-v3';
+const FILES = ['/ironman-app/', '/ironman-app/index.html', '/ironman-app/manifest.json', '/ironman-app/icon.svg', '/ironman-app/plan.json'];
 
 self.addEventListener('install', e => {
-  e.waitUntil(
-    caches.open(CACHE).then(c => c.addAll(FILES))
-  );
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));
   self.skipWaiting();
 });
 
 self.addEventListener('activate', e => {
-  e.waitUntil(
-    caches.keys().then(keys =>
-      Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))
-    )
-  );
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))));
   self.clients.claim();
 });
 
+// Rede primeiro (o plano e o app mudam com frequência); cache só se estiver offline.
 self.addEventListener('fetch', e => {
-  const url = e.request.url;
-
-  // Firebase e APIs externas — sempre vai para a rede, nunca cache
-  if (BYPASS.some(domain => url.includes(domain))) {
-    e.respondWith(fetch(e.request));
-    return;
-  }
-
-  // Arquivos do app — cache first, fallback para rede
+  const url = new URL(e.request.url);
+  if (e.request.method !== 'GET' || url.origin !== self.location.origin) return;
   e.respondWith(
-    caches.match(e.request).then(r => r || fetch(e.request))
+    fetch(e.request)
+      .then(res => { const copy = res.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); return res; })
+      .catch(() => caches.match(e.request).then(r => r || caches.match('/ironman-app/index.html')))
   );
 });

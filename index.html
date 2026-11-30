@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -249,592 +248,295 @@
   .strava-section-title { font-family: 'Space Mono', monospace; font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin: 16px 0 10px; }
 
   footer { border-top: 1px solid var(--border); padding: 12px 16px; font-family: 'Space Mono', monospace; font-size: 9px; color: var(--muted); display: flex; justify-content: space-between; margin-top: 8px; }
+  /* ===== v3: plano no app ===== */
+  .hero { padding: 52px 16px 14px; border-bottom: 1px solid var(--border); }
+  .hero-row { display:flex; justify-content:space-between; align-items:flex-end; gap:12px; }
+  .hero-date { font-size: 20px; font-weight: 700; color: var(--white); text-transform: capitalize; }
+  .hero-sub { font-family:'Space Mono',monospace; font-size:10px; color:var(--muted); margin-top:4px; letter-spacing:0.04em; }
+  .countdown { text-align:right; flex-shrink:0; }
+  .countdown-num { font-family:'Space Mono',monospace; font-size:22px; font-weight:700; color:var(--accent); line-height:1; }
+  .countdown-lbl { font-family:'Space Mono',monospace; font-size:8px; color:var(--muted); text-transform:uppercase; letter-spacing:0.1em; margin-top:3px; }
+  .section-title { font-family:'Space Mono',monospace; font-size:10px; letter-spacing:0.15em; text-transform:uppercase; color:var(--muted); padding:16px 16px 10px; display:flex; justify-content:space-between; align-items:center; }
+  .sess { background: var(--card); border:1px solid var(--border); border-left:3px solid var(--muted); border-radius:10px; padding:12px 14px; margin:0 16px 8px; position:relative; }
+  .sess.Corrida { border-left-color:#ff6b6b; } .sess.Natação { border-left-color:var(--purple); }
+  .sess.Bike { border-left-color:var(--orange); } .sess.Musculação { border-left-color:var(--accent); }
+  .sess-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:4px; gap:8px; }
+  .sess-meta { font-family:'Space Mono',monospace; font-size:9px; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+  .sess-name { font-size:15px; font-weight:700; color:var(--white); }
+  .sess-det { font-size:12px; color:var(--text); opacity:0.85; margin-top:4px; line-height:1.45; }
+  .sess-watts { font-family:'Space Mono',monospace; font-size:16px; font-weight:700; color:var(--orange); margin-top:6px; }
+  .sess-done { font-size:14px; }
+  .note { margin:0 16px 10px; padding:10px 12px; border-radius:8px; background:var(--accent-dim); border:1px solid rgba(200,241,53,0.2); font-size:12px; color:var(--white); }
+  .rest { margin:0 16px 8px; padding:18px 14px; border-radius:10px; border:1px dashed var(--border); color:var(--muted); font-size:13px; text-align:center; }
+  .wk-nav { display:flex; gap:6px; }
+  .wk-btn { background:var(--card); border:1px solid var(--border); color:var(--text); border-radius:6px; padding:3px 10px; font-family:'Space Mono',monospace; font-size:12px; cursor:pointer; touch-action:manipulation; }
+  .day-block { margin:0 16px 10px; background:var(--card); border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+  .day-block.today { box-shadow:0 0 0 1.5px var(--accent); }
+  .day-head { display:flex; justify-content:space-between; padding:8px 12px; border-bottom:1px solid var(--border); font-family:'Space Mono',monospace; font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em; }
+  .day-block.today .day-head { color:var(--accent); }
+  .day-item { display:flex; gap:10px; padding:8px 12px; border-bottom:1px solid rgba(39,39,39,0.6); align-items:flex-start; }
+  .day-item:last-child { border-bottom:none; }
+  .dot { width:8px; height:8px; border-radius:50%; margin-top:5px; flex-shrink:0; background:var(--muted); }
+  .dot.Corrida{background:#ff6b6b}.dot.Natação{background:var(--purple)}.dot.Bike{background:var(--orange)}.dot.Musculação{background:var(--accent)}
+  .day-item-name { font-size:13px; font-weight:600; color:var(--white); }
+  .day-item-det { font-size:11px; color:var(--muted); margin-top:2px; line-height:1.4; }
+  .ftp-box { margin:16px; background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px; display:flex; align-items:center; gap:12px; }
+  .ftp-val { font-family:'Space Mono',monospace; font-size:26px; font-weight:700; color:var(--orange); }
+  .ftp-lbl { font-family:'Space Mono',monospace; font-size:9px; color:var(--muted); text-transform:uppercase; letter-spacing:0.1em; }
+  .ftp-input { width:80px; background:var(--black); border:1px solid var(--border); border-radius:6px; padding:8px; color:var(--white); font-family:'Space Mono',monospace; font-size:14px; }
+  .lib-card { margin:0 16px 8px; background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 14px; }
+  .lib-head { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+  .lib-name { font-size:14px; font-weight:700; color:var(--white); }
+  .lib-tag { font-family:'Space Mono',monospace; font-size:8px; padding:2px 7px; border-radius:20px; font-weight:700; background:var(--orange-dim); color:var(--orange); white-space:nowrap; }
+  .lib-tag.criar { background:var(--accent); color:var(--black); }
+  .lib-est { font-size:12px; color:var(--text); margin-top:6px; line-height:1.45; }
+  .lib-uso { font-size:11px; color:var(--muted); margin-top:4px; }
+  .lib-w { font-family:'Space Mono',monospace; font-size:13px; font-weight:700; color:var(--orange); margin-top:6px; }
+  .zones { margin:0 16px 16px; background:var(--card); border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+  .zone-line { display:flex; justify-content:space-between; padding:8px 12px; border-bottom:1px solid rgba(39,39,39,0.6); font-family:'Space Mono',monospace; font-size:11px; }
+  .zone-line:last-child { border-bottom:none; }
+  .rules { margin:0 16px 16px; }
+  .rule { font-size:12px; color:var(--text); padding:6px 0; border-bottom:1px solid rgba(39,39,39,0.6); line-height:1.45; }
+  .plan-ver { text-align:center; font-family:'Space Mono',monospace; font-size:9px; color:var(--muted); padding:10px 0 20px; }
 </style>
 </head>
 <body>
 
-<div class="sync-bar"><div class="sync-bar-fill" id="sync-fill"></div></div>
-<div class="sync-indicator">
-  <div class="sync-dot" id="sync-dot"></div>
-  <span id="sync-label">local</span>
-</div>
-
-<!-- GRADE SCREEN -->
-<div id="screen-grade" class="screen active">
-  <header>
+<!-- HOJE -->
+<div id="screen-hoje" class="screen active">
+  <div class="hero">
     <span class="tag">Projeto LS · Road to Iron Man</span>
-    <h1>Fase 1 <span>Força, Corrida e Natação</span></h1>
-  </header>
-  <div class="week-header"><div class="week-title">Grade Semanal</div></div>
-  <div class="week-grid">
-    <div class="week-row treino-a" data-day="seg">
-      <div class="week-day">Seg</div>
-      <div class="week-info"><div class="week-activity">Legs</div><div class="week-detail">Sessão isolada · ~55 min</div></div>
-      <span class="week-badge badge-a">MUSCULAÇÃO</span>
-    </div>
-    <div class="week-row corrida" data-day="ter">
-      <div class="week-day">Ter</div>
-      <div class="week-info"><div class="week-activity">Corrida</div><div class="week-detail">Runna · Manhã</div></div>
-      <span class="week-badge badge-run">CORRIDA</span>
-    </div>
-    <div class="week-row natacao" data-day="qua">
-      <div class="week-day">Qua</div>
-      <div class="week-info"><div class="week-activity">Natação</div><div class="week-detail">VemNadar · Mar aberto</div></div>
-      <span class="week-badge badge-nat">NATAÇÃO</span>
-    </div>
-    <div class="week-row treino-b" data-day="qui">
-      <div class="week-day">Qui</div>
-      <div class="week-info"><div class="week-activity">Corrida + Upper A</div><div class="week-detail">Corrida manhã · Musculação noite</div></div>
-      <span class="week-badge badge-b">DUPLO</span>
-    </div>
-    <div class="week-row natacao" data-day="sex">
-      <div class="week-day">Sex</div>
-      <div class="week-info"><div class="week-activity">Natação</div><div class="week-detail">Personal · Técnica</div></div>
-      <span class="week-badge badge-nat">NATAÇÃO</span>
-    </div>
-    <div class="week-row treino-c" data-day="sab">
-      <div class="week-day">Sáb</div>
-      <div class="week-info"><div class="week-activity">Natação + Upper B</div><div class="week-detail">Natação manhã · Musculação depois</div></div>
-      <span class="week-badge badge-c">DUPLO</span>
-    </div>
-    <div class="week-row corrida" data-day="dom">
-      <div class="week-day">Dom</div>
-      <div class="week-info"><div class="week-activity">Long Run</div><div class="week-detail">Runna · Treino mais longo da semana</div></div>
-      <span class="week-badge badge-run">CORRIDA</span>
+    <div class="hero-row">
+      <div>
+        <div class="hero-date" id="hero-date"></div>
+        <div class="hero-sub" id="hero-sub"></div>
+      </div>
+      <div class="countdown"><div class="countdown-num" id="cd-num">—</div><div class="countdown-lbl">dias p/ meia</div></div>
     </div>
   </div>
+  <div class="section-title">Hoje</div>
+  <div id="today-list"></div>
+  <div class="section-title"><span id="wk-title">Semana</span>
+    <span class="wk-nav"><button class="wk-btn" onclick="moveWeek(-1)">‹</button><button class="wk-btn" onclick="moveWeek(0)">●</button><button class="wk-btn" onclick="moveWeek(1)">›</button></span>
   </div>
-
-  <div class="week-header" style="padding-top:8px;"><div class="week-title">Volume Semanal por Grupamento</div></div>
-  <div class="volume-card">
-    <div class="volume-card-title">Séries · Legs + Upper A + Upper B</div>
-    <div class="volume-row"><div class="volume-muscle">Peito</div><div class="volume-bar-wrap"><div class="volume-bar" style="width:69%;background:#FF8C42;"></div></div><div class="volume-num">11</div><div class="volume-label">séries</div></div>
-    <div class="volume-row"><div class="volume-muscle">Costas</div><div class="volume-bar-wrap"><div class="volume-bar" style="width:100%;background:#FF8C42;"></div></div><div class="volume-num">16</div><div class="volume-label">séries</div></div>
-    <div class="volume-row"><div class="volume-muscle">Ombro</div><div class="volume-bar-wrap"><div class="volume-bar" style="width:75%;background:#4d9fff;"></div></div><div class="volume-num">12</div><div class="volume-label">séries</div></div>
-    <div class="volume-row"><div class="volume-muscle">Quadríceps</div><div class="volume-bar-wrap"><div class="volume-bar" style="width:63%;background:#C8F135;"></div></div><div class="volume-num">10</div><div class="volume-label">séries</div></div>
-    <div class="volume-row"><div class="volume-muscle">Posterior de Coxa</div><div class="volume-bar-wrap"><div class="volume-bar" style="width:44%;background:#C8F135;"></div></div><div class="volume-num">7</div><div class="volume-label">séries</div></div>
-  </div>
-
-  <footer><span>PROJETO LS · ROAD TO IRON MAN</span><span>Reavalia em 8–12 semanas</span></footer>
+  <div id="week-list"></div>
+  <div class="plan-ver" id="plan-ver"></div>
 </div>
 
-<!-- TREINO SCREEN -->
-<div id="screen-treino" class="screen">
-  <header>
-    <span class="tag">Projeto LS · Road to Iron Man</span>
-    <h1>Fase 1 <span>Força, Corrida e Natação</span></h1>
-  </header>
-  <div class="tabs">
-    <button class="tab active-a" onclick="showPanel('a',this)">Legs</button>
-    <button class="tab" onclick="showPanel('b',this)">Upper A</button>
-    <button class="tab" onclick="showPanel('c',this)">Upper B</button>
-    <button class="tab" onclick="showPanel('core',this)">Core</button>
+<!-- BIKE -->
+<div id="screen-bike" class="screen">
+  <header><span class="tag">Projeto LS · Bike</span><h1>Treinos <span>MyWhoosh</span></h1></header>
+  <div class="ftp-box">
+    <div style="flex:1"><div class="ftp-lbl">FTP atual</div><div class="ftp-val"><span id="ftp-val">208</span> W</div></div>
+    <input id="ftp-input" class="ftp-input" type="number" inputmode="numeric" placeholder="novo">
+    <button class="btn-reg" onclick="saveFtp()">Salvar</button>
   </div>
-
-  <!-- TREINO A -->
-  <div id="pa" class="panel active">
-    <div class="treino-header a">
-      <div class="treino-day">Segunda-feira · Sessão isolada</div>
-      <div class="treino-name">Legs</div>
-      <div class="treino-meta"><span>5 exercícios</span><span>~55 min</span></div>
-    </div>
-    <table class="ex-table">
-      <thead><tr><th></th><th>Exercício</th><th style="text-align:center">Séries × Reps</th><th>Falha</th></tr></thead>
-      <tbody>
-        <tr data-ex="back-squat"><td class="ex-num">1</td><td><div class="ex-name">Back Squat</div></td><td class="ex-dose">4 × 4–6</td><td class="ex-fail fail-rir">RIR 1–2</td></tr>
-        <tr data-ex="rdl-barra"><td class="ex-num">2</td><td><div class="ex-name">RDL com Barra</div></td><td class="ex-dose">4 × 6–8</td><td class="ex-fail fail-rir">RIR 1–2</td></tr>
-        <tr data-ex="leg-press"><td class="ex-num">3</td><td><div class="ex-name">Leg Press</div></td><td class="ex-dose">3 × 10–12</td><td class="ex-fail fail-opt">Última série — opcional</td></tr>
-        <tr data-ex="mesa-flexora"><td class="ex-num">4</td><td><div class="ex-name">Mesa Flexora</div></td><td class="ex-dose">3 × 10–12</td><td class="ex-fail fail-opt">Última série — opcional</td></tr>
-        <tr data-ex="cadeira-ext"><td class="ex-num">5</td><td><div class="ex-name">Cadeira Extensora</div></td><td class="ex-dose">3 × 12–15</td><td class="ex-fail fail-go">Última série — falha</td></tr>
-      </tbody>
-    </table>
-    <div class="time-badge">⏱ Tempo total <span>~55 min</span></div>
-    <div class="legenda">
-      <div class="leg-title">Legenda</div>
-      <div class="leg-item"><span class="leg-dot fail-rir">RIR</span><span>Para 1–2 reps antes da falha.</span></div>
-      <div class="leg-item"><span class="leg-dot fail-opt">OPT</span><span>Última série até a falha — opcional.</span></div>
-      <div class="leg-item"><span class="leg-dot fail-go">FALHA</span><span>Última série vai até a falha.</span></div>
-    </div>
-  </div>
-
-  <!-- TREINO B -->
-  <div id="pb" class="panel">
-    <div class="treino-header b">
-      <div class="treino-day">Quinta-feira · Após corrida</div>
-      <div class="treino-name">Upper A</div>
-      <div class="treino-meta"><span>5 exercícios</span><span>~45 min</span></div>
-    </div>
-    <table class="ex-table">
-      <thead><tr><th></th><th>Exercício</th><th style="text-align:center">Séries × Reps</th><th>Falha</th></tr></thead>
-      <tbody>
-        <tr data-ex="supino-inc-halt"><td class="ex-num">1</td><td><div class="ex-name">Supino Inclinado com Halteres</div></td><td class="ex-dose">4 × 6–8</td><td class="ex-fail fail-rir">RIR 1–2</td></tr>
-        <tr data-ex="pull-up-neutra"><td class="ex-num">2</td><td><div class="ex-name">Barra Fixa Pegada Neutra</div></td><td class="ex-dose">4 × máx</td><td class="ex-fail fail-rir">RIR 1–2</td></tr>
-        <tr data-ex="remada-curv-barra"><td class="ex-num">3</td><td><div class="ex-name">Remada Curvada com Barra</div></td><td class="ex-dose">4 × 6–8</td><td class="ex-fail fail-rir">RIR 1–2</td></tr>
-        <tr data-ex="desenv-halt"><td class="ex-num">4</td><td><div class="ex-name">Desenvolvimento com Halteres</div></td><td class="ex-dose">3 × 8–10</td><td class="ex-fail fail-opt">Última série — opcional</td></tr>
-        <tr data-ex="elev-lat-cabo"><td class="ex-num">5</td><td><div class="ex-name">Elevação Lateral no Cabo</div></td><td class="ex-dose">3 × 12–15</td><td class="ex-fail fail-go">Última série — falha</td></tr>
-      </tbody>
-    </table>
-    <div class="time-badge">⏱ Tempo total <span>~45 min</span></div>
-  </div>
-
-  <!-- TREINO C -->
-  <div id="pc" class="panel">
-    <div class="treino-header c">
-      <div class="treino-day">Sábado · Após natação</div>
-      <div class="treino-name">Upper B</div>
-      <div class="treino-meta"><span>6 exercícios</span><span>~50 min</span></div>
-    </div>
-    <table class="ex-table">
-      <thead><tr><th></th><th>Exercício</th><th style="text-align:center">Séries × Reps</th><th>Falha</th></tr></thead>
-      <tbody>
-        <tr data-ex="supino-inc-halt-c"><td class="ex-num">1</td><td><div class="ex-name">Supino Inclinado com Halteres</div></td><td class="ex-dose">4 × 8–10</td><td class="ex-fail fail-rir">RIR 1–2</td></tr>
-        <tr data-ex="puxada-aberta"><td class="ex-num">2</td><td><div class="ex-name">Puxada Aberta</div></td><td class="ex-dose">4 × 8–10</td><td class="ex-fail fail-rir">RIR 1–2</td></tr>
-        <tr data-ex="crucifixo-cabo"><td class="ex-num">3</td><td><div class="ex-name">Crucifixo no Cabo</div></td><td class="ex-dose">3 × 12–15</td><td class="ex-fail fail-go">Última série — falha</td></tr>
-        <tr data-ex="remada-curv-c"><td class="ex-num">4</td><td><div class="ex-name">Remada Curvada com Barra</div></td><td class="ex-dose">4 × 10–12</td><td class="ex-fail fail-rir">RIR 1–2</td></tr>
-        <tr data-ex="desenv-halt-c"><td class="ex-num">5</td><td><div class="ex-name">Desenvolvimento com Halteres</div></td><td class="ex-dose">3 × 10–12</td><td class="ex-fail fail-opt">Última série — opcional</td></tr>
-        <tr data-ex="elev-lat-cabo-c"><td class="ex-num">6</td><td><div class="ex-name">Elevação Lateral no Cabo</div></td><td class="ex-dose">3 × 12–15</td><td class="ex-fail fail-go">Última série — falha</td></tr>
-      </tbody>
-    </table>
-    <div class="time-badge">⏱ Tempo total <span>~50 min</span></div>
-  </div>
-
-  <!-- CORE -->
-  <div id="pcore" class="panel">
-    <div class="treino-header core">
-      <div class="treino-day">Em casa · Noite</div>
-      <div class="treino-name">Core Essencial</div>
-      <div class="treino-meta"><span>2 exercícios</span><span>~10 min</span><span>Sem equipamento</span></div>
-    </div>
-    <table class="ex-table">
-      <thead><tr><th></th><th>Exercício</th><th style="text-align:center">Séries × Reps</th><th>Obs</th></tr></thead>
-      <tbody>
-        <tr><td class="ex-num">1</td><td><div class="ex-name">Hollow Body Hold</div></td><td class="ex-dose">3 × 20s</td><td class="ex-fail" style="color:var(--blue);font-size:10px;text-align:right;">até 40s</td></tr>
-        <tr><td class="ex-num">2</td><td><div class="ex-name">Dead Bug</div></td><td class="ex-dose">3 × 8</td><td class="ex-fail" style="color:var(--blue);font-size:10px;text-align:right;">cada lado</td></tr>
-      </tbody>
-    </table>
-    <div class="time-badge">⏱ Tempo total <span>~10 min</span></div>
-    <div class="legenda">
-      <div class="leg-title">Como executar</div>
-      <div class="leg-item"><span class="leg-dot" style="color:var(--accent)">1</span><span><strong style="color:var(--white)">Hollow Body Hold:</strong> deitado, lombar colada no chão, braços estendidos, pernas levemente elevadas.</span></div>
-      <div class="leg-item"><span class="leg-dot" style="color:var(--accent)">2</span><span><strong style="color:var(--white)">Dead Bug:</strong> braços pro teto, joelhos a 90°. Estende braço e perna opostos. Lombar no chão o tempo todo.</span></div>
-    </div>
-  </div>
+  <div class="section-title">Zonas de potência</div>
+  <div class="zones" id="bike-zones"></div>
+  <div class="section-title">Biblioteca</div>
+  <div id="bike-lib"></div>
 </div>
 
-<!-- HISTÓRICO SCREEN -->
-<div id="screen-historico" class="screen">
-  <header>
-    <span class="tag">Projeto LS · Road to Iron Man</span>
-    <h1>Histórico <span>de Pesos</span></h1>
-  </header>
-  <div id="hist-content" style="padding:16px 16px 80px;"></div>
+<!-- MUSCULAÇÃO -->
+<div id="screen-musc" class="screen">
+  <header><span class="tag">Projeto LS · Musculação</span><h1>Carga por <span>sensação</span></h1></header>
+  <div class="tabs" id="musc-tabs"></div>
+  <div id="musc-panels"></div>
+  <div class="section-title">Zonas de corrida</div>
+  <div class="zones" id="run-zones"></div>
+  <div class="section-title">Regras</div>
+  <div class="rules" id="rules"></div>
 </div>
 
-<!-- ROADMAP SCREEN -->
-<div id="screen-roadmap" class="screen">
-  <header>
-    <span class="tag">Projeto LS · Road to Iron Man</span>
-    <h1>Roadmap <span>2026 → 2027</span></h1>
-  </header>
-  <div class="roadmap-wrap">
-    <div class="roadmap-intro">
-      <div class="roadmap-intro-label">A missão</div>
-      <div class="roadmap-intro-title">Iron Man 70.3 — Agosto 2027 · Rio de Janeiro</div>
-      <div class="roadmap-intro-sub">1,9km natação · 90km bike · 21,1km corrida</div>
-      <div class="roadmap-meta">
-        <div class="roadmap-meta-item"><div class="roadmap-meta-val">3</div><div class="roadmap-meta-label">Fases</div></div>
-        <div class="roadmap-meta-item"><div class="roadmap-meta-val">2</div><div class="roadmap-meta-label">Milestones</div></div>
-        <div class="roadmap-meta-item"><div class="roadmap-meta-val">~14</div><div class="roadmap-meta-label">Meses</div></div>
-      </div>
-    </div>
-    <div class="timeline">
-      <div class="tl-item">
-        <div class="tl-dot fase1"></div>
-        <div class="tl-card fase1 atual">
-          <div class="tl-atual-badge">● você está aqui</div>
-          <div class="tl-date">Julho 2026 → Novembro 2026</div>
-          <div class="tl-title">Fase 1 — Força, Corrida e Natação</div>
-          <div style="font-size:12px;color:var(--muted);margin-top:4px;">Construção da base aeróbica, introdução à natação com assessoria no mar, musculação 3x/semana. Meta: 1.500m contínuos na natação.</div>
-          <div class="tl-tags"><span class="tl-tag tag-musculacao">Musculação</span><span class="tl-tag tag-corrida">Corrida</span><span class="tl-tag tag-natacao">Natação</span></div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-dot ferias"></div>
-        <div class="tl-card ferias">
-          <div class="tl-date">Agosto 2026</div>
-          <div class="tl-title">Férias</div>
-          <div style="font-size:12px;color:var(--muted);margin-top:4px;">Pausa planejada. Retorno fim de agosto.</div>
-          <div class="tl-tags"><span class="tl-tag tag-pausa">Pausa</span></div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-dot fase2"></div>
-        <div class="tl-card fase2">
-          <div class="tl-date">Dezembro 2026 → Abril 2027</div>
-          <div class="tl-title">Fase 2 — Força, Corrida, Natação e Bike</div>
-          <div style="font-size:12px;color:var(--muted);margin-top:4px;">Entrada da bike após atingir 1.500m contínuos na natação. Primeiro Sprint, depois Olímpico. Brick treinos (bike + corrida).</div>
-          <div class="tl-tags"><span class="tl-tag tag-musculacao">Musculação</span><span class="tl-tag tag-corrida">Corrida</span><span class="tl-tag tag-natacao">Natação</span><span class="tl-tag tag-bike">Bike</span></div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-dot m1"></div>
-        <div class="tl-card m1">
-          <div class="tl-date">Março / Abril 2027 · Data a definir</div>
-          <div class="tl-title">🏁 Milestone 1 — Triathlon Olímpico</div>
-          <div style="font-size:12px;color:var(--muted);margin-top:4px;">1,5km natação · 40km bike · 10km corrida. Primeira prova de distância olímpica.</div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-dot fase3"></div>
-        <div class="tl-card fase3">
-          <div class="tl-date">Maio 2027 → Agosto 2027</div>
-          <div class="tl-title">Fase 3 — Prep Iron Man 70.3</div>
-          <div style="font-size:12px;color:var(--muted);margin-top:4px;">Pico de volume, simulações de prova completa, ajuste fino de nutrição e tapering para o dia da corrida.</div>
-          <div class="tl-tags"><span class="tl-tag tag-corrida">Corrida</span><span class="tl-tag tag-natacao">Natação</span><span class="tl-tag tag-bike">Bike</span></div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-dot m2"></div>
-        <div class="tl-card m2">
-          <div class="tl-date">Agosto 2027 · Rio de Janeiro</div>
-          <div class="tl-title">🏆 Milestone 2 — Iron Man 70.3</div>
-          <div style="font-size:12px;color:var(--muted);margin-top:4px;">1,9km natação · 90km bike · 21,1km corrida. Rio de Janeiro. Fim do Projeto LS. Linha de chegada.</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- STRAVA SCREEN -->
+<!-- STRAVA -->
 <div id="screen-strava" class="screen">
-  <header>
-    <span class="tag">Projeto LS · Atividades</span>
-    <h1>Strava <span>Connect</span></h1>
-  </header>
+  <header><span class="tag">Projeto LS · Atividades</span><h1>Strava <span>Connect</span></h1></header>
   <div id="strava-content" style="padding:16px 16px 80px;"></div>
+</div>
+
+<!-- MAPA -->
+<div id="screen-roadmap" class="screen">
+  <header><span class="tag">Projeto LS · Road to Iron Man</span><h1>Roadmap <span>2026 → 2028</span></h1></header>
+  <div class="roadmap-wrap"><div class="timeline" id="timeline"></div></div>
 </div>
 
 <!-- DETALHE ATIVIDADE -->
 <div id="detail-overlay" class="detail-overlay" onclick="if(event.target===this)closeDetail()">
-  <div class="detail-sheet">
-    <div class="detail-handle"></div>
-    <div id="detail-content"></div>
-  </div>
+  <div class="detail-sheet"><div class="detail-handle"></div><div id="detail-content"></div></div>
 </div>
 
-<!-- BANNER LOGIN -->
-<div id="login-banner" style="display:none;position:fixed;bottom:80px;left:12px;right:12px;background:#1a1a1a;border:1px solid rgba(200,241,53,0.3);border-radius:12px;padding:16px;z-index:150;flex-direction:column;gap:10px;">
-  <div>
-    <div style="font-family:'Space Mono',monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:3px;">Histórico offline</div>
-    <div style="font-size:13px;font-weight:600;color:var(--white);">Entre para sincronizar na nuvem</div>
-  </div>
-  <input id="login-email" type="email" placeholder="seu@email.com" autocomplete="email" style="width:100%;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:10px 12px;font-size:14px;color:var(--white);font-family:'Space Grotesk',sans-serif;outline:none;">
-  <input id="login-senha" type="password" placeholder="Senha" autocomplete="current-password" style="width:100%;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:10px 12px;font-size:14px;color:var(--white);font-family:'Space Grotesk',sans-serif;outline:none;">
-  <div id="login-erro" style="font-size:11px;color:#ff6b6b;font-family:'Space Mono',monospace;min-height:14px;"></div>
-  <button onclick="fazerLogin()" style="width:100%;background:var(--accent);color:var(--black);border:none;border-radius:8px;padding:11px;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;cursor:pointer;letter-spacing:0.08em;">ENTRAR / CRIAR CONTA</button>
-  <div style="font-size:10px;color:var(--muted);text-align:center;">Primeira vez? Digite um email e senha para criar sua conta.</div>
-</div>
-
-<!-- BOTTOM NAV -->
 <div class="bottom-nav">
-  <button class="nav-btn active" onclick="showScreen('grade',this)"><span class="icon">📅</span><span>Grade</span></button>
-  <button class="nav-btn" onclick="showScreen('treino',this)"><span class="icon">💪</span><span>Treinos</span></button>
-  <button class="nav-btn" onclick="showScreen('historico',this);renderHistorico()"><span class="icon">📈</span><span>Evolução</span></button>
+  <button class="nav-btn active" onclick="showScreen('hoje',this)"><span class="icon">📅</span><span>Hoje</span></button>
+  <button class="nav-btn" onclick="showScreen('bike',this)"><span class="icon">🚴</span><span>Bike</span></button>
+  <button class="nav-btn" onclick="showScreen('musc',this)"><span class="icon">💪</span><span>Treinos</span></button>
   <button class="nav-btn" onclick="showScreen('strava',this);renderStrava()"><span class="icon">🟠</span><span>Strava</span></button>
   <button class="nav-btn" onclick="showScreen('roadmap',this)"><span class="icon">🗺️</span><span>Mapa</span></button>
 </div>
 
 <script>
+  let PLAN = null;
+  let weekOffset = 0;
+  let doneByDate = {};
+
   function showScreen(id, btn) {
     document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
     document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
     document.getElementById('screen-' + id).classList.add('active');
     btn.classList.add('active');
+    window.scrollTo(0, 0);
   }
-  function showPanel(id, btn) {
-    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
-    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active-a','active-b','active-c','active-core'));
-    document.getElementById('p' + id).classList.add('active');
-    btn.classList.add('active-' + id);
+
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  const parseIso = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
+  const DOW = ['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+
+  function getFtp() {
+    const local = parseInt(localStorage.getItem('ftp_override') || '');
+    const localVer = localStorage.getItem('ftp_override_ver');
+    // Se o plano foi atualizado com um FTP novo depois do ajuste local, vale o do plano.
+    if (local && localVer && PLAN && localVer >= PLAN.version) return local;
+    return PLAN ? PLAN.ftp : 208;
   }
+  window.saveFtp = function() {
+    const v = parseInt(document.getElementById('ftp-input').value);
+    if (!v || v < 80 || v > 500) return;
+    localStorage.setItem('ftp_override', v);
+    localStorage.setItem('ftp_override_ver', PLAN.version);
+    document.getElementById('ftp-input').value = '';
+    renderAll();
+  };
+
+  function bikeInfo(name) { return PLAN.bike.find(b => b.name === name); }
+  function wattsText(b) {
+    if (!b || b.lo == null) return '';
+    const f = getFtp();
+    const lo = Math.round(f * b.lo), hi = Math.round(f * b.hi);
+    return lo === hi ? `${lo} W` : `${lo}–${hi} W`;
+  }
+
+  function weekNum(date) {
+    const start = parseIso(PLAN.start);
+    return Math.floor((date - start) / (7 * 864e5)) + 1;
+  }
+
+  function sessHTML(s, dateIso, big) {
+    const done = isDone(dateIso, s.mod);
+    const b = s.bike ? bikeInfo(s.bike) : null;
+    const w = b ? wattsText(b) : '';
+    const det = b ? [b.est, s.detalhe].filter(Boolean).join(' · ') : s.detalhe;
+    return `<div class="sess ${esc(s.mod)}">
+      <div class="sess-top"><span class="sess-meta">${esc(s.turno)} · ${esc(s.mod)}</span>${done ? '<span class="sess-done">✅</span>' : ''}</div>
+      <div class="sess-name">${esc(s.treino)}</div>
+      ${w ? `<div class="sess-watts">${w}</div>` : ''}
+      ${det ? `<div class="sess-det">${esc(det)}</div>` : ''}
+    </div>`;
+  }
+
+  function renderToday() {
+    const today = new Date(); const ti = iso(today);
+    document.getElementById('hero-date').textContent = today.toLocaleDateString('pt-BR', { weekday:'long', day:'2-digit', month:'2-digit' });
+    const wn = weekNum(today);
+    const phase = PLAN.phases[String(wn)];
+    document.getElementById('hero-sub').textContent = (wn >= 1 && wn <= PLAN.weeks) ? `Semana ${wn} de ${PLAN.weeks} · ${phase}` : (wn < 1 ? 'Plano começa em 30/11' : 'Plano encerrado');
+    const dias = Math.ceil((parseIso(PLAN.race.date) - parseIso(ti)) / 864e5);
+    document.getElementById('cd-num').textContent = dias >= 0 ? dias : '—';
+    const list = PLAN.days[ti] || [];
+    const note = PLAN.notes[ti];
+    let html = note ? `<div class="note">${esc(note)}</div>` : '';
+    html += list.length ? list.map(s => sessHTML(s, ti, true)).join('') : `<div class="rest">Sem treino hoje. Descanso.</div>`;
+    document.getElementById('today-list').innerHTML = html;
+  }
+
+  function renderWeek() {
+    const today = new Date();
+    const wn = weekNum(today) + weekOffset;
+    const start = parseIso(PLAN.start);
+    const ws = new Date(start.getTime() + (wn - 1) * 7 * 864e5);
+    const phase = PLAN.phases[String(wn)] || '';
+    document.getElementById('wk-title').textContent = (wn >= 1 && wn <= PLAN.weeks) ? `Semana ${wn} · ${phase}` : 'Fora do plano';
+    let html = '';
+    for (let i = 0; i < 7; i++) {
+      const d = new Date(ws.getTime() + i * 864e5); const di = iso(d);
+      const items = PLAN.days[di] || [];
+      const isToday = di === iso(today);
+      html += `<div class="day-block ${isToday ? 'today' : ''}"><div class="day-head"><span>${DOW[d.getDay()]} · ${d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}</span><span>${isToday ? 'hoje' : ''}</span></div>`;
+      if (!items.length) html += `<div class="day-item"><div class="dot"></div><div class="day-item-det">Descanso</div></div>`;
+      items.forEach(s => {
+        const b = s.bike ? bikeInfo(s.bike) : null;
+        const w = b ? wattsText(b) : '';
+        const det = [w, s.detalhe].filter(Boolean).join(' · ');
+        html += `<div class="day-item"><div class="dot ${esc(s.mod)}"></div><div style="flex:1"><div class="day-item-name">${esc(s.turno)} · ${esc(s.treino)} ${isDone(di, s.mod) ? '✅' : ''}</div>${det ? `<div class="day-item-det">${esc(det)}</div>` : ''}</div></div>`;
+      });
+      if (PLAN.notes[di]) html += `<div class="day-item"><div class="dot"></div><div class="day-item-det" style="color:var(--accent)">${esc(PLAN.notes[di])}</div></div>`;
+      html += `</div>`;
+    }
+    document.getElementById('week-list').innerHTML = html;
+  }
+  window.moveWeek = function(n) { weekOffset = n === 0 ? 0 : weekOffset + n; renderWeek(); };
+
+  function renderBike() {
+    const f = getFtp();
+    document.getElementById('ftp-val').textContent = f;
+    document.getElementById('bike-zones').innerHTML = PLAN.zonas.bike.map(([z, lo, hi]) =>
+      `<div class="zone-line"><span>${z}</span><span style="color:var(--orange)">${Math.round(f*lo)}–${Math.round(f*hi)} W</span></div>`).join('');
+    document.getElementById('bike-lib').innerHTML = PLAN.bike.map(b => `<div class="lib-card">
+      <div class="lib-head"><span class="lib-name">${esc(b.name)}</span><span class="lib-tag ${b.onde === 'CRIAR' ? 'criar' : ''}">${esc(b.onde)} · ${esc(b.dur)}</span></div>
+      ${b.lo != null ? `<div class="lib-w">${wattsText(b)}</div>` : ''}
+      <div class="lib-est">${esc(b.est)}</div><div class="lib-uso">${esc(b.uso)}</div></div>`).join('');
+  }
+
+  function renderMusc() {
+    const tabs = document.getElementById('musc-tabs'), panels = document.getElementById('musc-panels');
+    tabs.innerHTML = PLAN.musc.map((m, i) => `<button class="tab ${i===0?'active-a':''}" onclick="showMusc(${i},this)">${esc(m.nome)}</button>`).join('');
+    panels.innerHTML = PLAN.musc.map((m, i) => `<div class="panel ${i===0?'active':''}" id="musc-${i}">
+      <div class="treino-header a"><div class="treino-day">${esc(m.quando)}</div><div class="treino-name">${esc(m.nome)}</div></div>
+      <table class="ex-table"><thead><tr><th></th><th>Exercício</th><th style="text-align:center">Séries × Reps</th><th>Intensidade</th></tr></thead><tbody>
+      ${m.ex.map((e, j) => `<tr><td class="ex-num">${j+1}</td><td><div class="ex-name">${esc(e[0])}</div></td><td class="ex-dose">${e[1]} × ${esc(e[2])}</td><td class="ex-fail fail-rir">${esc(e[3])}</td></tr>`).join('')}
+      </tbody></table>
+      <div class="legenda"><div class="leg-item">RIR = repetições que ainda sobrariam. Sobrou mais do que o pedido: sobe a carga na próxima. Semana de alívio: −1 série. Polimento: metade.</div></div>
+    </div>`).join('');
+    document.getElementById('run-zones').innerHTML = PLAN.zonas.corrida.map(([z, fc]) => `<div class="zone-line"><span>${z}</span><span style="color:#ff6b6b">${fc} bpm</span></div>`).join('');
+    document.getElementById('rules').innerHTML = PLAN.regras.map(r => `<div class="rule">• ${esc(r)}</div>`).join('');
+  }
+  window.showMusc = function(i, btn) {
+    document.querySelectorAll('#musc-panels .panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('#musc-tabs .tab').forEach(t => t.classList.remove('active-a'));
+    document.getElementById('musc-' + i).classList.add('active'); btn.classList.add('active-a');
+  };
+
+  function renderRoadmap() {
+    document.getElementById('timeline').innerHTML = PLAN.marcos.map(m => `<div class="tl-item"><div class="tl-dot ${m.tipo}"></div>
+      <div class="tl-card ${m.tipo} ${m.atual ? 'atual' : ''}">${m.atual ? '<div class="tl-atual-badge">● você está aqui</div>' : ''}
+      <div class="tl-date">${esc(m.data)}</div><div class="tl-title">${esc(m.titulo)}</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:4px;">${esc(m.desc)}</div></div></div>`).join('');
+  }
+
+  // Strava → ✅ nos treinos feitos
+  const STRAVA_MOD = { Run:'Corrida', TrailRun:'Corrida', VirtualRun:'Corrida', Swim:'Natação', Ride:'Bike', VirtualRide:'Bike', WeightTraining:'Musculação', Workout:'Musculação' };
+  function isDone(dateIso, mod) { return (doneByDate[dateIso] || []).includes(mod); }
+
+  function renderAll() { renderToday(); renderWeek(); renderBike(); }
+
+  async function loadPlan() {
+    try {
+      const res = await fetch('plan.json', { cache: 'no-store' });
+      PLAN = await res.json();
+      localStorage.setItem('plan_cache', JSON.stringify(PLAN));
+    } catch (e) {
+      PLAN = JSON.parse(localStorage.getItem('plan_cache') || 'null');
+    }
+    if (!PLAN) { document.getElementById('today-list').innerHTML = '<div class="rest">Não consegui carregar o plano. Verifique a conexão.</div>'; return; }
+    document.getElementById('plan-ver').textContent = `plano atualizado em ${PLAN.version.split('-').reverse().join('/')}`;
+    renderAll(); renderMusc(); renderRoadmap();
+    window.checkStravaDone && window.checkStravaDone();
+  }
+  window.renderAll = renderAll;
+  window.setDone = function(map) { doneByDate = map; renderAll(); };
+  window.addEventListener('DOMContentLoaded', loadPlan);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && PLAN) renderAll(); });
 </script>
 <script type="module">
-  const FIREBASE_CONFIG = {
-    apiKey:            "AIzaSyD5VBbVohHHCFD2iguXT0lYbNV9o5tZBJw",
-    authDomain:        "ironman-app-d4dfb.firebaseapp.com",
-    databaseURL:       "https://ironman-app-d4dfb-default-rtdb.firebaseio.com",
-    projectId:         "ironman-app-d4dfb",
-    storageBucket:     "ironman-app-d4dfb.firebasestorage.app",
-    messagingSenderId: "568914398906",
-    appId:             "1:568914398906:web:08b1ddd84059f6013c7c83"
-  };
-
-  const FIREBASE_READY = FIREBASE_CONFIG.apiKey !== "COLE_AQUI";
-
-  let db = null;
-  let userId = 'local';
-
-  async function initFirebase() {
-    if (!FIREBASE_READY) { setSyncStatus('local'); return; }
-    try {
-      const { initializeApp } = await import('https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js');
-      const { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword, onAuthStateChanged, setPersistence, browserLocalPersistence, indexedDBLocalPersistence } = await import('https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js');
-      const { getDatabase, ref, set, get, child } = await import('https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js');
-
-      const app  = initializeApp(FIREBASE_CONFIG);
-      const auth = getAuth(app);
-      db = getDatabase(app);
-      window._rtdb = { ref, set, get, child };
-
-      try { await setPersistence(auth, indexedDBLocalPersistence); }
-      catch(e) { try { await setPersistence(auth, browserLocalPersistence); } catch(e2) {} }
-
-      onAuthStateChanged(auth, async user => {
-        if (user) {
-          userId = user.uid;
-          setSyncStatus('online');
-          const banner = document.getElementById('login-banner');
-          if (banner) banner.style.display = 'none';
-          await migrateLocalToFirebase();
-          renderHints();
-        } else {
-          setSyncStatus('local');
-          const banner = document.getElementById('login-banner');
-          if (banner) banner.style.display = 'flex';
-        }
-      });
-
-      window.fazerLogin = async function() {
-        const email = document.getElementById('login-email').value.trim();
-        const senha = document.getElementById('login-senha').value;
-        const errEl = document.getElementById('login-erro');
-        errEl.textContent = '';
-        if (!email || !senha) { errEl.textContent = 'Preencha email e senha.'; return; }
-        try {
-          await signInWithEmailAndPassword(auth, email, senha);
-        } catch(e) {
-          if (e.code === 'auth/user-not-found' || e.code === 'auth/invalid-credential') {
-            try { await createUserWithEmailAndPassword(auth, email, senha); }
-            catch(e2) { errEl.textContent = 'Erro: ' + (e2.message || 'Tente novamente.'); }
-          } else if (e.code === 'auth/wrong-password') {
-            errEl.textContent = 'Senha incorreta.';
-          } else {
-            errEl.textContent = 'Erro: ' + (e.message || 'Tente novamente.');
-          }
-        }
-      };
-    } catch(e) {
-      console.warn('Firebase não disponível, usando localStorage.', e);
-      setSyncStatus('local');
-    }
-  }
-
-  function setSyncStatus(status) {
-    const dot   = document.getElementById('sync-dot');
-    const label = document.getElementById('sync-label');
-    dot.className = 'sync-dot';
-    if (status === 'online')  { dot.classList.add('online');  label.textContent = 'online'; }
-    if (status === 'syncing') { dot.classList.add('syncing'); label.textContent = 'sync...'; }
-    if (status === 'local')   {                               label.textContent = 'local'; }
-    if (status === 'login')   {                               label.textContent = 'entrando...'; }
-    if (status === 'error')   { dot.classList.add('error');   label.textContent = 'erro'; }
-  }
-
-  function getLog() {
-    try { return JSON.parse(localStorage.getItem('ironlog') || '{}'); } catch(e) { return {}; }
-  }
-  function saveLog(log) { localStorage.setItem('ironlog', JSON.stringify(log)); }
-
-  async function getEntries(exId) {
-    if (db && userId !== 'local') {
-      try {
-        const { ref, get } = window._rtdb;
-        const snap = await get(ref(db, `users/${userId}/exercises/${exId}`));
-        return snap.exists() ? (snap.val().entries || []) : [];
-      } catch(e) {}
-    }
-    return getLog()[exId] || [];
-  }
-
-  // Junta dois arrays de entradas sem duplicar (chave: date+peso+reps)
-  function mergeEntries(a, b) {
-    const map = new Map();
-    [...(a || []), ...(b || [])].forEach(e => {
-      if (!e || e.peso == null) return;
-      map.set(`${e.date}|${e.peso}|${e.reps}`, e);
-    });
-    return Array.from(map.values()).sort((x, y) => new Date(x.date) - new Date(y.date));
-  }
-
-  async function saveEntry(exId, entry) {
-    if (db && userId !== 'local') {
-      setSyncStatus('syncing');
-      try {
-        const { ref, get, set } = window._rtdb;
-        // Lê o estado REAL do Firebase antes de gravar
-        const snap    = await get(ref(db, `users/${userId}/exercises/${exId}`));
-        const remotas = snap.exists() ? (snap.val().entries || []) : [];
-        const locais  = getLog()[exId] || [];
-        const final   = mergeEntries(mergeEntries(remotas, locais), [entry]);
-        await set(ref(db, `users/${userId}/exercises/${exId}`), { entries: final });
-        const log = getLog();
-        log[exId] = final;
-        saveLog(log);
-        setSyncStatus('online');
-        return;
-      } catch(e) {
-        setSyncStatus('error');
-      }
-    }
-    // Offline ou erro: grava só local
-    const log = getLog();
-    log[exId] = mergeEntries(log[exId] || [], [entry]);
-    saveLog(log);
-  }
-
-  async function migrateLocalToFirebase() {
-    const log = getLog();
-    const ids = Object.keys(log);
-    if (ids.length === 0 || !db) return;
-    setSyncStatus('syncing');
-    try {
-      const { ref, get, set } = window._rtdb;
-      for (const exId of ids) {
-        // Merge com o remoto — nunca sobrescreve cegamente
-        const snap    = await get(ref(db, `users/${userId}/exercises/${exId}`));
-        const remotas = snap.exists() ? (snap.val().entries || []) : [];
-        const final   = mergeEntries(remotas, log[exId]);
-        await set(ref(db, `users/${userId}/exercises/${exId}`), { entries: final });
-        log[exId] = final;
-      }
-      saveLog(log);
-      setSyncStatus('online');
-    } catch(e) { setSyncStatus('error'); }
-  }
-
-  const hojeMap = {1:'seg',2:'ter',3:'qua',4:'qui',5:'sex',6:'sab',0:'dom'};
-  const hojeKey = hojeMap[new Date().getDay()];
-  const hojeRow = document.querySelector(`.week-row[data-day="${hojeKey}"]`);
-  if (hojeRow) {
-    hojeRow.classList.add('hoje');
-    hojeRow.style.position = 'relative';
-    const tag = document.createElement('div');
-    tag.className = 'hoje-tag';
-    tag.textContent = 'hoje';
-    hojeRow.insertBefore(tag, hojeRow.firstChild);
-  }
-
-  window.showScreen = function(id, btn) {
-    document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
-    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
-    document.getElementById('screen-' + id).classList.add('active');
-    btn.classList.add('active');
-  };
-  window.showPanel = function(id, btn) {
-    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
-    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active-a','active-b','active-c','active-core'));
-    document.getElementById('p' + id).classList.add('active');
-    btn.classList.add('active-' + id);
-  };
-
-  function formatDate(iso) {
-    if (!iso) return '';
-    return new Date(iso).toLocaleDateString('pt-BR', {day:'2-digit', month:'2-digit'});
-  }
-
-  window.renderHints = async function() {
-    for (const tr of document.querySelectorAll('tr[data-ex]')) {
-      const exId    = tr.dataset.ex;
-      const entries = await getEntries(exId);
-      const ultimo  = entries.length ? entries[entries.length - 1] : null;
-      let hint = tr.nextElementSibling;
-      if (hint && hint.classList.contains('ex-hint-row')) hint.remove();
-      const hintRow = document.createElement('tr');
-      hintRow.className = 'ex-hint-row';
-      if (ultimo) {
-        hintRow.innerHTML = `<td></td><td colspan="3"><div class="ex-hint"><span class="hint-label">Último</span><span class="hint-val">${ultimo.peso}kg × ${ultimo.reps} reps</span><span class="hint-date">${formatDate(ultimo.date)}</span><button class="btn-reg" onclick="openModal('${exId}')">Registrar</button></div></td>`;
-      } else {
-        hintRow.innerHTML = `<td></td><td colspan="3"><div class="ex-hint"><span class="hint-label" style="color:var(--muted)">Sem registro</span><button class="btn-reg" onclick="openModal('${exId}')">Registrar</button></div></td>`;
-      }
-      tr.after(hintRow);
-    }
-  };
-
-  let modalExId = null;
-  window.openModal = async function(exId) {
-    modalExId = exId;
-    const entries = await getEntries(exId);
-    const ultimo  = entries.length ? entries[entries.length - 1] : null;
-    document.getElementById('m-peso').value = ultimo ? ultimo.peso : '';
-    document.getElementById('m-reps').value = ultimo ? ultimo.reps : '';
-    const exName = document.querySelector(`tr[data-ex="${exId}"] .ex-name`);
-    document.getElementById('m-title').textContent = exName ? exName.textContent : exId;
-    document.getElementById('modal-overlay').style.display = 'flex';
-    document.getElementById('m-peso').focus();
-  };
-  window.closeModal = function() {
-    document.getElementById('modal-overlay').style.display = 'none';
-    modalExId = null;
-  };
-  window.salvarRegistro = async function() {
-    const peso = parseFloat(document.getElementById('m-peso').value);
-    const reps = parseInt(document.getElementById('m-reps').value);
-    if (!modalExId || isNaN(peso) || isNaN(reps)) return;
-    await saveEntry(modalExId, { date: new Date().toISOString(), peso, reps });
-    closeModal();
-    renderHints();
-  };
-  document.addEventListener('click', e => {
-    if (e.target === document.getElementById('modal-overlay')) closeModal();
-  });
-
-  const ALL_EXERCISES = [
-    {id:'back-squat',        name:'Back Squat'},
-    {id:'rdl-barra',         name:'RDL com Barra'},
-    {id:'leg-press',         name:'Leg Press'},
-    {id:'mesa-flexora',      name:'Mesa Flexora'},
-    {id:'cadeira-ext',       name:'Cadeira Extensora'},
-    {id:'supino-inc-halt',   name:'Supino Inclinado (Upper A)'},
-    {id:'pull-up-neutra',    name:'Barra Fixa Pegada Neutra'},
-    {id:'remada-curv-barra', name:'Remada Curvada (Upper A)'},
-    {id:'desenv-halt',       name:'Desenvolvimento (Upper A)'},
-    {id:'elev-lat-cabo',     name:'Elevação Lateral (Upper A)'},
-    {id:'supino-inc-halt-c', name:'Supino Inclinado (Upper B)'},
-    {id:'puxada-aberta',     name:'Puxada Aberta'},
-    {id:'crucifixo-cabo',    name:'Crucifixo no Cabo'},
-    {id:'remada-curv-c',     name:'Remada Curvada (Upper B)'},
-    {id:'desenv-halt-c',     name:'Desenvolvimento (Upper B)'},
-    {id:'elev-lat-cabo-c',   name:'Elevação Lateral (Upper B)'},
-  ];
-
-  window.renderHistorico = async function() {
-    const cont = document.getElementById('hist-content');
-    cont.innerHTML = `<div style="text-align:center;padding:40px 0;color:var(--muted);font-family:'Space Mono',monospace;font-size:11px;">carregando...</div>`;
-    const results = await Promise.all(ALL_EXERCISES.map(async ex => ({ ...ex, entries: await getEntries(ex.id) })));
-    const comDados = results.filter(ex => ex.entries.length > 0);
-    if (comDados.length === 0) {
-      cont.innerHTML = `<div style="text-align:center;padding:60px 0;color:var(--muted);font-family:'Space Mono',monospace;font-size:11px;">Nenhum registro ainda.<br><br>Registre o peso nos treinos.</div>`;
-      return;
-    }
-    let html = '';
-    comDados.forEach(ex => {
-      const { entries } = ex;
-      const ultimo = entries[entries.length - 1];
-      const max    = Math.max(...entries.map(e => e.peso));
-      const w = 120, h = 36, pad = 4;
-      const pesos  = entries.map(e => e.peso);
-      const minP   = Math.min(...pesos), maxP = Math.max(...pesos);
-      const range  = maxP - minP || 1;
-      const pts    = pesos.map((p, i) => {
-        const x = pad + (i / Math.max(pesos.length - 1, 1)) * (w - pad * 2);
-        const y = h - pad - ((p - minP) / range) * (h - pad * 2);
-        return `${x},${y}`;
-      }).join(' ');
-      html += `<div class="hist-card"><div class="hist-ex-name">${ex.name}</div><div class="hist-row"><div><div class="hist-stat-label">Último</div><div class="hist-stat-val">${ultimo.peso}kg <span style="color:var(--muted);font-size:11px;">× ${ultimo.reps}r</span></div><div class="hist-stat-date">${formatDate(ultimo.date)}</div></div><div><div class="hist-stat-label">Máximo</div><div class="hist-stat-val" style="color:var(--accent)">${max}kg</div><div class="hist-stat-date">${entries.length} registro${entries.length > 1 ? 's' : ''}</div></div><svg width="${w}" height="${h}" style="flex-shrink:0">${pesos.length > 1 ? `<polyline points="${pts}" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round"/>` : ''}${pesos.map((p, i) => { const x = pad + (i / Math.max(pesos.length - 1, 1)) * (w - pad * 2); const y = h - pad - ((p - minP) / range) * (h - pad * 2); return `<circle cx="${x}" cy="${y}" r="2.5" fill="var(--accent)"/>`; }).join('')}</svg></div></div>`;
-    });
-    cont.innerHTML = html;
-  };
-
   const WORKER_URL = 'https://strava-proxy.serrano1888948.workers.dev';
   function getStravaTokens() { try { return JSON.parse(localStorage.getItem('strava_tokens') || 'null'); } catch(e) { return null; } }
   function saveStravaTokens(tokens) { localStorage.setItem('strava_tokens', JSON.stringify(tokens)); }
@@ -860,190 +562,108 @@
     const params = new URLSearchParams(window.location.search);
     if (params.get('strava') === 'ok') {
       saveStravaTokens({
-        access_token:  params.get('access_token'),
-        refresh_token: params.get('refresh_token'),
-        expires_at:    parseInt(params.get('expires_at')),
-        athlete_id:    params.get('athlete_id'),
-        athlete_name:  params.get('athlete_name'),
+        access_token: params.get('access_token'), refresh_token: params.get('refresh_token'),
+        expires_at: parseInt(params.get('expires_at')), athlete_id: params.get('athlete_id'), athlete_name: params.get('athlete_name'),
       });
       window.history.replaceState({}, '', window.location.pathname);
     }
   }
 
-  function activityIcon(type) {
-    if (type === 'Run')  return '🏃';
-    if (type === 'Swim') return '🏊';
-    if (type === 'Ride') return '🚴';
-    if (type === 'Walk') return '🚶';
-    return '⚡';
-  }
+  const MOD = { Run:'Corrida', TrailRun:'Corrida', VirtualRun:'Corrida', Swim:'Natação', Ride:'Bike', VirtualRide:'Bike', WeightTraining:'Musculação', Workout:'Musculação' };
+  window.checkStravaDone = async function() {
+    const token = await getValidToken();
+    if (!token) return;
+    try {
+      const res = await fetch(`${WORKER_URL}/activities?per_page=40`, { headers: { 'Authorization': `Bearer ${token}` } });
+      const acts = await res.json();
+      if (!Array.isArray(acts)) return;
+      const map = {};
+      acts.forEach(a => {
+        const mod = MOD[a.sport_type] || MOD[a.type];
+        if (!mod) return;
+        const d = (a.start_date_local || '').slice(0, 10);
+        (map[d] = map[d] || []).push(mod);
+      });
+      window.setDone(map);
+    } catch(e) { console.warn('Strava indisponível', e); }
+  };
+
+  function activityIcon(type) { return ({Run:'🏃',Swim:'🏊',Ride:'🚴',VirtualRide:'🚴',Walk:'🚶',WeightTraining:'💪'})[type] || '⚡'; }
   function activityTypeClass(type) {
-    if (type === 'Run')  return 'activity-type-run';
+    if (type === 'Run') return 'activity-type-run';
     if (type === 'Swim') return 'activity-type-swim';
-    if (type === 'Ride') return 'activity-type-ride';
+    if (type === 'Ride' || type === 'VirtualRide') return 'activity-type-ride';
     return 'activity-type-other';
   }
-  function formatDist(meters) {
-    if (!meters) return '—';
-    return meters >= 1000 ? (meters / 1000).toFixed(1) + 'km' : meters + 'm';
-  }
-  function formatTime(seconds) {
-    if (!seconds) return '—';
-    const h = Math.floor(seconds / 3600);
-    const m = Math.floor((seconds % 3600) / 60);
-    const s = seconds % 60;
-    if (h > 0) return `${h}h${String(m).padStart(2,'0')}`;
-    return `${m}m${String(s).padStart(2,'0')}s`;
-  }
+  function formatDate(isoS) { return isoS ? new Date(isoS).toLocaleDateString('pt-BR', {day:'2-digit', month:'2-digit'}) : ''; }
+  function formatDist(m) { if (!m) return '—'; return m >= 1000 ? (m/1000).toFixed(1) + 'km' : Math.round(m) + 'm'; }
+  function formatTime(s) { if (!s) return '—'; const h = Math.floor(s/3600), m = Math.floor((s%3600)/60), ss = s%60; return h > 0 ? `${h}h${String(m).padStart(2,'0')}` : `${m}m${String(ss).padStart(2,'0')}s`; }
   function formatPace(mps, type) {
-    if (!mps || mps === 0) return '—';
-    if (type === 'Swim') {
-      const secPer100m = 100 / mps;
-      const m = Math.floor(secPer100m / 60);
-      const s = Math.round(secPer100m % 60);
-      return `${m}:${String(s).padStart(2,'0')}/100m`;
-    }
-    const secPerKm = 1000 / mps;
-    const m = Math.floor(secPerKm / 60);
-    const s = Math.round(secPerKm % 60);
-    return `${m}:${String(s).padStart(2,'0')}/km`;
+    if (!mps) return '—';
+    if (type === 'Swim') { const t = 100/mps; return `${Math.floor(t/60)}:${String(Math.round(t%60)).padStart(2,'0')}/100m`; }
+    if (type === 'Ride' || type === 'VirtualRide') return (mps*3.6).toFixed(1) + 'km/h';
+    const t = 1000/mps; return `${Math.floor(t/60)}:${String(Math.round(t%60)).padStart(2,'0')}/km`;
   }
 
   const ZONE_COLORS = ['#aaa', '#4d9fff', '#C8F135', '#FF8C42', '#ff6b6b'];
   const ZONE_NAMES  = ['Z1', 'Z2', 'Z3', 'Z4', 'Z5'];
-  const ZONE_FC     = ['<140', '140–160', '161–174', '175–187', '>187'];
 
   window.closeDetail = function() { document.getElementById('detail-overlay').style.display = 'none'; };
-
-  window.openDetail = async function(actId, actData) {
-    const overlay = document.getElementById('detail-overlay');
-    const cont    = document.getElementById('detail-content');
-    overlay.style.display = 'flex';
-    const dataFormatada = new Date(actData.start_date_local).toLocaleDateString('pt-BR', { weekday: 'long', day: '2-digit', month: '2-digit', year: 'numeric' });
-    cont.innerHTML = `<div class="detail-title">${actData.name}</div><div class="detail-date">${dataFormatada}</div><div class="detail-stats"><div class="detail-stat"><div class="detail-stat-val">${formatDist(actData.distance)}</div><div class="detail-stat-label">Distância</div></div><div class="detail-stat"><div class="detail-stat-val">${formatTime(actData.moving_time)}</div><div class="detail-stat-label">Tempo</div></div><div class="detail-stat"><div class="detail-stat-val">${actData.average_heartrate ? Math.round(actData.average_heartrate)+'bpm' : '—'}</div><div class="detail-stat-label">FC Média</div></div><div class="detail-stat"><div class="detail-stat-val">${actData.max_heartrate ? Math.round(actData.max_heartrate)+'bpm' : '—'}</div><div class="detail-stat-label">FC Máx</div></div><div class="detail-stat"><div class="detail-stat-val">${formatPace(actData.average_speed, actData.type)}</div><div class="detail-stat-label">Ritmo</div></div><div class="detail-stat"><div class="detail-stat-val">${actData.total_elevation_gain ? actData.total_elevation_gain+'m' : '—'}</div><div class="detail-stat-label">Elevação</div></div></div><div class="zones-title">Carregando zonas de FC...</div><div id="zones-content"></div>`;
+  window.openDetail = async function(actId, a) {
+    document.getElementById('detail-overlay').style.display = 'flex';
+    const cont = document.getElementById('detail-content');
+    const dataF = new Date(a.start_date_local).toLocaleDateString('pt-BR', { weekday:'long', day:'2-digit', month:'2-digit', year:'numeric' });
+    const stat = (v, l) => `<div class="detail-stat"><div class="detail-stat-val">${v}</div><div class="detail-stat-label">${l}</div></div>`;
+    cont.innerHTML = `<div class="detail-title">${a.name}</div><div class="detail-date">${dataF}</div><div class="detail-stats">
+      ${stat(formatDist(a.distance),'Distância')}${stat(formatTime(a.moving_time),'Tempo')}
+      ${stat(a.average_heartrate ? Math.round(a.average_heartrate)+'bpm' : '—','FC média')}
+      ${stat(a.max_heartrate ? Math.round(a.max_heartrate)+'bpm' : '—','FC máx')}
+      ${stat(a.average_watts ? Math.round(a.average_watts)+'W' : formatPace(a.average_speed, a.type), a.average_watts ? 'Potência' : 'Ritmo')}
+      ${stat(a.average_cadence ? Math.round(a.average_cadence) : '—','Cadência')}
+    </div><div class="zones-title">Carregando zonas de FC...</div><div id="zones-content"></div>`;
     try {
       const token = await getValidToken();
-      const res   = await fetch(`${WORKER_URL}/zones/${actId}`, { headers: { 'Authorization': `Bearer ${token}` } });
-      const data  = await res.json();
-      const hrZones = data.find ? data.find(z => z.type === 'heartrate') : null;
-      if (!hrZones || !hrZones.distribution_buckets) {
-        document.querySelector('.zones-title').textContent = 'Zonas de FC não disponíveis';
-        return;
-      }
-      const buckets   = hrZones.distribution_buckets;
-      const totalSecs = buckets.reduce((s, b) => s + b.time, 0);
-      const maxBucket = buckets.reduce((a, b) => b.time > a.time ? b : a, buckets[0]);
-      const maxIdx    = buckets.indexOf(maxBucket);
-      const zonaPred  = ZONE_NAMES[maxIdx];
-      const zonaColor = ZONE_COLORS[maxIdx];
-      document.querySelector('.zones-title').innerHTML = `Zonas de Frequência Cardíaca <span class="zona-badge" style="background:${zonaColor}22;color:${zonaColor};border:1px solid ${zonaColor}44;">${zonaPred} predominante</span>`;
-      const zonesHTML = buckets.map((b, i) => {
-        const pct = totalSecs > 0 ? Math.round((b.time / totalSecs) * 100) : 0;
-        const min = Math.floor(b.time / 60);
-        const sec = b.time % 60;
-        const timeStr = min > 0 ? `${min}m${String(sec).padStart(2,'0')}s` : `${sec}s`;
-        return `<div class="zone-row"><div class="zone-label" style="color:${ZONE_COLORS[i]}">${ZONE_NAMES[i]}</div><div style="flex:1;"><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span style="font-family:'Space Mono',monospace;font-size:8px;color:var(--muted);">${ZONE_FC[i]} bpm</span></div><div class="zone-bar-wrap"><div class="zone-bar" style="width:${pct}%;background:${ZONE_COLORS[i]};"></div></div></div><div class="zone-time">${timeStr}</div><div class="zone-pct" style="color:${ZONE_COLORS[i]}">${pct}%</div></div>`;
+      const res = await fetch(`${WORKER_URL}/zones/${actId}`, { headers: { 'Authorization': `Bearer ${token}` } });
+      const data = await res.json();
+      const hr = data.find ? data.find(z => z.type === 'heartrate') : null;
+      if (!hr || !hr.distribution_buckets) { document.querySelector('.zones-title').textContent = 'Zonas de FC não disponíveis'; return; }
+      const b = hr.distribution_buckets, tot = b.reduce((s, x) => s + x.time, 0);
+      document.querySelector('.zones-title').textContent = 'Zonas de frequência cardíaca';
+      document.getElementById('zones-content').innerHTML = b.map((x, i) => {
+        const pct = tot ? Math.round(x.time / tot * 100) : 0;
+        const lim = x.max > 0 ? `${x.min}–${x.max}` : `>${x.min}`;
+        return `<div class="zone-row"><div class="zone-label" style="color:${ZONE_COLORS[i]}">${ZONE_NAMES[i]}</div><div style="flex:1;"><div style="font-family:'Space Mono',monospace;font-size:8px;color:var(--muted);margin-bottom:3px;">${lim} bpm</div><div class="zone-bar-wrap"><div class="zone-bar" style="width:${pct}%;background:${ZONE_COLORS[i]};"></div></div></div><div class="zone-time">${Math.floor(x.time/60)}m</div><div class="zone-pct" style="color:${ZONE_COLORS[i]}">${pct}%</div></div>`;
       }).join('');
-      document.getElementById('zones-content').innerHTML = zonesHTML;
-    } catch(e) {
-      document.querySelector('.zones-title').textContent = 'Erro ao carregar zonas.';
-    }
+    } catch(e) { document.querySelector('.zones-title').textContent = 'Erro ao carregar zonas.'; }
   };
-
-  const TREINO_DO_DIA = {
-    'seg': { tipo: ['WeightTraining', 'Workout'] },
-    'ter': { tipo: ['Run'] },
-    'qua': { tipo: ['Swim'] },
-    'qui': { tipo: ['Run', 'WeightTraining', 'Workout'] },
-    'sex': { tipo: ['Swim'] },
-    'sab': { tipo: ['Swim', 'WeightTraining', 'Workout'] },
-    'dom': { tipo: ['Run'] },
-  };
-
-  async function checkTreinosDia() {
-    const tokens = getStravaTokens();
-    if (!tokens) return;
-    const token = await getValidToken();
-    if (!token) return;
-    try {
-      const ontemTimestamp = Math.floor((Date.now() - 24 * 3600 * 1000) / 1000);
-      const res = await fetch(`${WORKER_URL}/activities?per_page=10&after=${ontemTimestamp}`, { headers: { 'Authorization': `Bearer ${token}` } });
-      const activities = await res.json();
-      if (!Array.isArray(activities)) return;
-      const hoje = hojeMap[new Date().getDay()];
-      const treinoEsperado = TREINO_DO_DIA[hoje];
-      if (!treinoEsperado) return;
-      const feito = activities.some(a => {
-        const dataAtiv = new Date(a.start_date_local);
-        const isHoje = dataAtiv.toDateString() === new Date().toDateString();
-        return isHoje && treinoEsperado.tipo.includes(a.type);
-      });
-      if (feito) {
-        const row = document.querySelector(`.week-row[data-day="${hoje}"]`);
-        if (row && !row.querySelector('.done-badge')) {
-          const badge = document.createElement('div');
-          badge.className = 'done-badge';
-          badge.innerHTML = '✅';
-          badge.style.cssText = 'position:absolute;top:-9px;right:14px;font-size:14px;';
-          row.style.position = 'relative';
-          row.appendChild(badge);
-        }
-      }
-    } catch(e) { console.warn('Erro ao verificar treinos do dia:', e); }
-  }
 
   window.renderStrava = async function() {
     const cont = document.getElementById('strava-content');
     const tokens = getStravaTokens();
     if (!tokens) {
-      cont.innerHTML = `<div class="strava-connect"><div class="strava-logo">🟠</div><div class="strava-connect-title">Conectar ao Strava</div><div class="strava-connect-sub">Sincronize suas corridas, natações e pedaladas automaticamente no app.</div><a href="${WORKER_URL}/auth" class="btn-strava">CONECTAR COM STRAVA</a></div>`;
+      cont.innerHTML = `<div class="strava-connect"><div class="strava-logo">🟠</div><div class="strava-connect-title">Conectar ao Strava</div><div class="strava-connect-sub">O app marca ✅ nos treinos do plano que você já fez.</div><a href="${WORKER_URL}/auth" class="btn-strava">CONECTAR COM STRAVA</a></div>`;
       return;
     }
     cont.innerHTML = `<div class="strava-athlete"><div class="strava-logo" style="font-size:24px;">🟠</div><div class="strava-athlete-name">${tokens.athlete_name || 'Atleta'}</div><span class="strava-connected-badge">CONECTADO</span></div><div class="strava-section-title">Últimas atividades</div><div id="activities-list"><div style="text-align:center;padding:30px;color:var(--muted);font-family:'Space Mono',monospace;font-size:11px;">carregando...</div></div><div style="text-align:center;margin-top:12px;"><button onclick="clearStravaTokens();renderStrava();" style="background:none;border:1px solid var(--border);color:var(--muted);border-radius:8px;padding:8px 16px;font-family:'Space Mono',monospace;font-size:9px;cursor:pointer;letter-spacing:0.08em;">DESCONECTAR</button></div>`;
     const token = await getValidToken();
-    if (!token) { renderStrava(); return; }
+    if (!token) return;
     try {
       const res = await fetch(`${WORKER_URL}/activities?per_page=20`, { headers: { 'Authorization': `Bearer ${token}` } });
-      const activities = await res.json();
-      if (!Array.isArray(activities) || activities.length === 0) {
-        document.getElementById('activities-list').innerHTML = `<div style="text-align:center;padding:30px;color:var(--muted);font-family:'Space Mono',monospace;font-size:11px;">Nenhuma atividade encontrada.</div>`;
-        return;
-      }
-      const html = activities.map(a => `<div class="activity-card ${activityTypeClass(a.type)}" onclick="openDetail(${a.id}, ${JSON.stringify(a).replace(/"/g, '&quot;')})" style="cursor:pointer;"><div class="activity-icon">${activityIcon(a.type)}</div><div class="activity-info"><div class="activity-name">${a.name}</div><div class="activity-date">${formatDate(a.start_date_local)}</div><div class="activity-stats"><div class="activity-stat">${formatDist(a.distance)} <span>dist</span></div><div class="activity-stat">${formatTime(a.moving_time)} <span>tempo</span></div>${a.average_speed ? `<div class="activity-stat">${formatPace(a.average_speed, a.type)} <span>ritmo</span></div>` : ''}${a.average_heartrate ? `<div class="activity-stat">${Math.round(a.average_heartrate)}bpm <span>FC</span></div>` : ''}</div></div><div style="color:var(--muted);font-size:16px;">›</div></div>`).join('');
-      document.getElementById('activities-list').innerHTML = html;
+      const acts = await res.json();
+      if (!Array.isArray(acts) || !acts.length) { document.getElementById('activities-list').innerHTML = '<div style="text-align:center;padding:30px;color:var(--muted);font-size:11px;">Nenhuma atividade encontrada.</div>'; return; }
+      window._acts = acts;
+      document.getElementById('activities-list').innerHTML = acts.map((a, i) => {
+        const t = a.sport_type || a.type;
+        return `<div class="activity-card ${activityTypeClass(t)}" onclick="openDetail(${a.id}, window._acts[${i}])" style="cursor:pointer;"><div class="activity-icon">${activityIcon(t)}</div><div class="activity-info"><div class="activity-name">${a.name}</div><div class="activity-date">${formatDate(a.start_date_local)}</div><div class="activity-stats"><div class="activity-stat">${formatDist(a.distance)} <span>dist</span></div><div class="activity-stat">${formatTime(a.moving_time)} <span>tempo</span></div>${a.average_watts ? `<div class="activity-stat">${Math.round(a.average_watts)}W <span>pot</span></div>` : (a.average_speed ? `<div class="activity-stat">${formatPace(a.average_speed, t)} <span>ritmo</span></div>` : '')}${a.average_heartrate ? `<div class="activity-stat">${Math.round(a.average_heartrate)}bpm <span>FC</span></div>` : ''}</div></div><div style="color:var(--muted);font-size:16px;">›</div></div>`;
+      }).join('');
     } catch(e) {
-      document.getElementById('activities-list').innerHTML = `<div style="text-align:center;padding:30px;color:#ff6b6b;font-family:'Space Mono',monospace;font-size:11px;">Erro ao carregar atividades.<br>Tente novamente.</div>`;
+      document.getElementById('activities-list').innerHTML = '<div style="text-align:center;padding:30px;color:#ff6b6b;font-size:11px;">Erro ao carregar atividades.</div>';
     }
   };
 
   processStravaCallback();
-
-  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }
-
-  initFirebase();
-  renderHints();
-  checkTreinosDia();
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+  if (window.PLAN_READY) window.checkStravaDone();
 </script>
-
-<!-- MODAL REGISTRO -->
-<div id="modal-overlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:200;align-items:flex-end;justify-content:center;">
-  <div style="background:#1a1a1a;border:1px solid var(--border);border-radius:16px 16px 0 0;padding:24px 20px 32px;width:100%;max-width:480px;">
-    <div style="font-family:'Space Mono',monospace;font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">Registrar última série</div>
-    <div id="m-title" style="font-size:16px;font-weight:700;color:var(--white);margin-bottom:20px;"></div>
-    <div style="display:flex;gap:12px;margin-bottom:20px;">
-      <div style="flex:1;">
-        <div style="font-family:'Space Mono',monospace;font-size:9px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;">Peso (kg)</div>
-        <input id="m-peso" type="number" step="0.5" min="0" placeholder="ex: 80" style="width:100%;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-size:20px;font-weight:700;color:var(--white);font-family:'Space Mono',monospace;outline:none;-webkit-appearance:none;">
-      </div>
-      <div style="flex:1;">
-        <div style="font-family:'Space Mono',monospace;font-size:9px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;">Reps</div>
-        <input id="m-reps" type="number" min="1" placeholder="ex: 6" style="width:100%;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-size:20px;font-weight:700;color:var(--white);font-family:'Space Mono',monospace;outline:none;-webkit-appearance:none;">
-      </div>
-    </div>
-    <button onclick="salvarRegistro()" style="width:100%;background:var(--accent);color:var(--black);border:none;border-radius:10px;padding:14px;font-family:'Space Mono',monospace;font-size:13px;font-weight:700;letter-spacing:0.08em;cursor:pointer;">SALVAR</button>
-    <button onclick="closeModal()" style="width:100%;background:none;border:none;color:var(--muted);padding:12px;font-family:'Space Mono',monospace;font-size:11px;cursor:pointer;margin-top:4px;">cancelar</button>
-  </div>
-</div>
-
 </body>
 </html>
