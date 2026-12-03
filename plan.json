@@ -1,5 +1,5 @@
 {
- "version": "2026-11-30",
+ "version": "2026-12-03",
  "start": "2026-11-30",
  "weeks": 26,
  "ftp": 208,
@@ -41,7 +41,8 @@
   "2027-02-16": "Reteste de FTP.",
   "2027-04-20": "Reteste de FTP.",
   "2027-05-29": "Véspera da meia: descanso, jantar com carboidrato.",
-  "2027-05-30": "PROVA."
+  "2027-05-30": "PROVA.",
+  "2026-12-23": "26 km leve hoje (combinado em 03/12). Semana ajustada: 22 leve curto, 24 descanso, 25 bike leve, 27 opcional."
  },
  "days": {
   "2026-11-30": [
@@ -661,83 +662,51 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 9 km (Runna)",
-    "detalhe": "Z2 · FC até 145",
+    "treino": "Corrida leve 6 km",
+    "detalhe": "",
     "bike": null,
-    "titulo": "Corrida leve · 9 km",
+    "titulo": "Corrida leve · 6 km",
     "linhas": [
-     "9 km em Z2",
+     "6 km em Z2",
      "FC até 145"
     ],
-    "objetivo": "Volume aeróbico sem cansar.",
-    "atencao": "Leve de verdade: conversa fácil o tempo todo. Se a FC passar de 145, desacelere."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Bike",
-    "treino": "Rua Z2",
-    "detalhe": "",
-    "bike": "Rua Z2",
-    "titulo": "Rua Z2",
-    "linhas": [
-     "60' em terreno mais plano",
-     "FC 105–125"
-    ],
-    "objetivo": "Pilotagem: trocar marcha, fazer curva, comer e beber pedalando.",
-    "atencao": "Treine soltar o pedal com a bike parada antes de sair."
+    "objetivo": "Soltar as pernas para os 26 km de amanhã.",
+    "atencao": "Bem leve. Sem bike hoje."
    }
   ],
   "2026-12-23": [
    {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper A",
-    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper A",
-    "linhas": [
-     "Supino Inclinado Halteres — 3 × 6–8 · RIR 1–2",
-     "Barra Fixa Pegada Neutra — 3 × máx · RIR 1–2",
-     "Remada Curvada Barra — 3 × 6–8 · RIR 1–2",
-     "Desenvolvimento Halteres — 2 × 8–10 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
-    ],
-    "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha."
-   }
-  ],
-  "2026-12-24": [
-   {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Qualidade 8 km · 400 m variáveis (Runna)",
-    "detalhe": "Conforme Runna",
+    "treino": "Longo leve 26 km",
+    "detalhe": "",
     "bike": null,
-    "titulo": "Qualidade · 8 km",
+    "titulo": "Longo leve · 26 km",
     "linhas": [
-     "Estrutura: 400 m variáveis",
-     "8 km no total",
-     "Ritmos dos tiros: os do Runna"
+     "26 km em conversa, ~6:20–6:40/km",
+     "FC até 145 o tempo todo",
+     "Gel ou carbo a cada 40 min; água em todo ponto que der",
+     "Sem acelerar no final"
     ],
-    "objetivo": "Velocidade e VO2.",
-    "atencao": "Aqueça 10–15 min. Nos tiros, o ritmo do Runna, sem passar. Recuperação trotando."
+    "objetivo": "Resistência: maior distância do ciclo, toda em Z2.",
+    "atencao": "Saia cedo (antes das 6h): calor e umidade derrubaram o longão de 29/11. Se a FC passar de 150 no começo, ande 1' e siga. Sem Upper A hoje."
    }
   ],
+  "2026-12-24": [],
   "2026-12-25": [
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "Rua com morros",
-    "detalhe": "",
-    "bike": "Rua com morros",
-    "titulo": "Rua com morros",
+    "treino": "Rua Z2",
+    "detalhe": "60', sem morros",
+    "bike": "Rua Z2",
+    "titulo": "Rua Z2 · 60'",
     "linhas": [
-     "Jacareí → Santa Branca, ida e volta (~35 km)",
-     "Subidas sentado, marcha leve, FC até 140",
-     "Descidas devagar"
+     "60' em terreno plano, sem morros",
+     "FC 105–125"
     ],
-    "objetivo": "Primeiro pedal com subidas.",
-    "atencao": "Solte o pé antes de a bike parar na subida."
+    "objetivo": "Girar as pernas depois dos 26 km.",
+    "atencao": "Leve. Se as pernas estiverem pesadas, 45' já basta."
    },
    {
     "turno": "Noite",
@@ -761,16 +730,17 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo 10 km (Runna)",
-    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
+    "treino": "Corrida leve 8 km (ou descanso)",
+    "detalhe": "",
     "bike": null,
-    "titulo": "Longo · 10 km",
+    "titulo": "Corrida leve · 8 km (ou descanso)",
     "linhas": [
-     "Ritmo de conversa o tempo todo",
-     "FC até 150"
+     "8 km em Z2",
+     "FC até 145",
+     "Pernas ainda pesadas dos 26 km: descanse"
     ],
-    "objetivo": "Resistência para a meia.",
-    "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
+    "objetivo": "Fechar a semana sem cansaço acumulado.",
+    "atencao": "Opcional. A semana seguinte volta ao normal."
    }
   ],
   "2026-12-28": [
