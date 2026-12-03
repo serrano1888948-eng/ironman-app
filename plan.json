@@ -16,16 +16,16 @@
   "5": "Base",
   "6": "Construção + olímpico",
   "7": "Construção + olímpico",
-  "8": "Construção + olímpico · alívio",
-  "9": "Construção + olímpico",
+  "8": "Construção + olímpico",
+  "9": "Construção + olímpico · alívio",
   "10": "Construção + olímpico",
   "11": "Construção + olímpico",
-  "12": "Construção + olímpico · alívio",
-  "13": "Construção + olímpico",
+  "12": "Construção + olímpico",
+  "13": "Construção + olímpico · alívio",
   "14": "Construção + olímpico",
   "15": "Construção + olímpico",
-  "16": "Construção + olímpico · alívio",
-  "17": "Construção + olímpico",
+  "16": "Construção + olímpico",
+  "17": "Construção + olímpico · alívio",
   "18": "Foco na meia",
   "19": "Foco na meia",
   "20": "Foco na meia",
@@ -38,11 +38,11 @@
  },
  "notes": {
   "2026-12-21": "Em Jacareí/SJC até 27/12: sem rolo e sem mar.",
-  "2027-02-16": "Reteste de FTP.",
+  "2027-02-23": "Reteste de FTP.",
   "2027-04-20": "Reteste de FTP.",
   "2027-05-29": "Véspera da meia: descanso, jantar com carboidrato.",
   "2027-05-30": "PROVA.",
-  "2026-12-23": "26 km leve hoje (combinado em 03/12). Semana ajustada: 22 leve curto, 24 descanso, 25 bike leve, 27 opcional."
+  "2026-12-23": "Natal dos Meninos: 21,1 km + 5 km, tudo leve. Amanhã bike leve."
  },
  "days": {
   "2026-11-30": [
@@ -658,55 +658,40 @@
     "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
    }
   ],
-  "2026-12-22": [
-   {
-    "turno": "Manhã",
-    "mod": "Corrida",
-    "treino": "Corrida leve 6 km",
-    "detalhe": "",
-    "bike": null,
-    "titulo": "Corrida leve · 6 km",
-    "linhas": [
-     "6 km em Z2",
-     "FC até 145"
-    ],
-    "objetivo": "Soltar as pernas para os 26 km de amanhã.",
-    "atencao": "Bem leve. Sem bike hoje."
-   }
-  ],
+  "2026-12-22": [],
   "2026-12-23": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo leve 26 km",
+    "treino": "Natal dos Meninos 21,1 km + 5 km leve",
     "detalhe": "",
     "bike": null,
-    "titulo": "Longo leve · 26 km",
+    "titulo": "Natal dos Meninos · 26 km leve",
     "linhas": [
-     "26 km em conversa, ~6:20–6:40/km",
-     "FC até 145 o tempo todo",
-     "Gel ou carbo a cada 40 min; água em todo ponto que der",
+     "Prova de 21,1 km + 5 km extras = 26 km",
+     "Tudo em conversa, ~6:20–6:40/km",
+     "FC até 145 o tempo todo, mesmo na prova",
+     "Gel ou carbo a cada 40 min; água em todo posto",
      "Sem acelerar no final"
     ],
-    "objetivo": "Resistência: maior distância do ciclo, toda em Z2.",
-    "atencao": "Saia cedo (antes das 6h): calor e umidade derrubaram o longão de 29/11. Se a FC passar de 150 no começo, ande 1' e siga. Sem Upper A hoje."
+    "objetivo": "Resistência: maior distância do ciclo, toda em Z2. Não é para competir.",
+    "atencao": "Saia cedo (antes das 6h): calor e umidade derrubaram o longão de 29/11. Se a FC passar de 150 no começo, ande 1' e siga. No Runna aparece só 21,1 km. Sem Upper A hoje."
    }
   ],
-  "2026-12-24": [],
   "2026-12-25": [
    {
     "turno": "Manhã",
-    "mod": "Bike",
-    "treino": "Rua Z2",
-    "detalhe": "60', sem morros",
-    "bike": "Rua Z2",
-    "titulo": "Rua Z2 · 60'",
+    "mod": "Corrida",
+    "treino": "Corrida leve 12 km (Runna)",
+    "detalhe": "",
+    "bike": null,
+    "titulo": "Corrida leve · 12 km",
     "linhas": [
-     "60' em terreno plano, sem morros",
-     "FC 105–125"
+     "12 km em Z2",
+     "FC até 145"
     ],
-    "objetivo": "Girar as pernas depois dos 26 km.",
-    "atencao": "Leve. Se as pernas estiverem pesadas, 45' já basta."
+    "objetivo": "Volume aeróbico, dois dias depois da prova.",
+    "atencao": "Leve de verdade. Se as pernas ainda estiverem pesadas, corte para 8–10 km."
    },
    {
     "turno": "Noite",
@@ -730,17 +715,17 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 8 km (ou descanso)",
+    "treino": "Qualidade 9,8 km · 400 m variáveis (Runna)",
     "detalhe": "",
     "bike": null,
-    "titulo": "Corrida leve · 8 km (ou descanso)",
+    "titulo": "Qualidade · 9,8 km",
     "linhas": [
-     "8 km em Z2",
-     "FC até 145",
-     "Pernas ainda pesadas dos 26 km: descanse"
+     "Estrutura: 400 m variáveis",
+     "9,8 km no total",
+     "Ritmos dos tiros: os do Runna"
     ],
-    "objetivo": "Fechar a semana sem cansaço acumulado.",
-    "atencao": "Opcional. A semana seguinte volta ao normal."
+    "objetivo": "Velocidade e VO2.",
+    "atencao": "Aqueça 10–15 min. Se as pernas ainda sentirem a prova, faça os tiros no ritmo de 10 km, não mais forte."
    }
   ],
   "2026-12-28": [
@@ -766,12 +751,12 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 12 km (Runna)",
+    "treino": "Corrida leve 9 km (Runna)",
     "detalhe": "Z2 · FC até 145",
     "bike": null,
-    "titulo": "Corrida leve · 12 km",
+    "titulo": "Corrida leve · 9 km",
     "linhas": [
-     "12 km em Z2",
+     "9 km em Z2",
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
@@ -831,13 +816,13 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Qualidade 11,2 km · 8-4-2 repetições rápidas (Runna)",
+    "treino": "Qualidade 8 km · 400 m para 200 m (Runna)",
     "detalhe": "Conforme Runna",
     "bike": null,
-    "titulo": "Qualidade · 11,2 km",
+    "titulo": "Qualidade · 8 km",
     "linhas": [
-     "Estrutura: 8-4-2 repetições rápidas",
-     "11,2 km no total",
+     "Estrutura: 400 m para 200 m",
+     "8 km no total",
      "Ritmos dos tiros: os do Runna"
     ],
     "objetivo": "Velocidade e VO2.",
@@ -927,17 +912,15 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo progressivo 17 km (Runna)",
-    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "treino": "Longo 12 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
     "bike": null,
-    "titulo": "Longo progressivo · 17 km",
+    "titulo": "Longo · 12 km",
     "linhas": [
-     "1º terço em conversa (FC até 145)",
-     "Acelere aos poucos, conforme o Runna",
-     "Último trecho forte, FC até 168",
-     "Gel a cada 40 min e água"
+     "Ritmo de conversa o tempo todo",
+     "FC até 150"
     ],
-    "objetivo": "Terminar forte sem quebrar.",
+    "objetivo": "Resistência para a meia.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
    }
   ],
@@ -964,12 +947,12 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 14 km (Runna)",
+    "treino": "Corrida leve 12 km (Runna)",
     "detalhe": "Z2 · FC até 145",
     "bike": null,
-    "titulo": "Corrida leve · 14 km",
+    "titulo": "Corrida leve · 12 km",
     "linhas": [
-     "14 km em Z2",
+     "12 km em Z2",
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
@@ -1091,48 +1074,35 @@
   "2027-01-09": [
    {
     "turno": "Manhã",
-    "mod": "Natação",
-    "treino": "Natação · Mar aberto",
-    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
-    "bike": null,
-    "titulo": "Natação · Mar aberto (opcional)",
-    "linhas": [
-     "Opcional, antes do pedal",
-     "30–40 min solto; se nadar, encurte o pedal em 15'"
-    ],
-    "objetivo": "Volume extra de natação, se der.",
-    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
+    "treino": "Endurance #7",
     "detalhe": "",
-    "bike": "90 Minute Endurance",
-    "titulo": "90 Minute Endurance",
+    "bike": "Endurance #7",
+    "titulo": "Endurance #7",
     "linhas": [
-     "90' estável a [60-75]",
+     "~58' estável a [63-73]",
      "Sem picos",
-     "Cadência 85–95"
+     "Cadência 90+"
     ],
-    "objetivo": "Resistência de bike para o 70.3.",
-    "atencao": "60 g de carboidrato e 750 ml de água por hora; ventilador forte; não passe de 156 W."
+    "objetivo": "Z2: adaptar a perna à pedalada contínua.",
+    "atencao": "É leve: tem que terminar com a sensação de que dava mais."
    }
   ],
   "2027-01-10": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo 17 km (Runna)",
+    "treino": "Longo com ponto intenso 17 km (Runna)",
     "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
     "bike": null,
-    "titulo": "Longo · 17 km",
+    "titulo": "Longo com ponto intenso · 17 km",
     "linhas": [
-     "Ritmo de conversa o tempo todo",
-     "FC até 150",
+     "1º bloco em conversa (FC até 145)",
+     "Blocos nos ritmos do Runna",
+     "FC passou de 168: segure o ritmo",
      "Gel a cada 40 min e água"
     ],
-    "objetivo": "Resistência para a meia.",
+    "objetivo": "Resistência com trechos fortes.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
    }
   ],
@@ -1287,35 +1257,48 @@
   "2027-01-16": [
    {
     "turno": "Manhã",
-    "mod": "Bike",
-    "treino": "Endurance #7",
-    "detalhe": "",
-    "bike": "Endurance #7",
-    "titulo": "Endurance #7",
+    "mod": "Natação",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null,
+    "titulo": "Natação · Mar aberto (opcional)",
     "linhas": [
-     "~58' estável a [63-73]",
-     "Sem picos",
-     "Cadência 90+"
+     "Opcional, antes do pedal",
+     "30–40 min solto; se nadar, encurte o pedal em 15'"
     ],
-    "objetivo": "Z2: adaptar a perna à pedalada contínua.",
-    "atencao": "É leve: tem que terminar com a sensação de que dava mais."
+    "objetivo": "Volume extra de natação, se der.",
+    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "Endurance #8",
+    "detalhe": "",
+    "bike": "Endurance #8",
+    "titulo": "Endurance #8",
+    "linhas": [
+     "84' em blocos de [65-80]",
+     "Nada acima de 80%",
+     "Cadência 85–95"
+    ],
+    "objetivo": "Volume aeróbico de sábado.",
+    "atencao": "60 g de carboidrato por hora e ventilador forte. Domingo tem longão."
    }
   ],
   "2027-01-17": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo em bloco 17 km (Runna)",
+    "treino": "Longo 17 km (Runna)",
     "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
     "bike": null,
-    "titulo": "Longo em bloco · 17 km",
+    "titulo": "Longo · 17 km",
     "linhas": [
-     "1º bloco em conversa (FC até 145)",
-     "Blocos nos ritmos do Runna",
-     "FC passou de 168: segure o ritmo",
+     "Ritmo de conversa o tempo todo",
+     "FC até 150",
      "Gel a cada 40 min e água"
     ],
-    "objetivo": "Resistência com trechos fortes.",
+    "objetivo": "Resistência para a meia.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
    }
   ],
@@ -1324,30 +1307,30 @@
     "turno": "Manhã",
     "mod": "Musculação",
     "treino": "Legs",
-    "detalhe": "ALÍVIO: −1 série · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 2 × 5–6 · RIR 2–3",
-     "RDL com Barra — 2 × 6–8 · RIR 2–3",
-     "Leg Press — 2 × 10–12 · RIR 2",
-     "Mesa Flexora — 2 × 10–12 · RIR 2",
-     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3",
+     "RDL com Barra — 3 × 6–8 · RIR 2–3",
+     "Leg Press — 3 × 10–12 · RIR 2",
+     "Mesa Flexora — 3 × 10–12 · RIR 2",
+     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
     ],
     "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
    }
   ],
   "2027-01-19": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 9 km (Runna)",
+    "treino": "Corrida leve 10 km (Runna)",
     "detalhe": "Z2 · FC até 145",
     "bike": null,
-    "titulo": "Corrida leve · 9 km",
+    "titulo": "Corrida leve · 10 km",
     "linhas": [
-     "9 km em Z2",
+     "10 km em Z2",
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
@@ -1356,18 +1339,19 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "Sweetspot Training",
+    "treino": "Sub Threshold #4",
     "detalhe": "",
-    "bike": "Sweetspot Training",
-    "titulo": "Sweetspot Training",
+    "bike": "Sub Threshold #4",
+    "titulo": "Sub Threshold #4",
     "linhas": [
      "10' de aquecimento",
-     "3 × 5' a [86]",
-     "5' a [50] entre os blocos",
-     "Desaquecimento"
+     "3 × 10' a [88-94]",
+     "3' a [65] entre os blocos",
+     "5 × 30\" a [89]",
+     "3' a [81]"
     ],
-    "objetivo": "Manter o estímulo na semana leve.",
-    "atencao": "Deve parecer fácil. Não acrescente nada."
+    "objetivo": "O treino principal para subir o FTP.",
+    "atencao": "Cadência 85–95. Se não fechar o 3º bloco, baixe 5 W da próxima vez."
    }
   ],
   "2027-01-20": [
@@ -1388,31 +1372,31 @@
     "turno": "Noite",
     "mod": "Musculação",
     "treino": "Upper A",
-    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
     "bike": null,
     "titulo": "Upper A",
     "linhas": [
-     "Supino Inclinado Halteres — 3 × 6–8 · RIR 1–2",
-     "Barra Fixa Pegada Neutra — 3 × máx · RIR 1–2",
-     "Remada Curvada Barra — 3 × 6–8 · RIR 1–2",
-     "Desenvolvimento Halteres — 2 × 8–10 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
+     "Supino Inclinado Halteres — 4 × 6–8 · RIR 1–2",
+     "Barra Fixa Pegada Neutra — 4 × máx · RIR 1–2",
+     "Remada Curvada Barra — 4 × 6–8 · RIR 1–2",
+     "Desenvolvimento Halteres — 3 × 8–10 · RIR 1–2",
+     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
    }
   ],
   "2027-01-21": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Qualidade 8,2 km · 200 m repetições (Runna)",
+    "treino": "Qualidade 11,9 km · intervalos em pirâmide (Runna)",
     "detalhe": "Conforme Runna",
     "bike": null,
-    "titulo": "Qualidade · 8,2 km",
+    "titulo": "Qualidade · 11,9 km",
     "linhas": [
-     "Estrutura: 200 m repetições",
-     "8,2 km no total",
+     "Estrutura: intervalos em pirâmide",
+     "11,9 km no total",
      "Ritmos dos tiros: os do Runna"
     ],
     "objetivo": "Velocidade e VO2.",
@@ -1452,18 +1436,18 @@
     "turno": "Noite",
     "mod": "Musculação",
     "treino": "Upper B",
-    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
     "bike": null,
     "titulo": "Upper B",
     "linhas": [
-     "Supino Inclinado Halteres — 3 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 3 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 2 × 12–15 · última à falha",
-     "Remada Curvada Barra — 2 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
+     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
+     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
+     "Crucifixo Cabo — 3 × 12–15 · última à falha",
+     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
+     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; crucifixo e elevação lateral: última série à falha."
+    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-01-23": [
@@ -1501,15 +1485,17 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo 10 km (Runna)",
-    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
+    "treino": "Longo progressivo 17 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
     "bike": null,
-    "titulo": "Longo · 10 km",
+    "titulo": "Longo progressivo · 17 km",
     "linhas": [
-     "Ritmo de conversa o tempo todo",
-     "FC até 150"
+     "1º terço em conversa (FC até 145)",
+     "Acelere aos poucos, conforme o Runna",
+     "Último trecho forte, FC até 168",
+     "Gel a cada 40 min e água"
     ],
-    "objetivo": "Resistência para a meia.",
+    "objetivo": "Terminar forte sem quebrar.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
    }
   ],
@@ -1518,30 +1504,30 @@
     "turno": "Manhã",
     "mod": "Musculação",
     "treino": "Legs",
-    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "detalhe": "ALÍVIO: −1 série · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 2 × 5–6 · RIR 2–3",
+     "RDL com Barra — 2 × 6–8 · RIR 2–3",
+     "Leg Press — 2 × 10–12 · RIR 2",
+     "Mesa Flexora — 2 × 10–12 · RIR 2",
+     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
     ],
     "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
    }
   ],
   "2027-01-26": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 15 km (Runna)",
+    "treino": "Corrida leve 8 km (Runna)",
     "detalhe": "Z2 · FC até 145",
     "bike": null,
-    "titulo": "Corrida leve · 15 km",
+    "titulo": "Corrida leve · 8 km",
     "linhas": [
-     "15 km em Z2",
+     "8 km em Z2",
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
@@ -1550,19 +1536,18 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "Sub Threshold #4",
+    "treino": "Sweetspot Training",
     "detalhe": "",
-    "bike": "Sub Threshold #4",
-    "titulo": "Sub Threshold #4",
+    "bike": "Sweetspot Training",
+    "titulo": "Sweetspot Training",
     "linhas": [
      "10' de aquecimento",
-     "3 × 10' a [88-94]",
-     "3' a [65] entre os blocos",
-     "5 × 30\" a [89]",
-     "3' a [81]"
+     "3 × 5' a [86]",
+     "5' a [50] entre os blocos",
+     "Desaquecimento"
     ],
-    "objetivo": "O treino principal para subir o FTP.",
-    "atencao": "Cadência 85–95. Se não fechar o 3º bloco, baixe 5 W da próxima vez."
+    "objetivo": "Manter o estímulo na semana leve.",
+    "atencao": "Deve parecer fácil. Não acrescente nada."
    }
   ],
   "2027-01-27": [
@@ -1583,31 +1568,31 @@
     "turno": "Noite",
     "mod": "Musculação",
     "treino": "Upper A",
-    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
     "bike": null,
     "titulo": "Upper A",
     "linhas": [
-     "Supino Inclinado Halteres — 4 × 6–8 · RIR 1–2",
-     "Barra Fixa Pegada Neutra — 4 × máx · RIR 1–2",
-     "Remada Curvada Barra — 4 × 6–8 · RIR 1–2",
-     "Desenvolvimento Halteres — 3 × 8–10 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
+     "Supino Inclinado Halteres — 3 × 6–8 · RIR 1–2",
+     "Barra Fixa Pegada Neutra — 3 × máx · RIR 1–2",
+     "Remada Curvada Barra — 3 × 6–8 · RIR 1–2",
+     "Desenvolvimento Halteres — 2 × 8–10 · RIR 1–2",
+     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha."
    }
   ],
   "2027-01-28": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Qualidade 12 km · 1 km forte/leve (Runna)",
+    "treino": "Qualidade 8 km · 1 km forte/leve (Runna)",
     "detalhe": "Conforme Runna",
     "bike": null,
-    "titulo": "Qualidade · 12 km",
+    "titulo": "Qualidade · 8 km",
     "linhas": [
      "Estrutura: 1 km forte/leve",
-     "12 km no total",
+     "8 km no total",
      "Ritmos dos tiros: os do Runna"
     ],
     "objetivo": "Velocidade e VO2.",
@@ -1616,17 +1601,17 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "Endurance #7",
+    "treino": "Base Miles #2",
     "detalhe": "",
-    "bike": "Endurance #7",
-    "titulo": "Endurance #7",
+    "bike": "Base Miles #2",
+    "titulo": "Base Miles #2",
     "linhas": [
-     "~58' estável a [63-73]",
+     "Blocos de 5–10' a [62-71]",
      "Sem picos",
-     "Cadência 90+"
+     "Cadência 85–95"
     ],
-    "objetivo": "Z2: adaptar a perna à pedalada contínua.",
-    "atencao": "É leve: tem que terminar com a sensação de que dava mais."
+    "objetivo": "Base aeróbica sem gerar cansaço.",
+    "atencao": "Se a FC passar de 125, baixe a carga."
    }
   ],
   "2027-01-29": [
@@ -1647,18 +1632,18 @@
     "turno": "Noite",
     "mod": "Musculação",
     "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
     "bike": null,
     "titulo": "Upper B",
     "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
+     "Supino Inclinado Halteres — 3 × 8–10 · RIR 1–2",
+     "Puxada Aberta — 3 × 8–10 · RIR 1–2",
+     "Crucifixo Cabo — 2 × 12–15 · última à falha",
+     "Remada Curvada Barra — 2 × 10–12 · RIR 1–2",
+     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
     ],
     "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
+    "atencao": "Semana leve: uma série a menos. RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-01-30": [
@@ -1679,34 +1664,32 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
+    "treino": "Endurance #8",
     "detalhe": "",
-    "bike": "90 Minute Endurance",
-    "titulo": "90 Minute Endurance",
+    "bike": "Endurance #8",
+    "titulo": "Endurance #8",
     "linhas": [
-     "90' estável a [60-75]",
-     "Sem picos",
+     "84' em blocos de [65-80]",
+     "Nada acima de 80%",
      "Cadência 85–95"
     ],
-    "objetivo": "Resistência de bike para o 70.3.",
-    "atencao": "60 g de carboidrato e 750 ml de água por hora; ventilador forte; não passe de 156 W."
+    "objetivo": "Volume aeróbico de sábado.",
+    "atencao": "60 g de carboidrato por hora e ventilador forte. Domingo tem longão."
    }
   ],
   "2027-01-31": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo progressivo 17 km (Runna)",
-    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "treino": "Longo 10 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
     "bike": null,
-    "titulo": "Longo progressivo · 17 km",
+    "titulo": "Longo · 10 km",
     "linhas": [
-     "1º terço em conversa (FC até 145)",
-     "Acelere aos poucos, conforme o Runna",
-     "Último trecho forte, FC até 168",
-     "Gel a cada 40 min e água"
+     "Ritmo de conversa o tempo todo",
+     "FC até 150"
     ],
-    "objetivo": "Terminar forte sem quebrar.",
+    "objetivo": "Resistência para a meia.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
    }
   ],
@@ -1733,12 +1716,12 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 15 km (Runna)",
+    "treino": "Corrida leve 14 km (Runna)",
     "detalhe": "Z2 · FC até 145",
     "bike": null,
-    "titulo": "Corrida leve · 15 km",
+    "titulo": "Corrida leve · 14 km",
     "linhas": [
-     "15 km em Z2",
+     "14 km em Z2",
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
@@ -1860,49 +1843,35 @@
   "2027-02-06": [
    {
     "turno": "Manhã",
-    "mod": "Natação",
-    "treino": "Natação · Mar aberto",
-    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
-    "bike": null,
-    "titulo": "Natação · Mar aberto (opcional)",
-    "linhas": [
-     "Opcional, antes do pedal",
-     "30–40 min solto; se nadar, encurte o pedal em 15'"
-    ],
-    "objetivo": "Volume extra de natação, se der.",
-    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "ao descer, 10' de corrida leve",
-    "bike": "90 Minute Endurance",
-    "titulo": "90 Minute Endurance",
+    "treino": "Endurance #7",
+    "detalhe": "",
+    "bike": "Endurance #7",
+    "titulo": "Endurance #7",
     "linhas": [
-     "90' estável a [60-75]",
+     "~58' estável a [63-73]",
      "Sem picos",
-     "Cadência 85–95",
-     "Ao descer, 10' de corrida leve"
+     "Cadência 90+"
     ],
-    "objetivo": "Resistência de bike para o 70.3.",
-    "atencao": "60 g de carboidrato e 750 ml de água por hora; ventilador forte; não passe de 156 W."
+    "objetivo": "Z2: adaptar a perna à pedalada contínua.",
+    "atencao": "É leve: tem que terminar com a sensação de que dava mais."
    }
   ],
   "2027-02-07": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo 17 km (Runna)",
+    "treino": "Longo em bloco 17 km (Runna)",
     "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
     "bike": null,
-    "titulo": "Longo · 17 km",
+    "titulo": "Longo em bloco · 17 km",
     "linhas": [
-     "Ritmo de conversa o tempo todo",
-     "FC até 150",
+     "1º bloco em conversa (FC até 145)",
+     "Blocos nos ritmos do Runna",
+     "FC passou de 168: segure o ritmo",
      "Gel a cada 40 min e água"
     ],
-    "objetivo": "Resistência para a meia.",
+    "objetivo": "Resistência com trechos fortes.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
    }
   ],
@@ -1929,12 +1898,12 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 13 km (Runna)",
+    "treino": "Corrida leve 15 km (Runna)",
     "detalhe": "Z2 · FC até 145",
     "bike": null,
-    "titulo": "Corrida leve · 13 km",
+    "titulo": "Corrida leve · 15 km",
     "linhas": [
-     "13 km em Z2",
+     "15 km em Z2",
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
@@ -1994,13 +1963,13 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Qualidade 12,2 km · 400 m para 200 m (Runna)",
+    "treino": "Qualidade 13 km · drop set (Runna)",
     "detalhe": "Conforme Runna",
     "bike": null,
-    "titulo": "Qualidade · 12,2 km",
+    "titulo": "Qualidade · 13 km",
     "linhas": [
-     "Estrutura: 400 m para 200 m",
-     "12,2 km no total",
+     "Estrutura: drop set",
+     "13 km no total",
      "Ritmos dos tiros: os do Runna"
     ],
     "objetivo": "Velocidade e VO2.",
@@ -2057,35 +2026,49 @@
   "2027-02-13": [
    {
     "turno": "Manhã",
-    "mod": "Bike",
-    "treino": "Endurance #7",
-    "detalhe": "",
-    "bike": "Endurance #7",
-    "titulo": "Endurance #7",
+    "mod": "Natação",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null,
+    "titulo": "Natação · Mar aberto (opcional)",
     "linhas": [
-     "~58' estável a [63-73]",
-     "Sem picos",
-     "Cadência 90+"
+     "Opcional, antes do pedal",
+     "30–40 min solto; se nadar, encurte o pedal em 15'"
     ],
-    "objetivo": "Z2: adaptar a perna à pedalada contínua.",
-    "atencao": "É leve: tem que terminar com a sensação de que dava mais."
+    "objetivo": "Volume extra de natação, se der.",
+    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "Endurance #8",
+    "detalhe": "ao descer, 10' de corrida leve",
+    "bike": "Endurance #8",
+    "titulo": "Endurance #8",
+    "linhas": [
+     "84' em blocos de [65-80]",
+     "Nada acima de 80%",
+     "Cadência 85–95",
+     "Ao descer, 10' de corrida leve"
+    ],
+    "objetivo": "Volume aeróbico de sábado.",
+    "atencao": "60 g de carboidrato por hora e ventilador forte. Domingo tem longão."
    }
   ],
   "2027-02-14": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo em bloco 17 km (Runna)",
+    "treino": "Longo 17 km (Runna)",
     "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
     "bike": null,
-    "titulo": "Longo em bloco · 17 km",
+    "titulo": "Longo · 17 km",
     "linhas": [
-     "1º bloco em conversa (FC até 145)",
-     "Blocos nos ritmos do Runna",
-     "FC passou de 168: segure o ritmo",
+     "Ritmo de conversa o tempo todo",
+     "FC até 150",
      "Gel a cada 40 min e água"
     ],
-    "objetivo": "Resistência com trechos fortes.",
+    "objetivo": "Resistência para a meia.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
    }
   ],
@@ -2094,30 +2077,30 @@
     "turno": "Manhã",
     "mod": "Musculação",
     "treino": "Legs",
-    "detalhe": "ALÍVIO: −1 série · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 2 × 5–6 · RIR 2–3",
-     "RDL com Barra — 2 × 6–8 · RIR 2–3",
-     "Leg Press — 2 × 10–12 · RIR 2",
-     "Mesa Flexora — 2 × 10–12 · RIR 2",
-     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3",
+     "RDL com Barra — 3 × 6–8 · RIR 2–3",
+     "Leg Press — 3 × 10–12 · RIR 2",
+     "Mesa Flexora — 3 × 10–12 · RIR 2",
+     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
     ],
     "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
    }
   ],
   "2027-02-16": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 9 km (Runna)",
+    "treino": "Corrida leve 16 km (Runna)",
     "detalhe": "Z2 · FC até 145",
     "bike": null,
-    "titulo": "Corrida leve · 9 km",
+    "titulo": "Corrida leve · 16 km",
     "linhas": [
-     "9 km em Z2",
+     "16 km em Z2",
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
@@ -2126,18 +2109,17 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "Ramp Test",
-    "detalhe": "atualize o FTP na aba Ajustes",
-    "bike": "Ramp Test",
-    "titulo": "Ramp Test",
+    "treino": "Pacing #3",
+    "detalhe": "",
+    "bike": "Pacing #3",
+    "titulo": "Pacing #3",
     "linhas": [
-     "Aquecimento do próprio teste",
-     "A carga sobe a cada minuto até você não aguentar",
-     "Depois, 10' de giro leve",
-     "Atualize o FTP na aba Ajustes"
+     "10' de aquecimento",
+     "Blocos de 6' alternando [88] e [75]",
+     "1' a [88] no final"
     ],
-    "objetivo": "Medir o FTP.",
-    "atencao": "Cadência acima de 85 até o fim. Depois, atualize o FTP na aba Bike."
+    "objetivo": "Ritmo constante de prova curta.",
+    "atencao": "Nas trocas de 88% para 75%, mantenha a cadência."
    }
   ],
   "2027-02-17": [
@@ -2158,35 +2140,35 @@
     "turno": "Noite",
     "mod": "Musculação",
     "treino": "Upper A",
-    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
     "bike": null,
     "titulo": "Upper A",
     "linhas": [
-     "Supino Inclinado Halteres — 3 × 6–8 · RIR 1–2",
-     "Barra Fixa Pegada Neutra — 3 × máx · RIR 1–2",
-     "Remada Curvada Barra — 3 × 6–8 · RIR 1–2",
-     "Desenvolvimento Halteres — 2 × 8–10 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
+     "Supino Inclinado Halteres — 4 × 6–8 · RIR 1–2",
+     "Barra Fixa Pegada Neutra — 4 × máx · RIR 1–2",
+     "Remada Curvada Barra — 4 × 6–8 · RIR 1–2",
+     "Desenvolvimento Halteres — 3 × 8–10 · RIR 1–2",
+     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
    }
   ],
   "2027-02-18": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Qualidade 9 km · 5 km contrarrelógio (Runna)",
+    "treino": "Qualidade 13 km · 1 km em ritmos alternados (Runna)",
     "detalhe": "Conforme Runna",
     "bike": null,
-    "titulo": "Qualidade · 9 km",
+    "titulo": "Qualidade · 13 km",
     "linhas": [
-     "Estrutura: 5 km contrarrelógio",
-     "9 km no total",
+     "Estrutura: 1 km em ritmos alternados",
+     "13 km no total",
      "Ritmos dos tiros: os do Runna"
     ],
-    "objetivo": "Teste de ritmo: medir a sua forma.",
-    "atencao": "Comece um pouco abaixo do que acha que aguenta e acelere no final."
+    "objetivo": "Ritmo/limiar: sustentar o ritmo forte.",
+    "atencao": "Aqueça 10–15 min. Ritmo dos blocos igual do primeiro ao último."
    },
    {
     "turno": "Noite",
@@ -2222,199 +2204,6 @@
     "turno": "Noite",
     "mod": "Musculação",
     "treino": "Upper B",
-    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 3 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 3 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 2 × 12–15 · última à falha",
-     "Remada Curvada Barra — 2 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; crucifixo e elevação lateral: última série à falha."
-   }
-  ],
-  "2027-02-20": [
-   {
-    "turno": "Manhã",
-    "mod": "Natação",
-    "treino": "Natação · Mar aberto",
-    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
-    "bike": null,
-    "titulo": "Natação · Mar aberto (opcional)",
-    "linhas": [
-     "Opcional, antes do pedal",
-     "30–40 min solto; se nadar, encurte o pedal em 15'"
-    ],
-    "objetivo": "Volume extra de natação, se der.",
-    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Manhã",
-    "mod": "Bike",
-    "treino": "90 Minute Endurance",
-    "detalhe": "",
-    "bike": "90 Minute Endurance",
-    "titulo": "90 Minute Endurance",
-    "linhas": [
-     "90' estável a [60-75]",
-     "Sem picos",
-     "Cadência 85–95"
-    ],
-    "objetivo": "Resistência de bike para o 70.3.",
-    "atencao": "60 g de carboidrato e 750 ml de água por hora; ventilador forte; não passe de 156 W."
-   }
-  ],
-  "2027-02-21": [
-   {
-    "turno": "Manhã",
-    "mod": "Corrida",
-    "treino": "Longo 10 km (Runna)",
-    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
-    "bike": null,
-    "titulo": "Longo · 10 km",
-    "linhas": [
-     "Ritmo de conversa o tempo todo",
-     "FC até 150"
-    ],
-    "objetivo": "Resistência para a meia.",
-    "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
-   }
-  ],
-  "2027-02-22": [
-   {
-    "turno": "Manhã",
-    "mod": "Musculação",
-    "treino": "Legs",
-    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
-    "bike": null,
-    "titulo": "Legs",
-    "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
-    ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
-   }
-  ],
-  "2027-02-23": [
-   {
-    "turno": "Manhã",
-    "mod": "Corrida",
-    "treino": "Corrida leve 15 km (Runna)",
-    "detalhe": "Z2 · FC até 145",
-    "bike": null,
-    "titulo": "Corrida leve · 15 km",
-    "linhas": [
-     "15 km em Z2",
-     "FC até 145"
-    ],
-    "objetivo": "Volume aeróbico sem cansar.",
-    "atencao": "Leve de verdade: conversa fácil o tempo todo. Se a FC passar de 145, desacelere."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Bike",
-    "treino": "Pacing #3",
-    "detalhe": "",
-    "bike": "Pacing #3",
-    "titulo": "Pacing #3",
-    "linhas": [
-     "10' de aquecimento",
-     "Blocos de 6' alternando [88] e [75]",
-     "1' a [88] no final"
-    ],
-    "objetivo": "Ritmo constante de prova curta.",
-    "atencao": "Nas trocas de 88% para 75%, mantenha a cadência."
-   }
-  ],
-  "2027-02-24": [
-   {
-    "turno": "Manhã",
-    "mod": "Natação",
-    "treino": "Natação · Mar aberto",
-    "detalhe": "Volume: 1,5–2,5 km contínuos",
-    "bike": null,
-    "titulo": "Natação · Mar aberto",
-    "linhas": [
-     "Volume: 1,5–2,5 km contínuos"
-    ],
-    "objetivo": "Resistência no mar aberto.",
-    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper A",
-    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper A",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 6–8 · RIR 1–2",
-     "Barra Fixa Pegada Neutra — 4 × máx · RIR 1–2",
-     "Remada Curvada Barra — 4 × 6–8 · RIR 1–2",
-     "Desenvolvimento Halteres — 3 × 8–10 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
-   }
-  ],
-  "2027-02-25": [
-   {
-    "turno": "Manhã",
-    "mod": "Corrida",
-    "treino": "Qualidade 13 km · metade constante, metade ritmo (Runna)",
-    "detalhe": "Conforme Runna",
-    "bike": null,
-    "titulo": "Qualidade · 13 km",
-    "linhas": [
-     "Estrutura: metade constante, metade ritmo",
-     "13 km no total",
-     "Ritmos dos tiros: os do Runna"
-    ],
-    "objetivo": "Ritmo/limiar: sustentar o ritmo forte.",
-    "atencao": "Aqueça 10–15 min. Ritmo dos blocos igual do primeiro ao último."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Bike",
-    "treino": "Endurance #7",
-    "detalhe": "",
-    "bike": "Endurance #7",
-    "titulo": "Endurance #7",
-    "linhas": [
-     "~58' estável a [63-73]",
-     "Sem picos",
-     "Cadência 90+"
-    ],
-    "objetivo": "Z2: adaptar a perna à pedalada contínua.",
-    "atencao": "É leve: tem que terminar com a sensação de que dava mais."
-   }
-  ],
-  "2027-02-26": [
-   {
-    "turno": "Manhã",
-    "mod": "Natação",
-    "treino": "Natação · Mar aberto",
-    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
-    "bike": null,
-    "titulo": "Natação · Mar aberto",
-    "linhas": [
-     "Técnica: educativos, cadência, respiração bilateral"
-    ],
-    "objetivo": "Técnica: braçada, cadência e respiração.",
-    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
     "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
     "bike": null,
     "titulo": "Upper B",
@@ -2429,7 +2218,7 @@
     "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
-  "2027-02-27": [
+  "2027-02-20": [
    {
     "turno": "Manhã",
     "mod": "Natação",
@@ -2461,7 +2250,7 @@
     "atencao": "60 g de carboidrato e 750 ml de água por hora; ventilador forte; não passe de 156 W."
    }
   ],
-  "2027-02-28": [
+  "2027-02-21": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
@@ -2476,6 +2265,200 @@
      "Gel a cada 40 min e água"
     ],
     "objetivo": "Terminar forte sem quebrar.",
+    "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
+   }
+  ],
+  "2027-02-22": [
+   {
+    "turno": "Manhã",
+    "mod": "Musculação",
+    "treino": "Legs",
+    "detalhe": "ALÍVIO: −1 série · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "bike": null,
+    "titulo": "Legs",
+    "linhas": [
+     "Back Squat — 2 × 5–6 · RIR 2–3",
+     "RDL com Barra — 2 × 6–8 · RIR 2–3",
+     "Leg Press — 2 × 10–12 · RIR 2",
+     "Mesa Flexora — 2 × 10–12 · RIR 2",
+     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
+    ],
+    "objetivo": "Força de perna sem roubar a corrida.",
+    "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+   }
+  ],
+  "2027-02-23": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Corrida leve 9 km (Runna)",
+    "detalhe": "Z2 · FC até 145",
+    "bike": null,
+    "titulo": "Corrida leve · 9 km",
+    "linhas": [
+     "9 km em Z2",
+     "FC até 145"
+    ],
+    "objetivo": "Volume aeróbico sem cansar.",
+    "atencao": "Leve de verdade: conversa fácil o tempo todo. Se a FC passar de 145, desacelere."
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Ramp Test",
+    "detalhe": "atualize o FTP na aba Ajustes",
+    "bike": "Ramp Test",
+    "titulo": "Ramp Test",
+    "linhas": [
+     "Aquecimento do próprio teste",
+     "A carga sobe a cada minuto até você não aguentar",
+     "Depois, 10' de giro leve",
+     "Atualize o FTP na aba Ajustes"
+    ],
+    "objetivo": "Medir o FTP.",
+    "atencao": "Cadência acima de 85 até o fim. Depois, atualize o FTP na aba Bike."
+   }
+  ],
+  "2027-02-24": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Volume: 1,5–2,5 km contínuos",
+    "bike": null,
+    "titulo": "Natação · Mar aberto",
+    "linhas": [
+     "Volume: 1,5–2,5 km contínuos"
+    ],
+    "objetivo": "Resistência no mar aberto.",
+    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null,
+    "titulo": "Upper A",
+    "linhas": [
+     "Supino Inclinado Halteres — 3 × 6–8 · RIR 1–2",
+     "Barra Fixa Pegada Neutra — 3 × máx · RIR 1–2",
+     "Remada Curvada Barra — 3 × 6–8 · RIR 1–2",
+     "Desenvolvimento Halteres — 2 × 8–10 · RIR 1–2",
+     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
+    ],
+    "objetivo": "Força de upper: supino e puxadas pesados.",
+    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha."
+   }
+  ],
+  "2027-02-25": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Qualidade 9 km · 5 km contrarrelógio (Runna)",
+    "detalhe": "Conforme Runna",
+    "bike": null,
+    "titulo": "Qualidade · 9 km",
+    "linhas": [
+     "Estrutura: 5 km contrarrelógio",
+     "9 km no total",
+     "Ritmos dos tiros: os do Runna"
+    ],
+    "objetivo": "Teste de ritmo: medir a sua forma.",
+    "atencao": "Comece um pouco abaixo do que acha que aguenta e acelere no final."
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Base Miles #2",
+    "detalhe": "",
+    "bike": "Base Miles #2",
+    "titulo": "Base Miles #2",
+    "linhas": [
+     "Blocos de 5–10' a [62-71]",
+     "Sem picos",
+     "Cadência 85–95"
+    ],
+    "objetivo": "Base aeróbica sem gerar cansaço.",
+    "atencao": "Se a FC passar de 125, baixe a carga."
+   }
+  ],
+  "2027-02-26": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Técnica: educativos, cadência, respiração bilateral",
+    "bike": null,
+    "titulo": "Natação · Mar aberto",
+    "linhas": [
+     "Técnica: educativos, cadência, respiração bilateral"
+    ],
+    "objetivo": "Técnica: braçada, cadência e respiração.",
+    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper B",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "bike": null,
+    "titulo": "Upper B",
+    "linhas": [
+     "Supino Inclinado Halteres — 3 × 8–10 · RIR 1–2",
+     "Puxada Aberta — 3 × 8–10 · RIR 1–2",
+     "Crucifixo Cabo — 2 × 12–15 · última à falha",
+     "Remada Curvada Barra — 2 × 10–12 · RIR 1–2",
+     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
+    ],
+    "objetivo": "Volume de upper: peito, costas e ombro.",
+    "atencao": "Semana leve: uma série a menos. RIR 1–2; crucifixo e elevação lateral: última série à falha."
+   }
+  ],
+  "2027-02-27": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null,
+    "titulo": "Natação · Mar aberto (opcional)",
+    "linhas": [
+     "Opcional, antes do pedal",
+     "30–40 min solto; se nadar, encurte o pedal em 15'"
+    ],
+    "objetivo": "Volume extra de natação, se der.",
+    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "Endurance #8",
+    "detalhe": "",
+    "bike": "Endurance #8",
+    "titulo": "Endurance #8",
+    "linhas": [
+     "84' em blocos de [65-80]",
+     "Nada acima de 80%",
+     "Cadência 85–95"
+    ],
+    "objetivo": "Volume aeróbico de sábado.",
+    "atencao": "60 g de carboidrato por hora e ventilador forte. Domingo tem longão."
+   }
+  ],
+  "2027-02-28": [
+   {
+    "turno": "Manhã",
+    "mod": "Corrida",
+    "treino": "Longo 10 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
+    "bike": null,
+    "titulo": "Longo · 10 km",
+    "linhas": [
+     "Ritmo de conversa o tempo todo",
+     "FC até 150"
+    ],
+    "objetivo": "Resistência para a meia.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
    }
   ],
@@ -2502,12 +2485,12 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 14 km (Runna)",
+    "treino": "Corrida leve 15 km (Runna)",
     "detalhe": "Z2 · FC até 145",
     "bike": null,
-    "titulo": "Corrida leve · 14 km",
+    "titulo": "Corrida leve · 15 km",
     "linhas": [
-     "14 km em Z2",
+     "15 km em Z2",
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
@@ -2566,12 +2549,12 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Qualidade 13 km · intervalos em pirâmide (Runna)",
+    "treino": "Qualidade 13 km · divisão de milhas (Runna)",
     "detalhe": "Conforme Runna",
     "bike": null,
     "titulo": "Qualidade · 13 km",
     "linhas": [
-     "Estrutura: intervalos em pirâmide",
+     "Estrutura: divisão de milhas",
      "13 km no total",
      "Ritmos dos tiros: os do Runna"
     ],
@@ -2629,48 +2612,35 @@
   "2027-03-06": [
    {
     "turno": "Manhã",
-    "mod": "Natação",
-    "treino": "Natação · Mar aberto",
-    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
-    "bike": null,
-    "titulo": "Natação · Mar aberto (opcional)",
-    "linhas": [
-     "Opcional, antes do pedal",
-     "30–40 min solto; se nadar, encurte o pedal em 15'"
-    ],
-    "objetivo": "Volume extra de natação, se der.",
-    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
+    "treino": "Endurance #7",
     "detalhe": "",
-    "bike": "90 Minute Endurance",
-    "titulo": "90 Minute Endurance",
+    "bike": "Endurance #7",
+    "titulo": "Endurance #7",
     "linhas": [
-     "90' estável a [60-75]",
+     "~58' estável a [63-73]",
      "Sem picos",
-     "Cadência 85–95"
+     "Cadência 90+"
     ],
-    "objetivo": "Resistência de bike para o 70.3.",
-    "atencao": "60 g de carboidrato e 750 ml de água por hora; ventilador forte; não passe de 156 W."
+    "objetivo": "Z2: adaptar a perna à pedalada contínua.",
+    "atencao": "É leve: tem que terminar com a sensação de que dava mais."
    }
   ],
   "2027-03-07": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo 18 km (Runna)",
+    "treino": "Longo em bloco 18 km (Runna)",
     "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
     "bike": null,
-    "titulo": "Longo · 18 km",
+    "titulo": "Longo em bloco · 18 km",
     "linhas": [
-     "Ritmo de conversa o tempo todo",
-     "FC até 150",
+     "1º bloco em conversa (FC até 145)",
+     "Blocos nos ritmos do Runna",
+     "FC passou de 168: segure o ritmo",
      "Gel a cada 40 min e água"
     ],
-    "objetivo": "Resistência para a meia.",
+    "objetivo": "Resistência com trechos fortes.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
    }
   ],
@@ -2697,12 +2667,12 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 15 km (Runna)",
+    "treino": "Corrida leve 16 km (Runna)",
     "detalhe": "Z2 · FC até 145",
     "bike": null,
-    "titulo": "Corrida leve · 15 km",
+    "titulo": "Corrida leve · 16 km",
     "linhas": [
-     "15 km em Z2",
+     "16 km em Z2",
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
@@ -2825,36 +2795,49 @@
   "2027-03-13": [
    {
     "turno": "Manhã",
-    "mod": "Bike",
-    "treino": "Endurance #7",
-    "detalhe": "ao descer, 10' de corrida leve",
-    "bike": "Endurance #7",
-    "titulo": "Endurance #7",
+    "mod": "Natação",
+    "treino": "Natação · Mar aberto",
+    "detalhe": "Opcional, antes do pedal · 30–40 min solto; se nadar, encurte o pedal em 15'",
+    "bike": null,
+    "titulo": "Natação · Mar aberto (opcional)",
     "linhas": [
-     "~58' estável a [63-73]",
-     "Sem picos",
-     "Cadência 90+",
+     "Opcional, antes do pedal",
+     "30–40 min solto; se nadar, encurte o pedal em 15'"
+    ],
+    "objetivo": "Volume extra de natação, se der.",
+    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
+   },
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "Endurance #8",
+    "detalhe": "ao descer, 10' de corrida leve",
+    "bike": "Endurance #8",
+    "titulo": "Endurance #8",
+    "linhas": [
+     "84' em blocos de [65-80]",
+     "Nada acima de 80%",
+     "Cadência 85–95",
      "Ao descer, 10' de corrida leve"
     ],
-    "objetivo": "Z2: adaptar a perna à pedalada contínua.",
-    "atencao": "É leve: tem que terminar com a sensação de que dava mais."
+    "objetivo": "Volume aeróbico de sábado.",
+    "atencao": "60 g de carboidrato por hora e ventilador forte. Domingo tem longão."
    }
   ],
   "2027-03-14": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo em bloco 19 km (Runna)",
+    "treino": "Longo 19 km (Runna)",
     "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
     "bike": null,
-    "titulo": "Longo em bloco · 19 km",
+    "titulo": "Longo · 19 km",
     "linhas": [
-     "1º bloco em conversa (FC até 145)",
-     "Blocos nos ritmos do Runna",
-     "FC passou de 168: segure o ritmo",
+     "Ritmo de conversa o tempo todo",
+     "FC até 150",
      "Gel a cada 40 min e água"
     ],
-    "objetivo": "Resistência com trechos fortes.",
+    "objetivo": "Resistência para a meia.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
    }
   ],
@@ -2863,30 +2846,30 @@
     "turno": "Manhã",
     "mod": "Musculação",
     "treino": "Legs",
-    "detalhe": "ALÍVIO: −1 série · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 2 × 5–6 · RIR 2–3",
-     "RDL com Barra — 2 × 6–8 · RIR 2–3",
-     "Leg Press — 2 × 10–12 · RIR 2",
-     "Mesa Flexora — 2 × 10–12 · RIR 2",
-     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3",
+     "RDL com Barra — 3 × 6–8 · RIR 2–3",
+     "Leg Press — 3 × 10–12 · RIR 2",
+     "Mesa Flexora — 3 × 10–12 · RIR 2",
+     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
     ],
     "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
    }
   ],
   "2027-03-16": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 10 km (Runna)",
+    "treino": "Corrida leve 15 km (Runna)",
     "detalhe": "Z2 · FC até 145",
     "bike": null,
-    "titulo": "Corrida leve · 10 km",
+    "titulo": "Corrida leve · 15 km",
     "linhas": [
-     "10 km em Z2",
+     "15 km em Z2",
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
@@ -2895,18 +2878,17 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "Sweetspot Training",
+    "treino": "Sweetspot #4",
     "detalhe": "",
-    "bike": "Sweetspot Training",
-    "titulo": "Sweetspot Training",
+    "bike": "Sweetspot #4",
+    "titulo": "Sweetspot #4",
     "linhas": [
      "10' de aquecimento",
-     "3 × 5' a [86]",
-     "5' a [50] entre os blocos",
-     "Desaquecimento"
+     "5 × 4,5' a [87], com 1,5' a [55]",
+     "Rampa em degraus de 3' de [60] a [90]"
     ],
-    "objetivo": "Manter o estímulo na semana leve.",
-    "atencao": "Deve parecer fácil. Não acrescente nada."
+    "objetivo": "Sweet spot longo e limpo.",
+    "atencao": "Na rampa final, suba a cadência, não a força."
    }
   ],
   "2027-03-17": [
@@ -2927,31 +2909,31 @@
     "turno": "Noite",
     "mod": "Musculação",
     "treino": "Upper A",
-    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
     "bike": null,
     "titulo": "Upper A",
     "linhas": [
-     "Supino Inclinado Halteres — 3 × 6–8 · RIR 1–2",
-     "Barra Fixa Pegada Neutra — 3 × máx · RIR 1–2",
-     "Remada Curvada Barra — 3 × 6–8 · RIR 1–2",
-     "Desenvolvimento Halteres — 2 × 8–10 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
+     "Supino Inclinado Halteres — 4 × 6–8 · RIR 1–2",
+     "Barra Fixa Pegada Neutra — 4 × máx · RIR 1–2",
+     "Remada Curvada Barra — 4 × 6–8 · RIR 1–2",
+     "Desenvolvimento Halteres — 3 × 8–10 · RIR 1–2",
+     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
    }
   ],
   "2027-03-18": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Qualidade 9 km · 1 km forte/leve (Runna)",
+    "treino": "Qualidade 13 km · 1 km forte/leve (Runna)",
     "detalhe": "Conforme Runna",
     "bike": null,
-    "titulo": "Qualidade · 9 km",
+    "titulo": "Qualidade · 13 km",
     "linhas": [
      "Estrutura: 1 km forte/leve",
-     "9 km no total",
+     "13 km no total",
      "Ritmos dos tiros: os do Runna"
     ],
     "objetivo": "Velocidade e VO2.",
@@ -2991,18 +2973,18 @@
     "turno": "Noite",
     "mod": "Musculação",
     "treino": "Upper B",
-    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
     "bike": null,
     "titulo": "Upper B",
     "linhas": [
-     "Supino Inclinado Halteres — 3 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 3 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 2 × 12–15 · última à falha",
-     "Remada Curvada Barra — 2 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
+     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
+     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
+     "Crucifixo Cabo — 3 × 12–15 · última à falha",
+     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
+     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; crucifixo e elevação lateral: última série à falha."
+    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-03-20": [
@@ -3040,13 +3022,14 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo 11 km (Runna)",
-    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
+    "treino": "Longo 20 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
     "bike": null,
-    "titulo": "Longo · 11 km",
+    "titulo": "Longo · 20 km",
     "linhas": [
      "Ritmo de conversa o tempo todo",
-     "FC até 150"
+     "FC até 150",
+     "Gel a cada 40 min e água"
     ],
     "objetivo": "Resistência para a meia.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
@@ -3057,30 +3040,30 @@
     "turno": "Manhã",
     "mod": "Musculação",
     "treino": "Legs",
-    "detalhe": "Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "detalhe": "ALÍVIO: −1 série · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 2 × 5–6 · RIR 2–3",
+     "RDL com Barra — 2 × 6–8 · RIR 2–3",
+     "Leg Press — 2 × 10–12 · RIR 2",
+     "Mesa Flexora — 2 × 10–12 · RIR 2",
+     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
     ],
     "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
    }
   ],
   "2027-03-23": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 15 km (Runna)",
+    "treino": "Corrida leve 10 km (Runna)",
     "detalhe": "Z2 · FC até 145",
     "bike": null,
-    "titulo": "Corrida leve · 15 km",
+    "titulo": "Corrida leve · 10 km",
     "linhas": [
-     "15 km em Z2",
+     "10 km em Z2",
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
@@ -3089,17 +3072,18 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "Sweetspot #4",
+    "treino": "Sweetspot Training",
     "detalhe": "",
-    "bike": "Sweetspot #4",
-    "titulo": "Sweetspot #4",
+    "bike": "Sweetspot Training",
+    "titulo": "Sweetspot Training",
     "linhas": [
      "10' de aquecimento",
-     "5 × 4,5' a [87], com 1,5' a [55]",
-     "Rampa em degraus de 3' de [60] a [90]"
+     "3 × 5' a [86]",
+     "5' a [50] entre os blocos",
+     "Desaquecimento"
     ],
-    "objetivo": "Sweet spot longo e limpo.",
-    "atencao": "Na rampa final, suba a cadência, não a força."
+    "objetivo": "Manter o estímulo na semana leve.",
+    "atencao": "Deve parecer fácil. Não acrescente nada."
    }
   ],
   "2027-03-24": [
@@ -3120,31 +3104,31 @@
     "turno": "Noite",
     "mod": "Musculação",
     "treino": "Upper A",
-    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
     "bike": null,
     "titulo": "Upper A",
     "linhas": [
-     "Supino Inclinado Halteres — 4 × 6–8 · RIR 1–2",
-     "Barra Fixa Pegada Neutra — 4 × máx · RIR 1–2",
-     "Remada Curvada Barra — 4 × 6–8 · RIR 1–2",
-     "Desenvolvimento Halteres — 3 × 8–10 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
+     "Supino Inclinado Halteres — 3 × 6–8 · RIR 1–2",
+     "Barra Fixa Pegada Neutra — 3 × máx · RIR 1–2",
+     "Remada Curvada Barra — 3 × 6–8 · RIR 1–2",
+     "Desenvolvimento Halteres — 2 × 8–10 · RIR 1–2",
+     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha."
    }
   ],
   "2027-03-25": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Qualidade 13 km · 1 km repetições (Runna)",
+    "treino": "Qualidade 9 km · 1 km repetições (Runna)",
     "detalhe": "Conforme Runna",
     "bike": null,
-    "titulo": "Qualidade · 13 km",
+    "titulo": "Qualidade · 9 km",
     "linhas": [
      "Estrutura: 1 km repetições",
-     "13 km no total",
+     "9 km no total",
      "Ritmos dos tiros: os do Runna"
     ],
     "objetivo": "Velocidade e VO2.",
@@ -3153,17 +3137,17 @@
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "Endurance #7",
+    "treino": "Base Miles #2",
     "detalhe": "",
-    "bike": "Endurance #7",
-    "titulo": "Endurance #7",
+    "bike": "Base Miles #2",
+    "titulo": "Base Miles #2",
     "linhas": [
-     "~58' estável a [63-73]",
+     "Blocos de 5–10' a [62-71]",
      "Sem picos",
-     "Cadência 90+"
+     "Cadência 85–95"
     ],
-    "objetivo": "Z2: adaptar a perna à pedalada contínua.",
-    "atencao": "É leve: tem que terminar com a sensação de que dava mais."
+    "objetivo": "Base aeróbica sem gerar cansaço.",
+    "atencao": "Se a FC passar de 125, baixe a carga."
    }
   ],
   "2027-03-26": [
@@ -3184,18 +3168,18 @@
     "turno": "Noite",
     "mod": "Musculação",
     "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
+    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
     "bike": null,
     "titulo": "Upper B",
     "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
+     "Supino Inclinado Halteres — 3 × 8–10 · RIR 1–2",
+     "Puxada Aberta — 3 × 8–10 · RIR 1–2",
+     "Crucifixo Cabo — 2 × 12–15 · última à falha",
+     "Remada Curvada Barra — 2 × 10–12 · RIR 1–2",
+     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
     ],
     "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
+    "atencao": "Semana leve: uma série a menos. RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-03-27": [
@@ -3216,34 +3200,32 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "90 Minute Endurance",
+    "treino": "Endurance #8",
     "detalhe": "",
-    "bike": "90 Minute Endurance",
-    "titulo": "90 Minute Endurance",
+    "bike": "Endurance #8",
+    "titulo": "Endurance #8",
     "linhas": [
-     "90' estável a [60-75]",
-     "Sem picos",
+     "84' em blocos de [65-80]",
+     "Nada acima de 80%",
      "Cadência 85–95"
     ],
-    "objetivo": "Resistência de bike para o 70.3.",
-    "atencao": "60 g de carboidrato e 750 ml de água por hora; ventilador forte; não passe de 156 W."
+    "objetivo": "Volume aeróbico de sábado.",
+    "atencao": "60 g de carboidrato por hora e ventilador forte. Domingo tem longão."
    }
   ],
   "2027-03-28": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo progressivo 20 km (Runna)",
-    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "treino": "Longo 11 km (Runna)",
+    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h",
     "bike": null,
-    "titulo": "Longo progressivo · 20 km",
+    "titulo": "Longo · 11 km",
     "linhas": [
-     "1º terço em conversa (FC até 145)",
-     "Acelere aos poucos, conforme o Runna",
-     "Último trecho forte, FC até 168",
-     "Gel a cada 40 min e água"
+     "Ritmo de conversa o tempo todo",
+     "FC até 150"
     ],
-    "objetivo": "Terminar forte sem quebrar.",
+    "objetivo": "Resistência para a meia.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
    }
   ],
@@ -3270,12 +3252,12 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 17 km (Runna)",
+    "treino": "Corrida leve 15 km (Runna)",
     "detalhe": "Z2 · FC até 145",
     "bike": null,
-    "titulo": "Corrida leve · 17 km",
+    "titulo": "Corrida leve · 15 km",
     "linhas": [
-     "17 km em Z2",
+     "15 km em Z2",
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
@@ -3415,16 +3397,17 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo de meia maratona 21,1 km (Runna)",
+    "treino": "Longo progressivo de meia maratona 21,1 km (Runna)",
     "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
     "bike": null,
-    "titulo": "Longo de meia maratona · 21,1 km",
+    "titulo": "Longo progressivo de meia maratona · 21,1 km",
     "linhas": [
-     "Ritmo de conversa o tempo todo",
-     "FC até 150",
+     "1º terço em conversa (FC até 145)",
+     "Acelere aos poucos, conforme o Runna",
+     "Último trecho forte, FC até 168",
      "Gel a cada 40 min e água"
     ],
-    "objetivo": "Resistência para a meia.",
+    "objetivo": "Terminar forte sem quebrar.",
     "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
    }
   ],
@@ -4861,7 +4844,25 @@
     "objetivo": "Sub 1h50.",
     "atencao": "Não saia rápido na empolgação. A prova começa no km 16."
    }
-  ]
+  ],
+  "2026-12-24": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "Rua Z2",
+    "detalhe": "45–60', plano",
+    "bike": "Rua Z2",
+    "titulo": "Rua Z2 · 45–60'",
+    "linhas": [
+     "45–60' em terreno plano",
+     "FC 105–125",
+     "Giro solto, marcha leve"
+    ],
+    "objetivo": "Recuperação ativa depois dos 26 km.",
+    "atencao": "Bem leve. Pernas pesadas: 45' já basta."
+   }
+  ],
+  "2026-12-26": []
  },
  "bike": [
   {
@@ -5264,6 +5265,12 @@
    "titulo": "Rei e Rainha do Mar",
    "tipo": "m1",
    "desc": "Prova no mar com o professor."
+  },
+  {
+   "data": "23 de dezembro de 2026",
+   "titulo": "Natal dos Meninos",
+   "tipo": "m1",
+   "desc": "21,1 km + 5 km, tudo leve (26 km)."
   },
   {
    "data": "Dez 2026 → Mar 2027",
