@@ -1,5 +1,5 @@
 {
- "version": "2026-12-03",
+ "version": "2026-12-04",
  "start": "2026-11-30",
  "weeks": 26,
  "ftp": 208,
@@ -42,6 +42,8 @@
   "2027-04-20": "Reteste de FTP.",
   "2027-05-29": "Véspera da meia: descanso, jantar com carboidrato.",
   "2027-05-30": "PROVA.",
+  "2026-12-12": "Longão hoje: amanhã é a prova no mar.",
+  "2026-12-13": "Rei e Rainha do Mar: alvo sub 28'.",
   "2026-12-23": "Natal dos Meninos: 21,1 km + 5 km, tudo leve. Amanhã bike leve."
  },
  "days": {
@@ -396,37 +398,6 @@
   "2026-12-12": [
    {
     "turno": "Manhã",
-    "mod": "Natação",
-    "treino": "Natação · Mar aberto",
-    "detalhe": "Opcional, com o professor, antes do pedal · 1,5–2 km; se nadar, encurte o pedal em 15'",
-    "bike": null,
-    "titulo": "Natação · Mar aberto (opcional)",
-    "linhas": [
-     "Opcional, com o professor, antes do pedal",
-     "1,5–2 km; se nadar, encurte o pedal em 15'"
-    ],
-    "objetivo": "Volume extra de natação, se der.",
-    "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Manhã",
-    "mod": "Bike",
-    "treino": "Endurance #8",
-    "detalhe": "",
-    "bike": "Endurance #8",
-    "titulo": "Endurance #8",
-    "linhas": [
-     "84' em blocos de [65-80]",
-     "Nada acima de 80%",
-     "Cadência 85–95"
-    ],
-    "objetivo": "Volume aeróbico de sábado.",
-    "atencao": "60 g de carboidrato por hora e ventilador forte. Domingo tem longão."
-   }
-  ],
-  "2026-12-13": [
-   {
-    "turno": "Manhã",
     "mod": "Corrida",
     "treino": "Longo 17 km (Runna)",
     "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
@@ -438,7 +409,41 @@
      "Gel a cada 40 min e água"
     ],
     "objetivo": "Resistência para a meia.",
-    "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
+    "atencao": "Saia às 6h. Amanhã tem prova no mar, então nada de acelerar no fim. Lembre do longão de 29/11: o começo controlado é o que salva o final."
+   }
+  ],
+  "2026-12-13": [
+   {
+    "turno": "Manhã",
+    "mod": "Natação",
+    "treino": "Rei e Rainha do Mar · 1 km",
+    "detalhe": "",
+    "bike": null,
+    "titulo": "Rei e Rainha do Mar · 1 km",
+    "linhas": [
+     "Alvo: sub 28' (~2:45/100 m) · ótimo: sub 27' · aceitável: ~30'",
+     "Largue pelo lado ou no fundo do grupo",
+     "Primeiros 200 m controlados, depois acha o ritmo",
+     "Olhe a boia a cada 6–8 braçadas",
+     "Últimos 200 m: pode apertar"
+    ],
+    "objetivo": "Primeira prova no mar: medir o ritmo em água aberta.",
+    "atencao": "O percurso costuma ter mais que 1 km. Café da manhã leve 2 h antes."
+   },
+   {
+    "turno": "Noite",
+    "mod": "Bike",
+    "treino": "Endurance #7",
+    "detalhe": "opcional, 45–60'",
+    "bike": "Endurance #7",
+    "titulo": "Endurance #7 (opcional)",
+    "linhas": [
+     "45–60' estável a [63-73]",
+     "Sem picos",
+     "Cadência 90+"
+    ],
+    "objetivo": "Z2 leve depois da prova.",
+    "atencao": "Opcional. Pernas pesadas do longão: pule."
    }
   ],
   "2026-12-14": [
@@ -5261,10 +5266,10 @@
  ],
  "marcos": [
   {
-   "data": "Dezembro 2026",
+   "data": "13 de dezembro de 2026",
    "titulo": "Rei e Rainha do Mar",
    "tipo": "m1",
-   "desc": "Prova no mar com o professor."
+   "desc": "1 km no mar · alvo sub 28' (~2:45/100 m)."
   },
   {
    "data": "23 de dezembro de 2026",
