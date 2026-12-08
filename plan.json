@@ -279,38 +279,23 @@
      "FC até 145"
     ],
     "objetivo": "Volume aeróbico sem cansar.",
-    "atencao": "Feito. Cansaço acumulado: hoje sem bike."
+    "atencao": "Feito. Cansaço acumulado: hoje e amanhã descanso total."
    }
   ],
-  "2026-12-09": [
-   {
-    "turno": "Manhã",
-    "mod": "Natação",
-    "treino": "Natação · Mar aberto (opcional, leve)",
-    "detalhe": "",
-    "bike": null,
-    "titulo": "Natação · Mar aberto (opcional, leve)",
-    "linhas": [
-     "Descanso total ou aula bem leve",
-     "Só técnica, sem forçar"
-    ],
-    "objetivo": "Recuperar.",
-    "atencao": "Semana de recuperação: VFC 44 ms e FC de repouso 47 em 08/12. Volta ao normal com VFC ≥ 68 e FC repouso ≤ 43 por 2 manhãs seguidas. Sem Upper A hoje."
-   }
-  ],
+  "2026-12-09": [],
   "2026-12-10": [
    {
-    "turno": "Noite",
+    "turno": "Manhã",
     "mod": "Bike",
-    "treino": "Endurance #7",
+    "treino": "90 Minute Endurance",
     "detalhe": "",
-    "bike": "Endurance #7",
-    "titulo": "Endurance #7 (leve)",
+    "bike": "90 Minute Endurance",
+    "titulo": "90 Minute Endurance (leve)",
     "linhas": [
-     "45–58' a 120–135 W (intensidade ~90%)",
+     "90' com intensidade ~90% (~120–140 W)",
      "Cadência 90+",
      "Com ventilador",
-     "VFC da noite < 60: troque pelo Base Miles #2 (45') ou descanse"
+     "VFC da noite < 60: corte para 60'"
     ],
     "objetivo": "Z2 leve para não ficar sem bike, sem impacto.",
     "atencao": "Sem corrida hoje. FC passou de 125 com potência baixa: encerre."
@@ -336,15 +321,14 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo leve 12–14 km",
+    "treino": "Corrida leve 8–10 km",
     "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
     "bike": null,
-    "titulo": "Longo leve · 12–14 km",
+    "titulo": "Corrida leve · 8–10 km",
     "linhas": [
-     "12–14 km em conversa",
+     "8–10 km em conversa",
      "FC até 145",
-     "Sem progressão",
-     "Gel aos 40' e água"
+     "Sem progressão"
     ],
     "objetivo": "Manter o longão sem cavar mais cansaço.",
     "atencao": "Saia às 6h. Amanhã tem prova no mar."
