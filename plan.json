@@ -1,5 +1,5 @@
 {
- "version": "2026-12-08",
+ "version": "2026-12-12",
  "start": "2026-11-30",
  "weeks": 26,
  "ftp": 208,
@@ -45,7 +45,8 @@
   "2026-12-12": "Longo leve hoje: amanhã é a prova no mar.",
   "2026-12-08": "Semana de recuperação: VFC 44 ms e FC de repouso 47 em 08/12. Volta ao normal com VFC ≥ 68 e FC repouso ≤ 43 por 2 manhãs seguidas.",
   "2026-12-13": "Rei e Rainha do Mar: alvo sub 28'.",
-  "2026-12-23": "Natal dos Meninos: 21,1 km + 5 km, tudo leve. Amanhã bike leve."
+  "2026-12-23": "Natal dos Meninos: 21,1 km + 5 km, tudo leve. Amanhã bike leve.",
+  "2026-12-14": "Semana de volta à carga normal; longão encurtado por causa dos 26 km de quarta (23/12)."
  },
  "days": {
   "2026-11-30": [
@@ -384,23 +385,23 @@
      "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
     ],
     "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "atencao": "Primeira musculação depois de uma semana sem: RIR 2–3 de verdade no agachamento e no RDL. Terça tem corrida e quinta tem qualidade."
    }
   ],
   "2026-12-15": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 12 km (Runna)",
-    "detalhe": "Z2 · FC até 145",
+    "treino": "Corrida leve 11 km",
+    "detalhe": "6:00–6:30/km · FC até 150",
     "bike": null,
-    "titulo": "Corrida leve · 12 km",
+    "titulo": "Corrida leve · 11 km",
     "linhas": [
-     "12 km em Z2",
-     "FC até 145"
+     "11 km a 6:00–6:30/km",
+     "FC até 150"
     ],
-    "objetivo": "Volume aeróbico sem cansar.",
-    "atencao": "Leve de verdade: conversa fácil o tempo todo. Se a FC passar de 145, desacelere."
+    "objetivo": "Volume aeróbico, voltando à carga normal.",
+    "atencao": "Leve de verdade: conversa fácil o tempo todo. Se a FC passar de 150, desacelere."
    },
    {
     "turno": "Noite",
@@ -423,15 +424,15 @@
    {
     "turno": "Manhã",
     "mod": "Natação",
-    "treino": "Natação · Mar aberto",
-    "detalhe": "Com o professor · Volume: 1,5–2,5 km contínuos",
+    "treino": "Natação · Mar aberto (solto)",
+    "detalhe": "1,5–2 km soltos, foco em técnica",
     "bike": null,
-    "titulo": "Natação · Mar aberto",
+    "titulo": "Natação · Mar aberto (solto)",
     "linhas": [
-     "Com o professor",
-     "Volume: 1,5–2,5 km contínuos"
+     "1,5–2 km soltos",
+     "Foco em técnica"
     ],
-    "objetivo": "Resistência no mar aberto.",
+    "objetivo": "Soltar depois da prova de domingo e manter o volume no mar.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
    },
    {
@@ -456,31 +457,32 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Qualidade 12 km · 3-2-1 treino de ritmo (Runna)",
-    "detalhe": "Conforme Runna",
+    "treino": "Qualidade ~11 km · 6×1 km",
+    "detalhe": "2 km aquecimento · 6×1 km a 4:45–4:50 com 90\" de trote · 2 km desaquecimento",
     "bike": null,
-    "titulo": "Qualidade · 12 km",
+    "titulo": "Qualidade · ~11 km",
     "linhas": [
-     "Estrutura: 3-2-1 treino de ritmo",
-     "12 km no total",
-     "Ritmos dos tiros: os do Runna"
+     "2 km de aquecimento",
+     "6 × 1 km a 4:45–4:50/km",
+     "90\" de trote entre os tiros",
+     "2 km de desaquecimento"
     ],
-    "objetivo": "Ritmo/limiar: sustentar o ritmo forte.",
-    "atencao": "Aqueça 10–15 min. Ritmo dos blocos igual do primeiro ao último."
+    "objetivo": "Limiar: ritmo forte e constante.",
+    "atencao": "Ritmo igual do primeiro ao último tiro. Não é o treino do Runna desta quinta."
    },
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "Base Miles #2",
+    "treino": "Endurance #7",
     "detalhe": "",
-    "bike": "Base Miles #2",
-    "titulo": "Base Miles #2",
+    "bike": "Endurance #7",
+    "titulo": "Endurance #7",
     "linhas": [
-     "Blocos de 5–10' a [62-71]",
+     "~58' estável a [63-73]",
      "Sem picos",
-     "Cadência 85–95"
+     "Cadência 90+"
     ],
-    "objetivo": "Base aeróbica sem gerar cansaço.",
+    "objetivo": "Z2 de uma hora sem gerar cansaço.",
     "atencao": "Se a FC passar de 125, baixe a carga."
    }
   ],
@@ -489,14 +491,14 @@
     "turno": "Manhã",
     "mod": "Natação",
     "treino": "Natação · Mar aberto",
-    "detalhe": "Com o professor · Técnica: educativos, cadência, respiração bilateral",
+    "detalhe": "Com o professor · 1,8–2 km",
     "bike": null,
     "titulo": "Natação · Mar aberto",
     "linhas": [
      "Com o professor",
-     "Técnica: educativos, cadência, respiração bilateral"
+     "1,8–2 km"
     ],
-    "objetivo": "Técnica: braçada, cadência e respiração.",
+    "objetivo": "Técnica e volume no mar.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
    },
    {
@@ -522,12 +524,11 @@
     "turno": "Manhã",
     "mod": "Natação",
     "treino": "Natação · Mar aberto",
-    "detalhe": "Opcional, com o professor, antes do pedal · 1,5–2 km; se nadar, encurte o pedal em 15'",
+    "detalhe": "Opcional, antes do pedal",
     "bike": null,
     "titulo": "Natação · Mar aberto (opcional)",
     "linhas": [
-     "Opcional, com o professor, antes do pedal",
-     "1,5–2 km; se nadar, encurte o pedal em 15'"
+     "Opcional, antes do pedal"
     ],
     "objetivo": "Volume extra de natação, se der.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
@@ -535,35 +536,34 @@
    {
     "turno": "Manhã",
     "mod": "Bike",
-    "treino": "Endurance #7",
+    "treino": "90 Minute Endurance",
     "detalhe": "",
-    "bike": "Endurance #7",
-    "titulo": "Endurance #7",
+    "bike": "90 Minute Endurance",
+    "titulo": "90 Minute Endurance",
     "linhas": [
-     "~58' estável a [63-73]",
+     "90' em blocos estáveis a [60-75]",
      "Sem picos",
      "Cadência 90+"
     ],
-    "objetivo": "Z2: adaptar a perna à pedalada contínua.",
-    "atencao": "É leve: tem que terminar com a sensação de que dava mais."
+    "objetivo": "Pedal longo de sábado em Z2.",
+    "atencao": "60 g de carboidrato e 750 ml por hora; ventilador forte."
    }
   ],
   "2026-12-20": [
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longo em bloco 17 km (Runna)",
-    "detalhe": "Conforme Runna · 1º bloco em conversa (FC até 145) · sair às 6h · gel a cada 40 min",
+    "treino": "Longão 14 km",
+    "detalhe": "6:00–6:20/km · FC até 150",
     "bike": null,
-    "titulo": "Longo em bloco · 17 km",
+    "titulo": "Longão · 14 km",
     "linhas": [
-     "1º bloco em conversa (FC até 145)",
-     "Blocos nos ritmos do Runna",
-     "FC passou de 168: segure o ritmo",
-     "Gel a cada 40 min e água"
+     "14 km a 6:00–6:20/km",
+     "FC até 150",
+     "Sem blocos fortes"
     ],
-    "objetivo": "Resistência com trechos fortes.",
-    "atencao": "Saia às 6h. Lembre do longão de 29/11: o começo controlado é o que salva o final."
+    "objetivo": "Manter o longão curto para chegar inteiro nos 26 km de quarta (23/12).",
+    "atencao": "Saia às 6h. Não é o longo do Runna desta semana. Gel a cada 40 min e água."
    }
   ],
   "2026-12-21": [
