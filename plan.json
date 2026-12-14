@@ -1,12 +1,12 @@
 {
- "version": "2026-12-12",
+ "version": "2026-12-14",
  "start": "2026-11-30",
  "weeks": 26,
  "ftp": 208,
  "race": {
-  "name": "Meia da Maratona do Rio",
-  "date": "2027-05-30",
-  "goal": "sub 1h50 (~5:12/km)"
+  "name": "Meia (fim do bloco de base)",
+  "date": "2027-03-21",
+  "goal": "1h55"
  },
  "phases": {
   "1": "Base",
@@ -47,7 +47,8 @@
   "2026-12-13": "Rei e Rainha do Mar: alvo sub 28'.",
   "2026-12-23": "Natal dos Meninos: 21,1 km + 5 km, tudo leve. Amanhã bike leve.",
   "2026-12-14": "Semana de volta à carga normal. Longão no sábado (19) e bike na rua no domingo (20), já em Jacareí.",
-  "2026-12-18": "Viagem para Jacareí: sem mar e sem rolo até 27/12."
+  "2026-12-18": "Viagem para Jacareí: sem mar e sem rolo até 27/12.",
+  "2026-12-28": "Começa o bloco de 12 semanas (base). O plano a partir daqui será refeito com o Runna (longão no sábado)."
  },
  "days": {
   "2026-11-30": [
@@ -59,14 +60,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 2 × 5–6 · RIR 2–3",
-     "RDL com Barra — 2 × 6–8 · RIR 2–3",
-     "Leg Press — 2 × 10–12 · RIR 2",
-     "Mesa Flexora — 2 × 10–12 · RIR 2",
-     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
+     "Back Squat — 2 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 1 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Afundo Reverso no Smith — 1 × 6–8 cada perna · RIR 2–3 · perna fraca primeiro",
+     "Cadeira Flexora — 1 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 2 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 1 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Semana leve: uma série a menos. Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      2,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      1,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Afundo Reverso no Smith",
+      1,
+      "6–8 cada perna",
+      "RIR 2–3 · perna fraca primeiro",
+      "afundo-reverso-smith"
+     ],
+     [
+      "Cadeira Flexora",
+      1,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      2,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      1,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2026-12-01": [
@@ -131,7 +177,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2026-12-03": [
@@ -181,23 +264,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2026-12-05": [
@@ -258,14 +324,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 2 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      2,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2026-12-08": [
@@ -380,13 +491,58 @@
     "titulo": "Legs",
     "linhas": [
      "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3",
+     "Leg Press 45° — 2 × 10–12 · RIR 2–3",
      "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Cadeira Extensora — 2 × 12–15 · RIR 1–2",
+     "Panturrilha no leg press — 3 × 10–12 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "Primeira musculação depois de uma semana sem: RIR 2–3 de verdade no agachamento e no RDL. Terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Hoje foi o treino original. A partir de 21/12, o Legs novo (afundo ou leg press alternando, cadeira flexora, sóleo).",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      2,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Mesa Flexora",
+      3,
+      "10–12",
+      "RIR 2",
+      "mesa-flexora"
+     ],
+     [
+      "Cadeira Extensora",
+      2,
+      "12–15",
+      "RIR 1–2",
+      "cadeira-ext"
+     ],
+     [
+      "Panturrilha no leg press",
+      3,
+      "10–12",
+      "RIR 1–2",
+      "panturrilha-pe"
+     ]
+    ]
    }
   ],
   "2026-12-15": [
@@ -451,7 +607,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2026-12-17": [
@@ -501,23 +694,6 @@
     ],
     "objetivo": "Técnica e volume no mar.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2026-12-19": [
@@ -563,14 +739,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 2 × 5–6 · RIR 2–3",
-     "RDL com Barra — 2 × 6–8 · RIR 2–3",
-     "Leg Press — 2 × 10–12 · RIR 2",
-     "Mesa Flexora — 2 × 10–12 · RIR 2",
-     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
+     "Back Squat — 2 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 1 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 1 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 1 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 2 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 1 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Semana leve: uma série a menos. Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      2,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      1,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      1,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      1,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      2,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      1,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2026-12-22": [],
@@ -607,23 +828,6 @@
     ],
     "objetivo": "Volume aeróbico, dois dias depois da prova.",
     "atencao": "Leve de verdade. Se as pernas ainda estiverem pesadas, corte para 8–10 km."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 3 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 3 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 2 × 12–15 · última à falha",
-     "Remada Curvada Barra — 2 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2026-12-27": [
@@ -652,14 +856,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Afundo Reverso no Smith — 2 × 6–8 cada perna · RIR 2–3 · perna fraca primeiro",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Afundo Reverso no Smith",
+      2,
+      "6–8 cada perna",
+      "RIR 2–3 · perna fraca primeiro",
+      "afundo-reverso-smith"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2026-12-29": [
@@ -724,7 +973,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2026-12-31": [
@@ -773,23 +1059,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-01-02": [
@@ -848,14 +1117,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 2 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      2,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-01-05": [
@@ -919,7 +1233,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-01-07": [
@@ -967,23 +1318,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-01-09": [
@@ -1030,14 +1364,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Afundo Reverso no Smith — 2 × 6–8 cada perna · RIR 2–3 · perna fraca primeiro",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Afundo Reverso no Smith",
+      2,
+      "6–8 cada perna",
+      "RIR 2–3 · perna fraca primeiro",
+      "afundo-reverso-smith"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-01-12": [
@@ -1102,7 +1481,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-01-14": [
@@ -1150,23 +1566,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-01-16": [
@@ -1226,14 +1625,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 2 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      2,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-01-19": [
@@ -1298,7 +1742,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-01-21": [
@@ -1346,23 +1827,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-01-23": [
@@ -1423,14 +1887,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 2 × 5–6 · RIR 2–3",
-     "RDL com Barra — 2 × 6–8 · RIR 2–3",
-     "Leg Press — 2 × 10–12 · RIR 2",
-     "Mesa Flexora — 2 × 10–12 · RIR 2",
-     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
+     "Back Squat — 2 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 1 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Afundo Reverso no Smith — 1 × 6–8 cada perna · RIR 2–3 · perna fraca primeiro",
+     "Cadeira Flexora — 1 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 2 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 1 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Semana leve: uma série a menos. Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      2,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      1,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Afundo Reverso no Smith",
+      1,
+      "6–8 cada perna",
+      "RIR 2–3 · perna fraca primeiro",
+      "afundo-reverso-smith"
+     ],
+     [
+      "Cadeira Flexora",
+      1,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      2,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      1,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-01-26": [
@@ -1494,7 +2003,44 @@
      "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-01-28": [
@@ -1542,23 +2088,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 3 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 3 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 2 × 12–15 · última à falha",
-     "Remada Curvada Barra — 2 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-01-30": [
@@ -1617,14 +2146,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 2 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      2,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-02-02": [
@@ -1688,7 +2262,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-02-04": [
@@ -1736,23 +2347,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-02-06": [
@@ -1799,14 +2393,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Afundo Reverso no Smith — 2 × 6–8 cada perna · RIR 2–3 · perna fraca primeiro",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Afundo Reverso no Smith",
+      2,
+      "6–8 cada perna",
+      "RIR 2–3 · perna fraca primeiro",
+      "afundo-reverso-smith"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-02-09": [
@@ -1871,7 +2510,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-02-11": [
@@ -1919,23 +2595,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-02-13": [
@@ -1996,14 +2655,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 2 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      2,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-02-16": [
@@ -2066,7 +2770,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-02-18": [
@@ -2114,23 +2855,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-02-20": [
@@ -2192,14 +2916,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 2 × 5–6 · RIR 2–3",
-     "RDL com Barra — 2 × 6–8 · RIR 2–3",
-     "Leg Press — 2 × 10–12 · RIR 2",
-     "Mesa Flexora — 2 × 10–12 · RIR 2",
-     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
+     "Back Squat — 2 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 1 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Afundo Reverso no Smith — 1 × 6–8 cada perna · RIR 2–3 · perna fraca primeiro",
+     "Cadeira Flexora — 1 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 2 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 1 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Semana leve: uma série a menos. Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      2,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      1,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Afundo Reverso no Smith",
+      1,
+      "6–8 cada perna",
+      "RIR 2–3 · perna fraca primeiro",
+      "afundo-reverso-smith"
+     ],
+     [
+      "Cadeira Flexora",
+      1,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      2,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      1,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-02-23": [
@@ -2263,7 +3032,44 @@
      "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-02-25": [
@@ -2311,23 +3117,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 3 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 3 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 2 × 12–15 · última à falha",
-     "Remada Curvada Barra — 2 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-02-27": [
@@ -2386,14 +3175,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 2 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      2,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-03-02": [
@@ -2457,7 +3291,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-03-04": [
@@ -2505,23 +3376,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-03-06": [
@@ -2568,14 +3422,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Afundo Reverso no Smith — 2 × 6–8 cada perna · RIR 2–3 · perna fraca primeiro",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Afundo Reverso no Smith",
+      2,
+      "6–8 cada perna",
+      "RIR 2–3 · perna fraca primeiro",
+      "afundo-reverso-smith"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-03-09": [
@@ -2640,7 +3539,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-03-11": [
@@ -2688,23 +3624,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-03-13": [
@@ -2765,14 +3684,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 2 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      2,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-03-16": [
@@ -2835,7 +3799,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-03-18": [
@@ -2883,23 +3884,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-03-20": [
@@ -2959,14 +3943,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 2 × 5–6 · RIR 2–3",
-     "RDL com Barra — 2 × 6–8 · RIR 2–3",
-     "Leg Press — 2 × 10–12 · RIR 2",
-     "Mesa Flexora — 2 × 10–12 · RIR 2",
-     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
+     "Back Squat — 2 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 1 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Afundo Reverso no Smith — 1 × 6–8 cada perna · RIR 2–3 · perna fraca primeiro",
+     "Cadeira Flexora — 1 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 2 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 1 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Semana leve: uma série a menos. Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      2,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      1,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Afundo Reverso no Smith",
+      1,
+      "6–8 cada perna",
+      "RIR 2–3 · perna fraca primeiro",
+      "afundo-reverso-smith"
+     ],
+     [
+      "Cadeira Flexora",
+      1,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      2,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      1,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-03-23": [
@@ -3030,7 +4059,44 @@
      "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-03-25": [
@@ -3078,23 +4144,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 3 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 3 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 2 × 12–15 · última à falha",
-     "Remada Curvada Barra — 2 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-03-27": [
@@ -3153,14 +4202,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 2 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      2,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-03-30": [
@@ -3224,7 +4318,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-04-01": [
@@ -3272,23 +4403,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-04-03": [
@@ -3335,14 +4449,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Afundo Reverso no Smith — 2 × 6–8 cada perna · RIR 2–3 · perna fraca primeiro",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Afundo Reverso no Smith",
+      2,
+      "6–8 cada perna",
+      "RIR 2–3 · perna fraca primeiro",
+      "afundo-reverso-smith"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-04-06": [
@@ -3406,7 +4565,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-04-08": [
@@ -3454,23 +4650,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-04-10": [
@@ -3516,14 +4695,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 2 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      2,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-04-13": [
@@ -3587,7 +4811,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-04-15": [
@@ -3635,23 +4896,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-04-17": [
@@ -3698,14 +4942,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 2 × 5–6 · RIR 2–3",
-     "RDL com Barra — 2 × 6–8 · RIR 2–3",
-     "Leg Press — 2 × 10–12 · RIR 2",
-     "Mesa Flexora — 2 × 10–12 · RIR 2",
-     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
+     "Back Squat — 2 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 1 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Afundo Reverso no Smith — 1 × 6–8 cada perna · RIR 2–3 · perna fraca primeiro",
+     "Cadeira Flexora — 1 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 2 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 1 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "Semana leve: uma série a menos. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Semana leve: uma série a menos. Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      2,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      1,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Afundo Reverso no Smith",
+      1,
+      "6–8 cada perna",
+      "RIR 2–3 · perna fraca primeiro",
+      "afundo-reverso-smith"
+     ],
+     [
+      "Cadeira Flexora",
+      1,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      2,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      1,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-04-20": [
@@ -3769,7 +5058,44 @@
      "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "Semana leve: uma série a menos. RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-04-22": [
@@ -3817,23 +5143,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "ALÍVIO: −1 série · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 3 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 3 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 2 × 12–15 · última à falha",
-     "Remada Curvada Barra — 2 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "Semana leve: uma série a menos. RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-04-24": [
@@ -3892,14 +5201,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 2 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      2,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-04-27": [
@@ -3964,7 +5318,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-04-29": [
@@ -4012,23 +5403,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-05-01": [
@@ -4075,14 +5449,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Afundo Reverso no Smith — 2 × 6–8 cada perna · RIR 2–3 · perna fraca primeiro",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Afundo Reverso no Smith",
+      2,
+      "6–8 cada perna",
+      "RIR 2–3 · perna fraca primeiro",
+      "afundo-reverso-smith"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-05-04": [
@@ -4147,7 +5566,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-05-06": [
@@ -4195,23 +5651,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-05-08": [
@@ -4258,14 +5697,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 3 × 5–6 · RIR 2–3",
-     "RDL com Barra — 3 × 6–8 · RIR 2–3",
-     "Leg Press — 3 × 10–12 · RIR 2",
-     "Mesa Flexora — 3 × 10–12 · RIR 2",
-     "Cadeira Extensora — 2 × 12–15 · RIR 1–2"
+     "Back Squat — 3 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 2 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 2 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 2 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 3 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 2 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      3,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      2,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      2,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      2,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      3,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      2,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-05-11": [
@@ -4330,7 +5814,44 @@
      "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-05-13": [
@@ -4378,23 +5899,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 4 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 4 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 3 × 12–15 · última à falha",
-     "Remada Curvada Barra — 3 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-05-15": [
@@ -4455,14 +5959,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 2 × 5–6 · RIR 2–3",
-     "RDL com Barra — 2 × 6–8 · RIR 2–3",
-     "Leg Press — 2 × 10–12 · RIR 2",
-     "Mesa Flexora — 2 × 10–12 · RIR 2",
-     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
+     "Back Squat — 2 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 1 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Afundo Reverso no Smith — 1 × 6–8 cada perna · RIR 2–3 · perna fraca primeiro",
+     "Cadeira Flexora — 1 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 2 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 1 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "Polimento: metade das séries, RIR 3. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Polimento: metade das séries, RIR 3. Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      2,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      1,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Afundo Reverso no Smith",
+      1,
+      "6–8 cada perna",
+      "RIR 2–3 · perna fraca primeiro",
+      "afundo-reverso-smith"
+     ],
+     [
+      "Cadeira Flexora",
+      1,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      2,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      1,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-05-18": [
@@ -4526,7 +6075,44 @@
      "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "Polimento: metade das séries, RIR 3. RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "Polimento: metade das séries, RIR 3. RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-05-20": [
@@ -4574,23 +6160,6 @@
     ],
     "objetivo": "Técnica: braçada, cadência e respiração.",
     "atencao": "Respiração bilateral e olhar à frente a cada 6–8 braçadas. Cadência: meta de 34–38 por minuto."
-   },
-   {
-    "turno": "Noite",
-    "mod": "Musculação",
-    "treino": "Upper B",
-    "detalhe": "POLIMENTO: metade das séries · Supino Inclinado Halteres 4×8–10 · Puxada Aberta 4×8–10 · Crucifixo Cabo 3×12–15 · Remada Curvada Barra 3×10–12 · Elevação Lateral Cabo 3×12–15",
-    "bike": null,
-    "titulo": "Upper B",
-    "linhas": [
-     "Supino Inclinado Halteres — 2 × 8–10 · RIR 1–2",
-     "Puxada Aberta — 2 × 8–10 · RIR 1–2",
-     "Crucifixo Cabo — 2 × 12–15 · última à falha",
-     "Remada Curvada Barra — 2 × 10–12 · RIR 1–2",
-     "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
-    ],
-    "objetivo": "Volume de upper: peito, costas e ombro.",
-    "atencao": "Polimento: metade das séries, RIR 3. RIR 1–2; crucifixo e elevação lateral: última série à falha."
    }
   ],
   "2027-05-22": [
@@ -4635,14 +6204,59 @@
     "bike": null,
     "titulo": "Legs",
     "linhas": [
-     "Back Squat — 2 × 5–6 · RIR 2–3",
-     "RDL com Barra — 2 × 6–8 · RIR 2–3",
-     "Leg Press — 2 × 10–12 · RIR 2",
-     "Mesa Flexora — 2 × 10–12 · RIR 2",
-     "Cadeira Extensora — 1 × 12–15 · RIR 1–2"
+     "Back Squat — 2 × 5–6 · RIR 2–3 · sobe rápido",
+     "RDL com Barra (explosivo) — 1 × 6–8 · RIR 3 · desce controlado, sobe rápido",
+     "Leg Press 45° — 1 × 10–12 · RIR 2–3",
+     "Cadeira Flexora — 1 × 10–12 · RIR 2",
+     "Panturrilha em pé (ou no leg press) — 2 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "Sóleo sentado — 1 × 15 · RIR 1–2"
     ],
-    "objetivo": "Força de perna sem roubar a corrida.",
-    "atencao": "Polimento: metade das séries, RIR 3. RIR 2–3 de verdade no agachamento e no RDL: terça tem corrida e quinta tem qualidade."
+    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
+    "atencao": "Polimento: metade das séries, RIR 3. Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
+    "ex": [
+     [
+      "Back Squat",
+      2,
+      "5–6",
+      "RIR 2–3 · sobe rápido",
+      "back-squat"
+     ],
+     [
+      "RDL com Barra (explosivo)",
+      1,
+      "6–8",
+      "RIR 3 · desce controlado, sobe rápido",
+      "rdl-barra"
+     ],
+     [
+      "Leg Press 45°",
+      1,
+      "10–12",
+      "RIR 2–3",
+      "leg-press"
+     ],
+     [
+      "Cadeira Flexora",
+      1,
+      "10–12",
+      "RIR 2",
+      "cadeira-flexora"
+     ],
+     [
+      "Panturrilha em pé (ou no leg press)",
+      2,
+      "10–12",
+      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+      "panturrilha-pe"
+     ],
+     [
+      "Sóleo sentado",
+      1,
+      "15",
+      "RIR 1–2",
+      "soleo-sentado"
+     ]
+    ]
    }
   ],
   "2027-05-25": [
@@ -4692,7 +6306,44 @@
      "Elevação Lateral Cabo — 2 × 12–15 · última à falha"
     ],
     "objetivo": "Força de upper: supino e puxadas pesados.",
-    "atencao": "Polimento: metade das séries, RIR 3. RIR 1–2; só a última série da elevação lateral vai à falha."
+    "atencao": "Polimento: metade das séries, RIR 3. RIR 1–2; só a última série da elevação lateral vai à falha.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2027-05-27": [
@@ -4970,33 +6621,46 @@
      "Back Squat",
      3,
      "5–6",
-     "RIR 2–3"
+     "RIR 2–3 · sobe rápido",
+     "back-squat"
     ],
     [
-     "RDL com Barra",
-     3,
-     "6–8",
-     "RIR 2–3"
-    ],
-    [
-     "Leg Press",
-     3,
-     "10–12",
-     "RIR 2"
-    ],
-    [
-     "Mesa Flexora",
-     3,
-     "10–12",
-     "RIR 2"
-    ],
-    [
-     "Cadeira Extensora",
+     "RDL com Barra (explosivo)",
      2,
-     "12–15",
-     "RIR 1–2"
+     "6–8",
+     "RIR 3 · desce controlado, sobe rápido",
+     "rdl-barra"
+    ],
+    [
+     "Afundo Reverso no Smith",
+     2,
+     "6–8 cada perna",
+     "RIR 2–3 · perna fraca primeiro",
+     "afundo-reverso-smith"
+    ],
+    [
+     "Cadeira Flexora",
+     2,
+     "10–12",
+     "RIR 2",
+     "cadeira-flexora"
+    ],
+    [
+     "Panturrilha em pé (ou no leg press)",
+     3,
+     "10–12",
+     "RIR 1–2 · calcanhar embaixo, pausa 1\"",
+     "panturrilha-pe"
+    ],
+    [
+     "Sóleo sentado",
+     2,
+     "15",
+     "RIR 1–2",
+     "soleo-sentado"
     ]
-   ]
+   ],
+   "obs": "Afundo reverso e leg press alternam: uma semana cada. Dia pesado: só agachamento, RDL e panturrilha."
   },
   {
    "nome": "Upper A",
@@ -5006,67 +6670,36 @@
      "Supino Inclinado Halteres",
      4,
      "6–8",
-     "RIR 1–2"
+     "RIR 1–2",
+     "supino-inc-halt"
     ],
     [
      "Barra Fixa Pegada Neutra",
      4,
      "máx",
-     "RIR 1–2"
+     "RIR 1–2",
+     "pull-up-neutra"
     ],
     [
      "Remada Curvada Barra",
      4,
      "6–8",
-     "RIR 1–2"
+     "RIR 1–2",
+     "remada-curv-barra"
     ],
     [
      "Desenvolvimento Halteres",
      3,
      "8–10",
-     "RIR 1–2"
+     "RIR 1–2",
+     "desenv-halt"
     ],
     [
      "Elevação Lateral Cabo",
      3,
      "12–15",
-     "última à falha"
-    ]
-   ]
-  },
-  {
-   "nome": "Upper B",
-   "quando": "Sexta à noite",
-   "ex": [
-    [
-     "Supino Inclinado Halteres",
-     4,
-     "8–10",
-     "RIR 1–2"
-    ],
-    [
-     "Puxada Aberta",
-     4,
-     "8–10",
-     "RIR 1–2"
-    ],
-    [
-     "Crucifixo Cabo",
-     3,
-     "12–15",
-     "última à falha"
-    ],
-    [
-     "Remada Curvada Barra",
-     3,
-     "10–12",
-     "RIR 1–2"
-    ],
-    [
-     "Elevação Lateral Cabo",
-     3,
-     "12–15",
-     "última à falha"
+     "última à falha",
+     "elev-lat-cabo"
     ]
    ]
   }
@@ -5136,43 +6769,43 @@
   [
    "Ter",
    "Corrida leve",
-   "Sweet spot (rolo)"
+   "Bike de qualidade (rolo)"
   ],
   [
    "Qua",
-   "Natação · Mar aberto",
+   "Natação",
    "Upper A"
   ],
   [
    "Qui",
    "Corrida de qualidade",
-   "Z2 (rolo)"
+   "Bike Z2 (rolo)"
   ],
   [
    "Sex",
-   "Natação · Mar aberto",
-   "Upper B"
+   "Natação",
+   "—"
   ],
   [
    "Sáb",
-   "Natação · Mar aberto (opcional) → pedal longo",
+   "Longão",
    "—"
   ],
   [
    "Dom",
-   "Longão",
+   "Pedal longo",
    "—"
   ]
  ],
  "regras": [
-  "Corridas do Runna: leve na terça, qualidade na quinta, longão no domingo.",
-  "Bike na terça (sweet spot), quinta (Z2) e sábado (longo), nunca em dias seguidos.",
+  "Corridas: leve na terça, qualidade na quinta, longão no sábado.",
+  "Bike: qualidade na terça, Z2 na quinta, pedal longo no domingo. Nunca rolo em dias seguidos.",
+  "Musculação 2x: Legs na segunda e Upper A na quarta. Registre as cargas no app.",
   "Corrida e natação nunca no mesmo dia. Mar cancelado não precisa ser compensado.",
   "Longão: primeiro bloco em conversa (FC até 145), sair às 6h, gel a cada 40 min.",
   "Na bike, treine por watts. Na rua sem medidor: Z2 = FC 105–125.",
   "Treinos do MyWhoosh com tiros acima do limiar: só até fevereiro.",
-  "Musculação por sensação: sobrou mais do que o RIR pedido, sobe a carga na próxima.",
-  "Perna pesada no sábado: a bike sai, nunca o longão."
+  "Musculação: sobrou mais do que o RIR pedido, sobe a carga na próxima."
  ],
  "marcos": [
   {

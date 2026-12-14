@@ -357,6 +357,38 @@
   .day-block.sel .day-head { color: var(--orange); }
   #sel-title { text-transform: none; }
   #sel-head #sel-title::first-letter { text-transform: uppercase; }
+
+  /* ===== v4: diário de cargas ===== */
+  .ex-log { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:7px 0; border-top:1px solid var(--border); }
+  .ex-log:first-child { border-top:none; }
+  .ex-log-name { font-size:13px; color:var(--white); font-weight:600; }
+  .ex-log-dose { font-family:'Space Mono',monospace; font-size:10px; color:var(--muted); margin-top:2px; }
+  .ex-log-last { font-family:'Space Mono',monospace; font-size:10px; color:var(--accent); margin-top:3px; }
+  .ex-log-last.none { color:var(--muted); }
+  .btn-log { flex-shrink:0; background:var(--accent-dim); color:var(--accent); border:1px solid rgba(200,241,53,0.3); border-radius:8px; padding:8px 10px; font-family:'Space Mono',monospace; font-size:10px; font-weight:700; cursor:pointer; touch-action:manipulation; }
+  .log-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.85); z-index:220; align-items:flex-end; justify-content:center; }
+  .log-sheet { background:#1a1a1a; border:1px solid var(--border); border-radius:16px 16px 0 0; padding:20px 16px calc(28px + env(safe-area-inset-bottom)); width:100%; max-width:480px; }
+  .log-title { font-size:16px; font-weight:700; color:var(--white); }
+  .log-sub { font-family:'Space Mono',monospace; font-size:10px; color:var(--muted); margin:4px 0 14px; }
+  .log-row { display:flex; gap:10px; margin-bottom:12px; }
+  .log-field { flex:1; }
+  .log-field label { display:block; font-family:'Space Mono',monospace; font-size:9px; color:var(--muted); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:5px; }
+  .log-field input { width:100%; background:var(--black); border:1px solid var(--border); border-radius:10px; color:var(--white); font-family:'Space Mono',monospace; font-size:22px; padding:12px; text-align:center; }
+  .log-sets { font-family:'Space Mono',monospace; font-size:11px; color:var(--text); margin-bottom:14px; min-height:16px; }
+  .log-btns { display:flex; gap:8px; }
+  .log-btns button { flex:1; border-radius:10px; padding:13px; font-family:'Space Mono',monospace; font-size:12px; font-weight:700; cursor:pointer; border:1px solid var(--border); background:none; color:var(--muted); touch-action:manipulation; }
+  .log-btns button.primary { background:var(--accent); color:var(--black); border-color:var(--accent); }
+  .login-box { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px; margin:0 16px 12px; }
+  .login-box input { width:100%; background:var(--black); border:1px solid var(--border); border-radius:8px; color:var(--white); padding:10px; margin-bottom:8px; font-size:14px; }
+  .login-box button { width:100%; background:var(--accent); color:var(--black); border:none; border-radius:8px; padding:11px; font-family:'Space Mono',monospace; font-weight:700; cursor:pointer; }
+  .login-err { color:#ff6b6b; font-size:11px; margin-top:6px; }
+  .sync-line { font-family:'Space Mono',monospace; font-size:9px; color:var(--muted); padding:0 16px 10px; letter-spacing:0.06em; }
+  .hist-card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 14px; margin:0 16px 8px; }
+  .hist-name { font-size:13px; font-weight:700; color:var(--white); margin-bottom:6px; }
+  .hist-row { display:flex; align-items:center; gap:14px; }
+  .hist-lbl { font-family:'Space Mono',monospace; font-size:8px; color:var(--muted); text-transform:uppercase; letter-spacing:0.1em; }
+  .hist-val { font-family:'Space Mono',monospace; font-size:13px; color:var(--white); font-weight:700; }
+  .hist-date { font-family:'Space Mono',monospace; font-size:9px; color:var(--muted); }
 </style>
 </head>
 <body>
@@ -409,6 +441,16 @@
   <header><span class="tag">Projeto LS · Musculação</span><h1>Carga por <span>sensação</span></h1></header>
   <div class="tabs" id="musc-tabs"></div>
   <div id="musc-panels"></div>
+  <div class="section-title">Diário de cargas</div>
+  <div class="sync-line" id="sync-line">● local</div>
+  <div id="login-box" class="login-box" style="display:none">
+    <div style="font-size:12px;color:var(--muted);margin-bottom:10px;">Entre para sincronizar as cargas entre iPhone e iPad.</div>
+    <input id="login-email" type="email" placeholder="email" autocomplete="username">
+    <input id="login-senha" type="password" placeholder="senha" autocomplete="current-password">
+    <button onclick="fazerLogin()">ENTRAR</button>
+    <div class="login-err" id="login-erro"></div>
+  </div>
+  <div id="hist-list"></div>
   <div class="section-title">Zonas de corrida</div>
   <div class="zones" id="run-zones"></div>
   <div class="section-title">Regras</div>
@@ -430,6 +472,19 @@
 <!-- DETALHE ATIVIDADE -->
 <div id="detail-overlay" class="detail-overlay" onclick="if(event.target===this)closeDetail()">
   <div class="detail-sheet"><div class="detail-handle"></div><div id="detail-content"></div></div>
+</div>
+
+<div id="log-overlay" class="log-overlay" onclick="if(event.target===this)closeLog()">
+  <div class="log-sheet">
+    <div class="log-title" id="log-title"></div>
+    <div class="log-sub" id="log-sub"></div>
+    <div class="log-row">
+      <div class="log-field"><label>Carga (kg)</label><input id="log-peso" type="number" inputmode="decimal" step="0.5"></div>
+      <div class="log-field"><label>Reps</label><input id="log-reps" type="number" inputmode="numeric"></div>
+    </div>
+    <div class="log-sets" id="log-sets"></div>
+    <div class="log-btns"><button onclick="closeLog()">FECHAR</button><button class="primary" onclick="saveSet()">SALVAR SÉRIE</button></div>
+  </div>
 </div>
 
 <div class="bottom-nav">
@@ -500,7 +555,13 @@
 
   function sessHTML(s, dateIso) {
     const done = isDone(dateIso, s.mod);
-    const lines = (s.linhas || []).map(l => `<div class="sess-line">${fmtLine(l)}</div>`).join('');
+    let lines = (s.linhas || []).map(l => `<div class="sess-line">${fmtLine(l)}</div>`).join('');
+    if (s.mod === 'Musculação' && s.ex && s.ex.length) {
+      lines = s.ex.map(e => `<div class="ex-log"><div style="min-width:0"><div class="ex-log-name">${esc(e[0])}</div>
+        <div class="ex-log-dose">${e[1]} × ${esc(e[2])} · ${esc(e[3])}</div>
+        <div class="ex-log-last none" data-last="${esc(e[4])}">—</div></div>
+        <button class="btn-log" onclick="openLog('${esc(e[4])}','${esc(e[0]).replace(/'/g, "")}','${dateIso}')">+ carga</button></div>`).join('');
+    }
     return `<div class="sess ${esc(s.mod)}">
       <div class="sess-top"><span class="sess-meta">${esc(s.turno)} · ${esc(s.mod)}</span>${done ? '<span class="sess-done">✅ feito</span>' : ''}</div>
       <div class="sess-name">${esc(s.titulo || s.treino)}</div>
@@ -528,6 +589,7 @@
     let html = note ? `<div class="note">${esc(note)}</div>` : '';
     html += list.length ? list.map(s => sessHTML(s, sel)).join('') : `<div class="rest">${isToday ? 'Sem treino hoje.' : 'Sem treino neste dia.'} Descanso.</div>`;
     document.getElementById('today-list').innerHTML = html;
+    window.refreshLogHints && window.refreshLogHints();
   }
 
   function renderGrid() {
@@ -592,6 +654,7 @@
     </div>`).join('');
     document.getElementById('run-zones').innerHTML = PLAN.zonas.corrida.map(([z, fc]) => `<div class="zone-line"><span>${z}</span><span style="color:#ff6b6b">${fc} bpm</span></div>`).join('');
     document.getElementById('rules').innerHTML = PLAN.regras.map(r => `<div class="rule">• ${esc(r)}</div>`).join('');
+    window.renderHist && window.renderHist();
   }
   window.showMusc = function(i, btn) {
     document.querySelectorAll('#musc-panels .panel').forEach(p => p.classList.remove('active'));
@@ -626,6 +689,7 @@
     window.checkStravaDone && window.checkStravaDone();
   }
   window.renderAll = renderAll;
+  window.PLAN_EX = () => { const seen = new Map(); (PLAN.musc || []).forEach(m => m.ex.forEach(e => { if (e[4] && !seen.has(e[4])) seen.set(e[4], e[0]); })); [['leg-press','Leg Press 45°'],['mesa-flexora','Mesa Flexora'],['cadeira-ext','Cadeira Extensora']].forEach(([i,n]) => { if (!seen.has(i)) seen.set(i, n); }); return [...seen.entries()]; };
   window.setDone = function(map) { doneByDate = map; renderAll(); };
   window.addEventListener('DOMContentLoaded', loadPlan);
   document.addEventListener('visibilitychange', () => { if (!document.hidden && PLAN) renderAll(); });
@@ -758,6 +822,150 @@
   processStravaCallback();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
   if (window.PLAN_READY) window.checkStravaDone();
+</script>
+
+<script type="module">
+  // ===== Diário de cargas (Firebase RTDB + localStorage) =====
+  const FIREBASE_CONFIG = {
+    apiKey: "AIzaSyD5VBbVohHHCFD2iguXT0lYbNV9o5tZBJw",
+    authDomain: "ironman-app-d4dfb.firebaseapp.com",
+    databaseURL: "https://ironman-app-d4dfb-default-rtdb.firebaseio.com",
+    projectId: "ironman-app-d4dfb",
+    storageBucket: "ironman-app-d4dfb.firebasestorage.app",
+    messagingSenderId: "568914398906",
+    appId: "1:568914398906:web:08b1ddd84059f6013c7c83"
+  };
+  let db = null, userId = 'local', R = null;
+  const cache = {};
+
+  function setSync(t) { const el = document.getElementById('sync-line'); if (el) el.textContent = '● ' + t; }
+  function getLog() { try { return JSON.parse(localStorage.getItem('ironlog') || '{}'); } catch (e) { return {}; } }
+  function saveLog(log) { localStorage.setItem('ironlog', JSON.stringify(log)); }
+  function mergeEntries(a, b) {
+    const map = new Map();
+    [...(a || []), ...(b || [])].forEach(e => { if (!e || e.peso == null) return; map.set(`${e.date}|${e.peso}|${e.reps}`, e); });
+    return Array.from(map.values()).sort((x, y) => new Date(x.date) - new Date(y.date));
+  }
+  async function getEntries(exId) {
+    if (cache[exId]) return cache[exId];
+    let out = getLog()[exId] || [];
+    if (db && userId !== 'local') {
+      try { const snap = await R.get(R.ref(db, `users/${userId}/exercises/${exId}`)); out = mergeEntries(snap.exists() ? (snap.val().entries || []) : [], out); } catch (e) {}
+    }
+    cache[exId] = out; return out;
+  }
+  async function saveEntry(exId, entry) {
+    const log = getLog(); log[exId] = mergeEntries(log[exId] || [], [entry]); saveLog(log);
+    cache[exId] = mergeEntries(cache[exId] || [], log[exId]);
+    if (db && userId !== 'local') {
+      setSync('sincronizando...');
+      try {
+        const snap = await R.get(R.ref(db, `users/${userId}/exercises/${exId}`));
+        const final = mergeEntries(mergeEntries(snap.exists() ? (snap.val().entries || []) : [], log[exId]), [entry]);
+        await R.set(R.ref(db, `users/${userId}/exercises/${exId}`), { entries: final });
+        log[exId] = final; saveLog(log); cache[exId] = final; setSync('online · sincronizado');
+      } catch (e) { setSync('erro ao sincronizar (salvo no aparelho)'); }
+    }
+  }
+  async function migrate() {
+    const log = getLog();
+    for (const exId of Object.keys(log)) {
+      try {
+        const snap = await R.get(R.ref(db, `users/${userId}/exercises/${exId}`));
+        const final = mergeEntries(snap.exists() ? (snap.val().entries || []) : [], log[exId]);
+        await R.set(R.ref(db, `users/${userId}/exercises/${exId}`), { entries: final });
+        log[exId] = final;
+      } catch (e) {}
+    }
+    saveLog(log);
+  }
+  const fmtD = d => new Date(d).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
+  const dayKey = d => { const x = new Date(d); return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`; };
+  function lastSession(entries) {
+    if (!entries.length) return null;
+    const k = dayKey(entries[entries.length - 1].date);
+    return { date: entries[entries.length - 1].date, sets: entries.filter(e => dayKey(e.date) === k) };
+  }
+  function fmtSets(sets) { return sets.map(e => `${e.peso}×${e.reps}`).join(' · '); }
+
+  window.refreshLogHints = async function () {
+    for (const el of document.querySelectorAll('[data-last]')) {
+      const exId = el.dataset.last; if (!exId) continue;
+      const ls = lastSession(await getEntries(exId));
+      if (ls) { el.textContent = `último (${fmtD(ls.date)}): ${fmtSets(ls.sets)} kg×reps`; el.classList.remove('none'); }
+      else { el.textContent = 'sem registro'; el.classList.add('none'); }
+    }
+  };
+
+  let cur = null;
+  window.openLog = async function (exId, name, dateIso) {
+    cur = { exId, name, dateIso };
+    document.getElementById('log-title').textContent = name;
+    const entries = await getEntries(exId);
+    const ls = lastSession(entries);
+    document.getElementById('log-sub').textContent = ls ? `último (${fmtD(ls.date)}): ${fmtSets(ls.sets)}` : 'primeiro registro';
+    const last = entries[entries.length - 1];
+    document.getElementById('log-peso').value = last ? last.peso : '';
+    document.getElementById('log-reps').value = last ? last.reps : '';
+    showDaySets();
+    document.getElementById('log-overlay').style.display = 'flex';
+  };
+  function showDaySets() {
+    const sets = (cache[cur.exId] || []).filter(e => dayKey(e.date) === cur.dateIso);
+    document.getElementById('log-sets').textContent = sets.length ? `hoje: ${sets.map((e, i) => `S${i+1} ${e.peso}kg×${e.reps}`).join(' · ')}` : '';
+  }
+  window.closeLog = function () { document.getElementById('log-overlay').style.display = 'none'; cur = null; window.refreshLogHints(); window.renderHist && window.renderHist(); };
+  window.saveSet = async function () {
+    const peso = parseFloat(String(document.getElementById('log-peso').value).replace(',', '.'));
+    const reps = parseInt(document.getElementById('log-reps').value);
+    if (!cur || isNaN(peso) || isNaN(reps)) return;
+    const now = new Date(); const [y, m, d] = cur.dateIso.split('-').map(Number);
+    const when = new Date(y, m - 1, d, now.getHours(), now.getMinutes(), now.getSeconds(), now.getMilliseconds());
+    await saveEntry(cur.exId, { date: when.toISOString(), peso, reps });
+    showDaySets();
+  };
+
+  window.renderHist = async function () {
+    const box = document.getElementById('hist-list'); if (!box || !window.PLAN_EX) return;
+    const rows = await Promise.all(window.PLAN_EX().map(async ([id, name]) => ({ id, name, e: await getEntries(id) })));
+    const withData = rows.filter(r => r.e.length);
+    if (!withData.length) { box.innerHTML = '<div class="sync-line">Nenhuma carga registrada ainda. Use “+ carga” no treino do dia.</div>'; return; }
+    box.innerHTML = withData.map(r => {
+      const ls = lastSession(r.e); const max = Math.max(...r.e.map(x => x.peso));
+      const byDay = {}; r.e.forEach(x => { const k = dayKey(x.date); byDay[k] = Math.max(byDay[k] || 0, x.peso); });
+      const pts = Object.values(byDay).slice(-12); const w = 90, hh = 28, mn = Math.min(...pts), rg = (Math.max(...pts) - mn) || 1;
+      const poly = pts.map((v, i) => `${(i / Math.max(pts.length - 1, 1)) * (w - 6) + 3},${hh - 3 - ((v - mn) / rg) * (hh - 6)}`).join(' ');
+      return `<div class="hist-card"><div class="hist-name">${r.name}</div><div class="hist-row">
+        <div style="flex:1"><div class="hist-lbl">Último</div><div class="hist-val">${fmtSets(ls.sets)}</div><div class="hist-date">${fmtD(ls.date)}</div></div>
+        <div><div class="hist-lbl">Máx</div><div class="hist-val" style="color:var(--accent)">${max} kg</div></div>
+        <svg width="${w}" height="${hh}">${pts.length > 1 ? `<polyline points="${poly}" fill="none" stroke="#C8F135" stroke-width="1.5"/>` : ''}</svg></div></div>`;
+    }).join('');
+  };
+
+  async function initFirebase() {
+    try {
+      const { initializeApp } = await import('https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js');
+      const A = await import('https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js');
+      const D = await import('https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js');
+      const app = initializeApp(FIREBASE_CONFIG); const auth = A.getAuth(app);
+      db = D.getDatabase(app); R = { ref: D.ref, get: D.get, set: D.set };
+      try { await A.setPersistence(auth, A.indexedDBLocalPersistence); } catch (e) { try { await A.setPersistence(auth, A.browserLocalPersistence); } catch (e2) {} }
+      A.onAuthStateChanged(auth, async user => {
+        const lb = document.getElementById('login-box');
+        if (user) { userId = user.uid; lb.style.display = 'none'; setSync('online · ' + (user.email || ''));
+          for (const k in cache) delete cache[k]; await migrate(); window.refreshLogHints(); window.renderHist(); }
+        else { userId = 'local'; lb.style.display = 'block'; setSync('local (entre para sincronizar)'); }
+      });
+      window.fazerLogin = async function () {
+        const email = document.getElementById('login-email').value.trim(), senha = document.getElementById('login-senha').value;
+        const err = document.getElementById('login-erro'); err.textContent = '';
+        if (!email || !senha) { err.textContent = 'Preencha email e senha.'; return; }
+        try { await A.signInWithEmailAndPassword(auth, email, senha); }
+        catch (e) { err.textContent = (e.code === 'auth/invalid-credential' || e.code === 'auth/wrong-password') ? 'Email ou senha incorretos.' : 'Erro: ' + (e.message || 'tente novamente'); }
+      };
+    } catch (e) { setSync('local (sem conexão com a nuvem)'); }
+  }
+  initFirebase();
 </script>
 </body>
 </html>
