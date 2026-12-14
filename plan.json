@@ -549,16 +549,18 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Corrida leve 11 km",
-    "detalhe": "6:00–6:30/km · FC até 150",
+    "treino": "Qualidade 3×2 km",
+    "detalhe": "2 km aquecimento · 6×1 km a 4:45–4:50 com 90\" de trote · 2 km desaquecimento",
     "bike": null,
-    "titulo": "Corrida leve · 11 km",
+    "titulo": "Qualidade · 3×2 km (~11 km)",
     "linhas": [
-     "11 km a 6:00–6:30/km",
-     "FC até 150"
+     "2 km leve (FC até 145)",
+     "3×2 km a 5:20–5:25/km, 2' de trote entre eles",
+     "2,5 km leve",
+     "Treino montado no Garmin"
     ],
-    "objetivo": "Volume aeróbico, voltando à carga normal.",
-    "atencao": "Leve de verdade: conversa fácil o tempo todo. Se a FC passar de 150, desacelere."
+    "objetivo": "Ritmo de meia em 1h55, controlado.",
+    "atencao": "Só com VFC ≥ 65 e perna sem dor forte do Legs. Tênis novo: teste no aquecimento."
    },
    {
     "turno": "Noite",
@@ -574,7 +576,7 @@
      "4' a [95]"
     ],
     "objetivo": "Sweet spot com um toque de limiar.",
-    "atencao": "Os tiros de 98% são o ponto duro. Quinta tem corrida de qualidade: não passe do alvo."
+    "atencao": "Dia forte: coma bem entre os treinos. FC disparando nos primeiros 10' ou perna morta: troque pelo Endurance #7."
    }
   ],
   "2026-12-16": [
@@ -651,33 +653,32 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Qualidade ~11 km · 6×1 km",
-    "detalhe": "2 km aquecimento · 6×1 km a 4:45–4:50 com 90\" de trote · 2 km desaquecimento",
+    "treino": "Corrida leve 10 km",
+    "detalhe": "6:00–6:30/km · FC até 150",
     "bike": null,
-    "titulo": "Qualidade · ~11 km",
+    "titulo": "Corrida leve · 10 km",
     "linhas": [
-     "2 km de aquecimento",
-     "6 × 1 km a 4:45–4:50/km",
-     "90\" de trote entre os tiros",
-     "2 km de desaquecimento"
+     "10 km em Z2",
+     "FC até 145"
     ],
-    "objetivo": "Limiar: ritmo forte e constante.",
-    "atencao": "Ritmo igual do primeiro ao último tiro. Não é o treino do Runna desta quinta."
+    "objetivo": "Volume leve antes do teste da noite.",
+    "atencao": "Bem leve: à noite tem o 30min Sub-Threshold."
    },
    {
     "turno": "Noite",
     "mod": "Bike",
-    "treino": "Endurance #7",
+    "treino": "30min Sub-Threshold",
     "detalhe": "",
-    "bike": "Endurance #7",
-    "titulo": "Endurance #7",
+    "bike": "30min Sub-Threshold",
+    "titulo": "30min Sub-Threshold (teste)",
     "linhas": [
-     "~58' estável a [63-73]",
-     "Sem picos",
-     "Cadência 90+"
+     "10' aquecimento",
+     "3×10' a [84-96] com 3' a [65] entre blocos",
+     "5×30\" a [89]",
+     "Anote a FC no fim do 3º bloco"
     ],
-    "objetivo": "Z2 de uma hora sem gerar cansaço.",
-    "atencao": "Se a FC passar de 125, baixe a carga."
+    "objetivo": "Teste: FC abaixo de ~140 no fim do 3º bloco = FTP subestimado, reteste no começo de janeiro.",
+    "atencao": "Só com VFC ≥ 62. Ventilador obrigatório."
    }
   ],
   "2026-12-18": [
