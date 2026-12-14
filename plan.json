@@ -6812,8 +6812,8 @@
   {
    "data": "13 de dezembro de 2026",
    "titulo": "Rei e Rainha do Mar",
-   "tipo": "m1",
-   "desc": "1 km no mar · alvo sub 28' (~2:45/100 m)."
+   "tipo": "ferias",
+   "desc": "Prova cancelada pela organização."
   },
   {
    "data": "23 de dezembro de 2026",
@@ -6822,41 +6822,34 @@
    "desc": "21,1 km + 5 km, tudo leve (26 km)."
   },
   {
-   "data": "Dez 2026 → Mar 2027",
-   "titulo": "Base + construção",
+   "data": "28/12/2026 → jun/2027",
+   "titulo": "Fase A · Construção",
    "tipo": "fase2",
-   "desc": "Plano de meia do Runna, bike com sweet spot (FTP 208 → meta 230–245 W), mar 2–3x por semana.",
-   "atual": true
+   "desc": "Base de longa distância: bike crescendo, longão, técnica de natação. 8–11 h/semana."
   },
   {
-   "data": "Março 2027 · data a definir",
-   "titulo": "Triathlon Olímpico",
+   "data": "Junho de 2027 · checkpoint",
+   "titulo": "Metas antes do bebê",
    "tipo": "m1",
-   "desc": "1,5 km natação · 40 km bike · 10 km corrida."
+   "desc": "Piscina 1:55/100 m · FTP 225 W · meia em 1h52."
   },
   {
-   "data": "Abr → Mai 2027",
-   "titulo": "Foco na meia",
-   "tipo": "fase2",
-   "desc": "Longões de 20–24 km com ritmo de prova; bike só sweet spot limpo."
-  },
-  {
-   "data": "30 de maio de 2027",
-   "titulo": "Meia da Maratona do Rio",
-   "tipo": "m2",
-   "desc": "21,1 km · meta sub 1h50."
-  },
-  {
-   "data": "2º semestre 2027",
-   "titulo": "Sprints e olímpicos",
+   "data": "Jul → dez/2027",
+   "titulo": "Fase B · Manutenção (bebê)",
    "tipo": "fase3",
-   "desc": "Ano de conhecer o esporte. Bebê previsto para agosto."
+   "desc": "1 treino por dia, ~6–7 h/semana: 2 corridas, 2 bikes, 2 natações, 1 musculação. Checkpoint: FTP 220+."
   },
   {
-   "data": "2028",
-   "titulo": "IRONMAN 70.3",
+   "data": "Jan → mai/2028",
+   "titulo": "Fase C · Preparação 70.3",
+   "tipo": "fase2",
+   "desc": "Checkpoint em maio: piscina 1:50/100 m, mar 2:10 · FTP 235, pedal de 3h a 165 W · meia em 1h48."
+  },
+  {
+   "data": "Agosto de 2028",
+   "titulo": "IRONMAN 70.3 Rio · meta sub 6h",
    "tipo": "m2",
-   "desc": "1,9 km natação · 90 km bike · 21,1 km corrida."
+   "desc": "Natação sub 40' · bike sub 3h · corrida sub 2h · transições ~8'."
   }
  ]
 }
