@@ -6835,16 +6835,16 @@
    "desc": "Classic 2 km. Ensaio de mar antes das provas de triathlon."
   },
   {
+   "data": "21 de fevereiro de 2027",
+   "titulo": "Aquathlon · Copacabana",
+   "tipo": "m1",
+   "desc": "Estadual de Aquathlon. Ensaio de largada no mar e transição."
+  },
+  {
    "data": "28 de março de 2027",
    "titulo": "Triathlon olímpico · Aterro",
    "tipo": "m1",
    "desc": "1,5 km de natação · 38 km de bike · 10 km de corrida. Prova B, meta sub 3h."
-  },
-  {
-   "data": "2 de maio de 2027",
-   "titulo": "Meia de Floripa",
-   "tipo": "m1",
-   "desc": "Prova B. Meta 1h52."
   },
   {
    "data": "20 de junho de 2027",
@@ -6856,7 +6856,7 @@
    "data": "Junho de 2027 · checkpoint",
    "titulo": "Metas antes do bebê",
    "tipo": "m1",
-   "desc": "Piscina 1:55/100 m · FTP 225 W · meia em 1h52 (Floripa)."
+   "desc": "Piscina 1:55/100 m · FTP 225 W · 21 km em 1h52 (teste em treino, fim de abril)."
   },
   {
    "data": "Jul → dez/2027",
@@ -6879,16 +6879,16 @@
  ],
  "races": [
   {
+   "name": "Aquathlon · Copacabana",
+   "short": "o aquathlon",
+   "date": "2027-02-21",
+   "goal": "ensaio"
+  },
+  {
    "name": "Triathlon olímpico · Aterro",
    "short": "o tri",
    "date": "2027-03-28",
    "goal": "sub 3h"
-  },
-  {
-   "name": "Meia de Floripa",
-   "short": "a meia",
-   "date": "2027-05-02",
-   "goal": "1h52"
   },
   {
    "name": "Triathlon long · Aterro",
