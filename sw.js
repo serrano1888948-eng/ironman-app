@@ -1,4 +1,4 @@
-const CACHE = 'ironman-v4';
+const CACHE = 'ironman-v5';
 const FILES = ['/ironman-app/', '/ironman-app/index.html', '/ironman-app/manifest.json', '/ironman-app/icon.svg', '/ironman-app/plan.json'];
 
 self.addEventListener('install', e => {
