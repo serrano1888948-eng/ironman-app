@@ -749,7 +749,23 @@
     "atencao": "Legs sai nesta semana para a perna chegar inteira na quarta. Volta em 28/12."
    }
   ],
-  "2026-12-22": [],
+  "2026-12-22": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "Bike leve",
+    "detalhe": "45–60' · 110–135 W",
+    "bike": "Bike leve",
+    "titulo": "Bike leve · 45–60'",
+    "linhas": [
+     "45–60' bem leve, 110–135 W",
+     "FC até ~120",
+     "Cadência 90+, giro solto"
+    ],
+    "objetivo": "Soltar a perna na véspera dos 26 km.",
+    "atencao": "Nada de tiros ou subidas. Se a perna estiver pesada, 30' bastam."
+   }
+  ],
   "2026-12-23": [
    {
     "turno": "Manhã",
