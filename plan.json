@@ -735,65 +735,18 @@
   "2026-12-21": [
    {
     "turno": "Manhã",
-    "mod": "Musculação",
-    "treino": "Legs",
-    "detalhe": "ALÍVIO: −1 série · Back Squat 3×5–6 · RDL com Barra 3×6–8 · Leg Press 3×10–12 · Mesa Flexora 3×10–12 · Cadeira Extensora 2×12–15",
+    "mod": "Corrida",
+    "treino": "Corrida leve 8 km",
+    "detalhe": "FC até 145 · sem acelerar",
     "bike": null,
-    "titulo": "Legs",
+    "titulo": "Corrida leve · 8 km",
     "linhas": [
-     "Back Squat — 2 × 5–6 · RIR 2–3 · sobe rápido",
-     "RDL com Barra (explosivo) — 1 × 6–8 · RIR 3 · desce controlado, sobe rápido",
-     "Leg Press 45° — 1 × 10–12 · RIR 2–3",
-     "Cadeira Flexora — 1 × 10–12 · RIR 2",
-     "Panturrilha em pé (ou no leg press) — 2 × 10–12 · RIR 1–2 · calcanhar embaixo, pausa 1\"",
-     "Sóleo sentado — 1 × 15 · RIR 1–2"
+     "8 km pela FC, até 145",
+     "Pace livre (esteira ou rua)",
+     "Sem educativos nem tiros"
     ],
-    "objetivo": "Força pesada para correr e pedalar melhor, sem destruir a perna.",
-    "atencao": "Semana leve: uma série a menos. Nada até a falha. Perna pesada ou VFC baixa: só agachamento, RDL e panturrilha.",
-    "ex": [
-     [
-      "Back Squat",
-      2,
-      "5–6",
-      "RIR 2–3 · sobe rápido",
-      "back-squat"
-     ],
-     [
-      "RDL com Barra (explosivo)",
-      1,
-      "6–8",
-      "RIR 3 · desce controlado, sobe rápido",
-      "rdl-barra"
-     ],
-     [
-      "Leg Press 45°",
-      1,
-      "10–12",
-      "RIR 2–3",
-      "leg-press"
-     ],
-     [
-      "Cadeira Flexora",
-      1,
-      "10–12",
-      "RIR 2",
-      "cadeira-flexora"
-     ],
-     [
-      "Panturrilha em pé (ou no leg press)",
-      2,
-      "10–12",
-      "RIR 1–2 · calcanhar embaixo, pausa 1\"",
-      "panturrilha-pe"
-     ],
-     [
-      "Sóleo sentado",
-      1,
-      "15",
-      "RIR 1–2",
-      "soleo-sentado"
-     ]
-    ]
+    "objetivo": "Manter a frequência de corrida antes dos 26 km de quarta.",
+    "atencao": "Legs sai nesta semana para a perna chegar inteira na quarta. Volta em 28/12."
    }
   ],
   "2026-12-22": [],
