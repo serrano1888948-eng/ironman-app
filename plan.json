@@ -725,7 +725,7 @@
     "titulo": "Rua Z2 · ~1h30",
     "linhas": [
      "~1h30 em terreno plano",
-     "FC 105–125",
+     "FC 120–138 (subidas até 145)",
      "Giro solto, cadência 90+"
     ],
     "objetivo": "Pedal longo da semana em Z2, no lugar do rolo de sábado.",
@@ -6392,7 +6392,7 @@
     "titulo": "Rua Z2 · 45–60'",
     "linhas": [
      "45–60' em terreno plano",
-     "FC 105–125",
+     "FC 120–138 (subidas até 145)",
      "Giro solto, marcha leve"
     ],
     "objetivo": "Recuperação ativa depois dos 26 km.",
@@ -6571,7 +6571,7 @@
    "est": "Terreno plano, sem medidor de potência.",
    "lo": null,
    "hi": null,
-   "uso": "Pilotagem: marcha, curva, comer e beber pedalando. FC 105–125."
+   "uso": "Pilotagem: marcha, curva, comer e beber pedalando. FC 120–138 (subidas até 145)."
   },
   {
    "name": "Rua com morros",
@@ -6774,7 +6774,7 @@
   "Musculação 2x: Legs na segunda e Upper A na quarta. Registre as cargas no app.",
   "Corrida e natação nunca no mesmo dia. Mar cancelado não precisa ser compensado.",
   "Longão: primeiro bloco em conversa (FC até 145), sair às 6h, gel a cada 40 min.",
-  "Na bike, treine por watts. Na rua sem medidor: Z2 = FC 105–125.",
+  "Na bike, treine por watts. Na rua sem medidor: Z2 = FC 120–138 (subidas até 145).",
   "Treinos do MyWhoosh com tiros acima do limiar: só até fevereiro.",
   "Musculação: sobrou mais do que o RIR pedido, sobe a carga na próxima."
  ],
