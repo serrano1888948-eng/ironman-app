@@ -741,12 +741,66 @@
     "bike": null,
     "titulo": "Corrida leve · 8 km",
     "linhas": [
-     "8 km pela FC, até 145",
-     "Pace livre (esteira ou rua)",
-     "Sem educativos nem tiros"
+     "8 km a 6:05–6:25, FC até 145",
+     "Opcional: 4–6 × 20\" a 4:30–4:45 com 1' de trote",
+     "Na rua, antes das 7h"
     ],
     "objetivo": "Manter a frequência de corrida antes dos 26 km de quarta.",
     "atencao": "Legs sai nesta semana para a perna chegar inteira na quarta. Volta em 28/12."
+   },
+   {
+    "turno": "Noite",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null,
+    "titulo": "Upper A",
+    "linhas": [
+     "Supino Inclinado Halteres — 4 × 6–8 · RIR 1–2",
+     "Barra Fixa Pegada Neutra — 4 × máx · RIR 1–2",
+     "Remada apoiada (ou máquina) — 4 × 6–8 · RIR 1–2",
+     "Desenvolvimento Halteres — 3 × 8–10 · RIR 1–2",
+     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
+    ],
+    "objetivo": "Força de upper: supino e puxadas pesados.",
+    "atencao": "Nesta semana, remada apoiada no lugar da curvada para poupar lombar e posterior antes dos 26 km.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada apoiada (ou máquina)",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ],
   "2026-12-22": [
