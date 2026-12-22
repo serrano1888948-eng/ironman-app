@@ -50,7 +50,8 @@
   "2026-12-14": "Semana de volta à carga normal. Longão no sábado (19) e bike na rua no domingo (20), já em Jacareí.",
   "2026-12-18": "Viagem para Jacareí: sem mar e sem rolo até 27/12.",
   "2026-12-28": "Começa o bloco de base rumo ao triathlon olímpico de 28/03. O plano a partir daqui será refeito com o Runna.",
-  "2026-12-22": "Descanso: cansaço acumulado na véspera dos 26 km. Comer bem (carboidrato), hidratar com sal, dormir cedo."
+  "2026-12-22": "Descanso: cansaço acumulado na véspera dos 26 km. Comer bem (carboidrato), hidratar com sal, dormir cedo.",
+  "2026-12-25": "Descanso depois do combinado e do longão."
  },
  "days": {
   "2026-11-30": [
@@ -808,38 +809,22 @@
   "2026-12-23": [
    {
     "turno": "Manhã",
-    "mod": "Corrida",
-    "treino": "Natal dos Meninos 23 km",
-    "detalhe": "",
-    "bike": null,
-    "titulo": "Natal dos Meninos · 23 km leve",
+    "mod": "Bike",
+    "treino": "Combinado: bike 50 km + corrida 6 km",
+    "detalhe": "Bike Z2 + transição + corrida leve",
+    "bike": "Rua Z2",
+    "titulo": "Combinado · bike 50 km + corrida 6 km",
     "linhas": [
-     "Prova de 21,1 km + ~2 km extras = 23 km",
-     "Tudo em conversa, ~6:20–6:40/km",
-     "FC até 145 o tempo todo, mesmo na prova",
-     "Gel ou carbo a cada 40 min; água em todo posto",
-     "Sem acelerar no final"
+     "Bike 50 km em Z2: FC 120–138, subidas até 145, marcha leve",
+     "Comer na bike: 1 gel ou banana a cada 40' + isotônico (~60 g de carbo/h)",
+     "Transição rápida, sem pausa longa",
+     "Corrida 6 km a 6:20–6:40, FC até 145"
     ],
-    "objetivo": "Resistência: maior distância do ciclo, toda em Z2. Não é para competir.",
-    "atencao": "Saia cedo (antes das 6h): calor e umidade derrubaram o longão de 29/11. Se a FC passar de 150 no começo, ande 1' e siga. No Runna aparece só 21,1 km. Sem Upper A hoje."
+    "objetivo": "Primeiro treino combinado: aprender a correr com a perna da bike.",
+    "atencao": "Se acordar cansado, faça só a bike (1h30) e corte a corrida. Os primeiros 1–2 km de corrida parecem pesados: é normal."
    }
   ],
-  "2026-12-25": [
-   {
-    "turno": "Manhã",
-    "mod": "Corrida",
-    "treino": "Corrida leve 12 km (Runna)",
-    "detalhe": "",
-    "bike": null,
-    "titulo": "Corrida leve · 12 km",
-    "linhas": [
-     "12 km em Z2",
-     "FC até 145"
-    ],
-    "objetivo": "Volume aeróbico, dois dias depois da prova.",
-    "atencao": "Leve de verdade. Se as pernas ainda estiverem pesadas, corte para 8–10 km."
-   }
-  ],
+  "2026-12-25": [],
   "2026-12-27": [
    {
     "turno": "Manhã",
@@ -6424,18 +6409,18 @@
   "2026-12-24": [
    {
     "turno": "Manhã",
-    "mod": "Bike",
-    "treino": "Rua Z2",
-    "detalhe": "45–60', plano",
-    "bike": "Rua Z2",
-    "titulo": "Rua Z2 · 45–60'",
+    "mod": "Corrida",
+    "treino": "Longão 20 km leve",
+    "detalhe": "FC até 145",
+    "bike": null,
+    "titulo": "Longão · 20 km leve",
     "linhas": [
-     "45–60' em terreno plano",
-     "FC 120–138 (subidas até 145)",
-     "Giro solto, marcha leve"
+     "20 km a 6:30–6:45, FC até 145",
+     "Gel a cada 40' e água",
+     "Se a FC passar de 150 antes do km 12, encerre em 16 km"
     ],
-    "objetivo": "Recuperação ativa depois dos 26 km.",
-    "atencao": "Bem leve. Pernas pesadas: 45' já basta."
+    "objetivo": "Volume de corrida com a perna cansada do combinado.",
+    "atencao": "Saia cedo. Na ceia: álcool com moderação."
    }
   ],
   "2026-12-26": []
