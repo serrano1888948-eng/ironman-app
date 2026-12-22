@@ -6423,7 +6423,23 @@
     "atencao": "Saia cedo. Na ceia: álcool com moderação."
    }
   ],
-  "2026-12-26": []
+  "2026-12-26": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "Bike Z2 1h–1h30",
+    "detalhe": "FC 120–138",
+    "bike": "Rua Z2",
+    "titulo": "Bike Z2 · 1h–1h30",
+    "linhas": [
+     "1h–1h30 em Z2: FC 120–138 (rolo: 117–156 W)",
+     "Terreno plano, marcha leve, cadência 85–90",
+     "Isotônico ou banana se passar de 1h"
+    ],
+    "objetivo": "Manter a bike na semana sem tirar perna da qualidade de domingo.",
+    "atencao": "Nada de subidas fortes ou tiros. Zero álcool à noite: domingo tem qualidade."
+   }
+  ]
  },
  "bike": [
   {
