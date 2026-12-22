@@ -49,7 +49,8 @@
   "2026-12-23": "Natal dos Meninos: 21,1 km + 5 km, tudo leve. Amanhã bike leve.",
   "2026-12-14": "Semana de volta à carga normal. Longão no sábado (19) e bike na rua no domingo (20), já em Jacareí.",
   "2026-12-18": "Viagem para Jacareí: sem mar e sem rolo até 27/12.",
-  "2026-12-28": "Começa o bloco de base rumo ao triathlon olímpico de 28/03. O plano a partir daqui será refeito com o Runna."
+  "2026-12-28": "Começa o bloco de base rumo ao triathlon olímpico de 28/03. O plano a partir daqui será refeito com o Runna.",
+  "2026-12-22": "Descanso: cansaço acumulado na véspera dos 26 km. Comer bem (carboidrato), hidratar com sal, dormir cedo."
  },
  "days": {
   "2026-11-30": [
@@ -803,23 +804,7 @@
     ]
    }
   ],
-  "2026-12-22": [
-   {
-    "turno": "Manhã",
-    "mod": "Bike",
-    "treino": "Bike leve",
-    "detalhe": "45–60' · 110–135 W",
-    "bike": "Bike leve",
-    "titulo": "Bike leve · 45–60'",
-    "linhas": [
-     "45–60' bem leve, 110–135 W",
-     "FC até ~120",
-     "Cadência 90+, giro solto"
-    ],
-    "objetivo": "Soltar a perna na véspera dos 26 km.",
-    "atencao": "Nada de tiros ou subidas. Se a perna estiver pesada, 30' bastam."
-   }
-  ],
+  "2026-12-22": [],
   "2026-12-23": [
    {
     "turno": "Manhã",
