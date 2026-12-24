@@ -50,8 +50,7 @@
   "2026-12-14": "Semana de volta à carga normal. Longão no sábado (19) e bike na rua no domingo (20), já em Jacareí.",
   "2026-12-18": "Viagem para Jacareí: sem mar e sem rolo até 27/12.",
   "2026-12-28": "Começa o bloco de base rumo ao triathlon olímpico de 28/03. O plano a partir daqui será refeito com o Runna.",
-  "2026-12-22": "Descanso: cansaço acumulado na véspera dos 26 km. Comer bem (carboidrato), hidratar com sal, dormir cedo.",
-  "2026-12-25": "Descanso depois do combinado e do longão."
+  "2026-12-22": "Descanso: cansaço acumulado na véspera dos 26 km. Comer bem (carboidrato), hidratar com sal, dormir cedo."
  },
  "days": {
   "2026-11-30": [
@@ -824,7 +823,22 @@
     "atencao": "Se acordar cansado, faça só a bike (1h30) e corte a corrida. Os primeiros 1–2 km de corrida parecem pesados: é normal."
    }
   ],
-  "2026-12-25": [],
+  "2026-12-25": [
+   {
+    "turno": "Manhã",
+    "mod": "Bike",
+    "treino": "Bike leve 45–60'",
+    "detalhe": "Rolo 110–140 W · FC até 130",
+    "bike": "Bike leve",
+    "titulo": "Bike leve · 45–60'",
+    "linhas": [
+     "45–60' bem leve: 110–140 W no rolo, FC até 130",
+     "Cadência 90, sem tiros"
+    ],
+    "objetivo": "Recuperação ativa depois de dois dias de volume.",
+    "atencao": "Se acordar cansado, descanse."
+   }
+  ],
   "2026-12-27": [
    {
     "turno": "Manhã",
@@ -839,7 +853,7 @@
      "Ritmos dos tiros: os do Runna"
     ],
     "objetivo": "Velocidade e VO2.",
-    "atencao": "Aqueça 10–15 min. Se as pernas ainda sentirem a prova, faça os tiros no ritmo de 10 km, não mais forte."
+    "atencao": "Só com VFC acima de 60 e sono bom. Se não, troque por 8 km leves."
    }
   ],
   "2026-12-28": [
@@ -6410,34 +6424,74 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Longão 20 km leve",
+    "treino": "Corrida leve 14 km (esteira)",
     "detalhe": "FC até 145",
     "bike": null,
-    "titulo": "Longão · 20 km leve",
+    "titulo": "Corrida leve · 14 km (esteira)",
     "linhas": [
-     "20 km a 6:30–6:45, FC até 145",
-     "Gel a cada 40' e água",
-     "Se a FC passar de 150 antes do km 12, encerre em 16 km"
+     "14 km, começando a 9,5 km/h; teto de 10 km/h",
+     "FC até 145; passou, baixe 0,3 km/h",
+     "1% de inclinação, ar ou ventilador",
+     "Gel aos 45' e água"
     ],
-    "objetivo": "Volume de corrida com a perna cansada do combinado.",
-    "atencao": "Saia cedo. Na ceia: álcool com moderação."
+    "objetivo": "Volume leve depois do combinado.",
+    "atencao": "Calibre o Garmin no fim com a distância da esteira."
    }
   ],
   "2026-12-26": [
    {
     "turno": "Manhã",
-    "mod": "Bike",
-    "treino": "Bike Z2 1h–1h30",
-    "detalhe": "FC 120–138",
-    "bike": "Rua Z2",
-    "titulo": "Bike Z2 · 1h–1h30",
+    "mod": "Musculação",
+    "treino": "Upper A",
+    "detalhe": "Supino Inclinado Halteres 4×6–8 · Barra Fixa Pegada Neutra 4×máx · Remada Curvada Barra 4×6–8 · Desenvolvimento Halteres 3×8–10 · Elevação Lateral Cabo 3×12–15",
+    "bike": null,
+    "titulo": "Upper A",
     "linhas": [
-     "1h–1h30 em Z2: FC 120–138 (rolo: 117–156 W)",
-     "Terreno plano, marcha leve, cadência 85–90",
-     "Isotônico ou banana se passar de 1h"
+     "Supino Inclinado Halteres — 4 × 6–8 · RIR 1–2",
+     "Barra Fixa Pegada Neutra — 4 × máx · RIR 1–2",
+     "Remada Curvada Barra — 4 × 6–8 · RIR 1–2",
+     "Desenvolvimento Halteres — 3 × 8–10 · RIR 1–2",
+     "Elevação Lateral Cabo — 3 × 12–15 · última à falha"
     ],
-    "objetivo": "Manter a bike na semana sem tirar perna da qualidade de domingo.",
-    "atencao": "Nada de subidas fortes ou tiros. Zero álcool à noite: domingo tem qualidade."
+    "objetivo": "Força de upper: supino e puxadas pesados.",
+    "atencao": "Só upper: nada de perna, domingo tem intervalado.",
+    "ex": [
+     [
+      "Supino Inclinado Halteres",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "supino-inc-halt"
+     ],
+     [
+      "Barra Fixa Pegada Neutra",
+      4,
+      "máx",
+      "RIR 1–2",
+      "pull-up-neutra"
+     ],
+     [
+      "Remada Curvada Barra",
+      4,
+      "6–8",
+      "RIR 1–2",
+      "remada-curv-barra"
+     ],
+     [
+      "Desenvolvimento Halteres",
+      3,
+      "8–10",
+      "RIR 1–2",
+      "desenv-halt"
+     ],
+     [
+      "Elevação Lateral Cabo",
+      3,
+      "12–15",
+      "última à falha",
+      "elev-lat-cabo"
+     ]
+    ]
    }
   ]
  },
