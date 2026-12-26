@@ -843,17 +843,18 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Intervalado 6 × 400 m variáveis (~9,5 km)",
-    "detalhe": "6 × (400 m forte + 400 m flutuante) contínuo",
+    "treino": "Tempo run 20' (~9,5 km)",
+    "detalhe": "2,5 km leve + 20' a 5:05–5:15 + 2,5 km leve",
     "bike": null,
-    "titulo": "Intervalado · 6 × 400 m variáveis (~9,5 km)",
+    "titulo": "Tempo run · 20' no limiar (~9,5 km)",
     "linhas": [
-     "Aquecimento: 2,5 km a 6:15–6:30 (FC até 145) + 4 acelerações de 20\"",
-     "6 × (400 m a 4:40–4:45/km + 400 m flutuante a 5:50–6:00), sem parar",
-     "Desaquecimento: 2 km a 6:20–6:40"
+     "Aquecimento: 2,5 km a 6:15–6:30 + 3 acelerações de 20\"",
+     "20' contínuos a 5:05–5:15/km (FC ~160–168)",
+     "Desaquecimento: 2,5 km leve",
+     "Na rua, plano, antes das 7h; cinta de FC se tiver"
     ],
-    "objetivo": "Ritmo de 5 km com recuperação ativa: trabalha limiar de lactato e economia de corrida.",
-    "atencao": "Só com VFC acima de 60. Pare os tiros se o pace cair mais de 5\" ou a FC passar de 175. VFC abaixo de 60: 8 km leves."
+    "objetivo": "Esforço contínuo e forte: melhor dado para o Garmin estimar o VO2 e estímulo de limiar.",
+    "atencao": "Só com VFC acima de 60. Pace constante: não comece rápido. Se a FC passar de 172 antes dos 15', baixe 10 s/km."
    }
   ],
   "2026-12-28": [
