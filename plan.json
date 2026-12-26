@@ -843,18 +843,18 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Tempo run 20' (~9,5 km)",
-    "detalhe": "2,5 km leve + 20' a 5:05–5:15 + 2,5 km leve",
+    "treino": "VO2: 5 × 3' (~9 km)",
+    "detalhe": "2,5 km leve + 5 × 3' a 4:35–4:45 com 2' de trote + 2 km leve",
     "bike": null,
-    "titulo": "Tempo run · 20' no limiar (~9,5 km)",
+    "titulo": "VO2 · 5 × 3' (~9 km)",
     "linhas": [
-     "Aquecimento: 2,5 km a 6:15–6:30 + 3 acelerações de 20\"",
-     "20' contínuos a 5:05–5:15/km (FC ~160–168)",
-     "Desaquecimento: 2,5 km leve",
-     "Na rua, plano, antes das 7h; cinta de FC se tiver"
+     "Aquecimento: 2,5 km a 6:15–6:30 + 4 acelerações de 20\"",
+     "5 × 3' a 4:35–4:45/km, com 2' de trote leve entre eles",
+     "Desaquecimento: 2 km a 6:20–6:40",
+     "Na rua, plano, antes das 7h"
     ],
-    "objetivo": "Esforço contínuo e forte: melhor dado para o Garmin estimar o VO2 e estímulo de limiar.",
-    "atencao": "Só com VFC acima de 60. Pace constante: não comece rápido. Se a FC passar de 172 antes dos 15', baixe 10 s/km."
+    "objetivo": "Tempo perto do VO2 máximo: estímulo direto para aumentar o VO2.",
+    "atencao": "Só com VFC acima de 60. 1º tiro no ritmo mais lento da faixa. Pare se o pace cair mais de 5\" ou a FC passar de 183."
    }
   ],
   "2026-12-28": [
