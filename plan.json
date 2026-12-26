@@ -843,17 +843,17 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "Qualidade 9,8 km · 400 m variáveis (Runna)",
-    "detalhe": "",
+    "treino": "Intervalado 6 × 400 m variáveis (~9,5 km)",
+    "detalhe": "6 × (400 m forte + 400 m flutuante) contínuo",
     "bike": null,
-    "titulo": "Qualidade · 9,8 km",
+    "titulo": "Intervalado · 6 × 400 m variáveis (~9,5 km)",
     "linhas": [
-     "Estrutura: 400 m variáveis",
-     "9,8 km no total",
-     "Ritmos dos tiros: os do Runna"
+     "Aquecimento: 2,5 km a 6:15–6:30 (FC até 145) + 4 acelerações de 20\"",
+     "6 × (400 m a 4:40–4:45/km + 400 m flutuante a 5:50–6:00), sem parar",
+     "Desaquecimento: 2 km a 6:20–6:40"
     ],
-    "objetivo": "Velocidade e VO2.",
-    "atencao": "Só com VFC acima de 60 e sono bom. Se não, troque por 8 km leves."
+    "objetivo": "Ritmo de 5 km com recuperação ativa: trabalha limiar de lactato e economia de corrida.",
+    "atencao": "Só com VFC acima de 60. Pare os tiros se o pace cair mais de 5\" ou a FC passar de 175. VFC abaixo de 60: 8 km leves."
    }
   ],
   "2026-12-28": [
