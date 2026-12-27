@@ -844,12 +844,12 @@
     "turno": "Manhã",
     "mod": "Corrida",
     "treino": "VO2: 5 × 800 m (~10 km)",
-    "detalhe": "2,5 km leve + 5 × 800 m a 4:35–4:45 com 400 m de trote + 2 km leve",
+    "detalhe": "2,5 km leve + 5 × 800 m a 4:35–4:45 com 2'30\" de trote + 2 km leve",
     "bike": null,
     "titulo": "VO2 · 5 × 800 m (~10 km)",
     "linhas": [
      "Aquecimento: 2,5 km a 6:15–6:30 + 4 acelerações de 20\"",
-     "5 × 800 m a 4:35–4:45/km (3:40–3:48 cada), com 400 m de trote leve entre eles",
+     "5 × 800 m a 4:35–4:45/km (3:40–3:48 cada), com 2'30\" de trote leve (6:30–7:00/km) entre eles",
      "Desaquecimento: 2 km a 6:20–6:40",
      "Na rua, plano, antes das 7h"
     ],
