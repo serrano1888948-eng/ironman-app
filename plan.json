@@ -843,18 +843,18 @@
    {
     "turno": "Manhã",
     "mod": "Corrida",
-    "treino": "VO2: 5 × 3' (~9 km)",
-    "detalhe": "2,5 km leve + 5 × 3' a 4:35–4:45 com 2' de trote + 2 km leve",
+    "treino": "VO2: 5 × 800 m (~10 km)",
+    "detalhe": "2,5 km leve + 5 × 800 m a 4:35–4:45 com 400 m de trote + 2 km leve",
     "bike": null,
-    "titulo": "VO2 · 5 × 3' (~9 km)",
+    "titulo": "VO2 · 5 × 800 m (~10 km)",
     "linhas": [
      "Aquecimento: 2,5 km a 6:15–6:30 + 4 acelerações de 20\"",
-     "5 × 3' a 4:35–4:45/km, com 2' de trote leve entre eles",
+     "5 × 800 m a 4:35–4:45/km (3:40–3:48 cada), com 400 m de trote leve entre eles",
      "Desaquecimento: 2 km a 6:20–6:40",
      "Na rua, plano, antes das 7h"
     ],
     "objetivo": "Tempo perto do VO2 máximo: estímulo direto para aumentar o VO2.",
-    "atencao": "Só com VFC acima de 60. 1º tiro no ritmo mais lento da faixa. Pare se o pace cair mais de 5\" ou a FC passar de 183."
+    "atencao": "Só com VFC acima de 60. 1º tiro a 4:45. Pare se o pace cair mais de 5\" ou a FC passar de 183."
    }
   ],
   "2026-12-28": [
